@@ -68,3 +68,8 @@ Application source code, logos, icons and brand assets are excluded from the CC 
    releases).
 3. To cite this dataset, use the Zenodo record of the exact release you used (authors, title, version,
    DOI) and state that the English text is a provisional machine-drafted reading aid.
+
+Archived releases:
+
+- `v1.0.0-beta.1` — version DOI [10.5281/zenodo.25333107](https://doi.org/10.5281/zenodo.25333107),
+  concept DOI for all releases [10.5281/zenodo.25333106](https://doi.org/10.5281/zenodo.25333106).
