@@ -1,0 +1,23 @@
+{
+	"version": 1,
+	"unreleased": [
+		"No per-entry +r<N> corrections have been recorded yet on 1.0.0-beta.1."
+	],
+	"releases": [
+		{
+			"version": "1.0.0-beta.1",
+			"date": "2026-12-15",
+			"summary": "Provisional beta snapshot of the English reading edition (antirrhetikos-en-frankenberg-v1, git tag v1.0.0-beta.1). The English text is machine-drafted by a language model and has not been verified against the printed 1912 edition, against any transcription, or by a Syriac specialist. It is offered as a reading aid and should not be cited as a critical scholarly edition.",
+			"added": [
+				"Provisional English corpus (initially published 2026-11-27): 498 entries across Books I–VIII (Gluttony, Fornication, Avarice, Sadness, Anger, Acedia, Vainglory, Pride), keyed to Wilhelm Frankenberg's 1912 edition numbering and page numbers, with folio locators.",
+				"Source witnesses (2026-12-15): Unmodified Syriac and Greek-retroversion transcriptions imported from TAN-Evagrius by Joel Kalvesmaki, pinned at commit 324c7418fcd32f9ae10b5799ba250bdd10da0f4d, licensed CC BY 4.0, shown on all 498 entry pages in a collapsed panel and labelled unverified (ADR-0015). Frankenberg's facing Greek column is his 1912 retroversion, not Evagrius' lost Greek original.",
+				"English translation licence (2026-12-15): Project-authored English translation text and editorial notes licensed under CC BY-SA 4.0 (© 2026 Tomasz Paruszewski; ADR-0019), excluding application code, logos and brand assets, public-domain texts (Frankenberg 1912, World English Bible), and the TAN-Evagrius witness layer (CC BY 4.0).",
+				"Provenance, credits, and citation guidance (2026-12-15): Public provenance disclosures on entry pages and the About page naming Tomasz Paruszewski as responsible person, crediting Frankenberg (1912, public domain), TAN-Evagrius (CC BY 4.0), and World English Bible (public domain; Scripture quotations usually use WEB wording while some follow Septuagint or Syriac readings), with a citation template.",
+				"Per-entry revision tracking and edition changelog (2026-12-01 – 2026-12-15): Support for +r<N> per-entry correction revisions with audit records (ADR-0013) and this edition changelog with manual v<edition-version> release tags (ADR-0020). All 498 entries currently carry base revision 1.0.0-beta.1 (zero +r<N> revisions recorded)."
+			],
+			"changed": [
+				"Editorial status vocabulary (2026-12-15): Updated editorialStatus across all 498 entries from approved to machine-drafted without altering entry wording (ADR-0018)."
+			]
+		}
+	]
+}

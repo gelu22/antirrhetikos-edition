@@ -1,0 +1,60 @@
+{
+	"categories": [
+		{
+			"id": "gluttony",
+			"order": 1,
+			"label": "Gluttony",
+			"traditionalLabel": "Gastrimargia",
+			"description": "Thoughts concerning excess, bodily anxiety, and the discipline of appetite."
+		},
+		{
+			"id": "fornication",
+			"order": 2,
+			"label": "Fornication",
+			"traditionalLabel": "Porneia",
+			"description": "Thoughts concerning disordered desire and the custody of imagination."
+		},
+		{
+			"id": "avarice",
+			"order": 3,
+			"label": "Avarice",
+			"traditionalLabel": "Philargyria",
+			"description": "Thoughts concerning possessiveness, fear of scarcity, and attachment to goods."
+		},
+		{
+			"id": "sadness",
+			"order": 4,
+			"label": "Sadness",
+			"traditionalLabel": "Lype",
+			"description": "Thoughts of dejection, loss, and grief that darken endurance."
+		},
+		{
+			"id": "anger",
+			"order": 5,
+			"label": "Anger",
+			"traditionalLabel": "Orge",
+			"description": "Thoughts of resentment, retaliation, and remembrance of wrongs."
+		},
+		{
+			"id": "acedia",
+			"order": 6,
+			"label": "Acedia",
+			"traditionalLabel": "Akedia",
+			"description": "Thoughts of restlessness, weariness, and flight from one’s place and work."
+		},
+		{
+			"id": "vainglory",
+			"order": 7,
+			"label": "Vainglory",
+			"traditionalLabel": "Kenodoxia",
+			"description": "Thoughts seeking human applause, display, or recognition."
+		},
+		{
+			"id": "pride",
+			"order": 8,
+			"label": "Pride",
+			"traditionalLabel": "Hyperephania",
+			"description": "Thoughts attributing strength to oneself alone and looking down on others."
+		}
+	]
+}

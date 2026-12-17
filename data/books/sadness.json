@@ -1,0 +1,2187 @@
+{
+	"categoryId": "sadness",
+	"entries": [
+		{
+			"id": "sadness-001",
+			"categoryId": "sadness",
+			"sequence": 1,
+			"sourceNumber": "4.1",
+			"prompt": "Against a soul that, because of the sadness that has befallen it, supposes that the Lord does not listen to its groaning.",
+			"response": "And the sons of Israel groaned because of their harsh bondage, and they added [their cry], and their cry went up … and God heard their groaning, and God remembered his covenant with Abraham, Isaac, and Jacob.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 2,
+					"verseStart": 23,
+					"verseEnd": 24,
+					"display": "Exodus 2:23–24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52bβ–53aα (Book 4, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg breaks off after 'καὶ ἀνέβη ἡ βοὴ αὐτῶν κτλ', so everything after the ellipsis in the response is supplied from the LXX and is not printed in the edited text; the lemma reads 'καὶ προσέθηκαν' ('and they added'), not 'and prayed'. Verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-002",
+			"categoryId": "sadness",
+			"sequence": 2,
+			"sourceNumber": "4.2",
+			"prompt": "Against thoughts that suppose God does not see our being crushed by the demons.",
+			"response": "And the Lord said: \"I have surely seen … the affliction of my people who are in Egypt, and I have heard their cry because of their taskmasters; for I know their suffering, and I have come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land to a good and broad land, a land flowing with milk and honey.\"",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 3,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Exodus 3:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53aα (Book 4, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg breaks off after 'καὶ εἶπεν κύριος ἰδὼν εἶδον κτλ', so everything after the ellipsis in the response (the rest of v. 7 and all of v. 8) is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-003",
+			"categoryId": "sadness",
+			"sequence": 3,
+			"sourceNumber": "4.3",
+			"prompt": "Against a soul that does not know that temptations multiply more swiftly precisely when it begins to search spiritually into the living words of God and to be zealous for God's commandments.",
+			"response": "O Lord, why have you done evil to this people? Why did you ever send me? For since I came to Pharaoh to speak in your name, he has done evil to this people, and you have not delivered your people at all.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 5,
+					"verseStart": 22,
+					"verseEnd": 23,
+					"display": "Exodus 5:22–23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53aα (Book 4, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (exod. 5, 22 f.)'; verify facing Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-004",
+			"categoryId": "sadness",
+			"sequence": 4,
+			"sourceNumber": "4.4",
+			"prompt": "Against thoughts that do not expect help from God and that tear down the soul through sadness.",
+			"response": "Therefore say to the sons of Israel: \"I am the Lord your God, and I will bring you out from under the burdens of the Egyptians, and I will deliver you from their bondage, and I will redeem you with an outstretched arm and with great acts of judgment; and I will take you to be my people, and I will be your God.\"",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 6,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Exodus 6:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53aβ (Book 4, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-005",
+			"categoryId": "sadness",
+			"sequence": 5,
+			"sourceNumber": "4.5",
+			"prompt": "Against a soul that supposes that those who have just renounced the world do not fall into the hands of the bitter demons, nor fight open battles through visions and physical touch, lest, terrified by dread of them, they turn back to the world.",
+			"response": "When Pharaoh let the people go, God did not lead them by way of the land of the Philistines, although that was near; for God said, \"Lest the people repent when they see war, and return to Egypt.\"",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 13,
+					"verseStart": 17,
+					"display": "Exodus 13:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53aβ (Book 4, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (exod. 13, 17)'; verify facing Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-006",
+			"categoryId": "sadness",
+			"sequence": 6,
+			"sourceNumber": "4.6",
+			"prompt": "Against thoughts that say to us that the demons do not know that the Lord fights for us.",
+			"response": "And the Egyptians said, \"Let us flee from before Israel; for the Lord fights for them against the Egyptians.\"",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 14,
+					"verseStart": 25,
+					"display": "Exodus 14:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53bα (Book 4, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (exod. 14, 25)'; verify facing Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-007",
+			"categoryId": "sadness",
+			"sequence": 7,
+			"sourceNumber": "4.7",
+			"prompt": "Against a soul that does not know what the demons scheme against us.",
+			"response": "And the enemy said: \"I will pursue, I will overtake, I will divide the spoil; my soul shall swallow them up; I will draw my sword, and my hand shall destroy them.\"",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 15,
+					"verseStart": 9,
+					"display": "Exodus 15:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 53bα (Book 4, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Verify against facing Syriac on p. 502. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-008",
+			"categoryId": "sadness",
+			"sequence": 8,
+			"sourceNumber": "4.8",
+			"prompt": "To the Lord, concerning thoughts that shake us and say that in the night demons will come and leap upon you.",
+			"response": "Terror and dread fall upon them; because of the greatness of your arm, they are as still as a stone, till your people pass by, O Lord, till the people whom you have purchased pass by.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 15,
+					"verseStart": 16,
+					"display": "Exodus 15:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bα (Book 4, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (exod. 15, 16)'; verify facing Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-009",
+			"categoryId": "sadness",
+			"sequence": 9,
+			"sourceNumber": "4.9",
+			"prompt": "Against thoughts of terror that arise in us because the angel who fights alongside us is not seen.",
+			"response": "With a hidden hand the Lord wages war against Amalek … from generation to generation.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 17,
+					"verseStart": 16,
+					"display": "Exodus 17:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bα–53bβ (Book 4, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg follows the LXX ('ἐν χειρὶ κρυφαίᾳ', 'with a hidden hand') and breaks the lemma off with 'κτλ.'; the remainder (LXX '…ἀπὸ γενεῶν εἰς γενεάς') is supplied from the LXX and is not printed in the edited text. Verify facing Syriac on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-010",
+			"categoryId": "sadness",
+			"sequence": 10,
+			"sourceNumber": "4.10",
+			"prompt": "Against a soul that is confused as though the holy angels were not guarding it.",
+			"response": "Behold, I send my angel before you, to guard you on the way and to bring you to the place that I have prepared.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 20,
+					"display": "Exodus 23:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bβ (Book 4, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (exod. 23, 20)'; verify facing Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-011",
+			"categoryId": "sadness",
+			"sequence": 11,
+			"sourceNumber": "4.11",
+			"prompt": "Against a soul that suspects disturbance at night and because of its terror supposes that it will remain forever in its confusion.",
+			"response": "I will give peace in your land … and you shall lie down, and none shall make you afraid; and I will remove evil beasts from the land, and the sword shall not go through your land; and you shall chase your enemies, and they shall fall before you by the sword.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 26,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Leviticus 26:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bβ (Book 4, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg breaks off after 'δώσω εἰρήνην ἐν τῇ γῇ ὑμῶν κτλ'; the remainder is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-012",
+			"categoryId": "sadness",
+			"sequence": 12,
+			"sourceNumber": "4.12",
+			"prompt": "Against human thoughts that rise up within us and say that we cannot succeed in struggling against the demons.",
+			"response": "Do not be in dread or afraid of them. The Lord your God who goes before you will himself fight for you, just as he did for you in Egypt before your eyes.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 1,
+					"verseStart": 29,
+					"verseEnd": 30,
+					"display": "Deuteronomy 1:29–30"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bβ (Book 4, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 1, 29 f.)'; verify facing Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-013",
+			"categoryId": "sadness",
+			"sequence": 13,
+			"sourceNumber": "4.13",
+			"prompt": "Against a soul thrown into confusion by the sound of a demon suddenly whistling above it in the air.",
+			"response": "Begin to destroy him, and engage him in battle; this day I will begin to put the dread and fear of you upon the peoples that are under the whole heaven.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 2,
+					"verseStart": 24,
+					"verseEnd": 25,
+					"display": "Deuteronomy 2:24–25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 53bβ–54aα (Book 4, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-014",
+			"categoryId": "sadness",
+			"sequence": 14,
+			"sourceNumber": "4.14",
+			"prompt": "Against human thoughts disturbed by the sight of a demon whose eyes flash like fire.",
+			"response": "Then I said to you, \"Do not be in dread or afraid of them.\"",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 1,
+					"verseStart": 29,
+					"display": "Deuteronomy 1:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aα (Book 4, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 1, 29)'; verify facing Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-015",
+			"categoryId": "sadness",
+			"sequence": 15,
+			"sourceNumber": "4.15",
+			"prompt": "To the Lord, because the soul remained fearless amid the sudden noise and disturbance of demons falling upon the body.",
+			"response": "And I said: \"O Lord God, you have begun to show your servant your greatness and your mighty hand; for what god is there in heaven or on earth who can do such works and mighty acts as yours?\"",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 3,
+					"verseStart": 24,
+					"display": "Deuteronomy 3:24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aα (Book 4, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg breaks off after 'ἤρξω δεῖξαι κτλ' ('you have begun to show'); the remainder is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-016",
+			"categoryId": "sadness",
+			"sequence": 16,
+			"sourceNumber": "4.16",
+			"prompt": "Against a soul terrified and trembling because of demons that have appeared to it, and supposing that the Lord has abandoned it.",
+			"response": "The Lord your God will not destroy you nor forsake you, nor forget the covenant of your fathers which he swore to them.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 4,
+					"verseStart": 31,
+					"display": "Deuteronomy 4:31"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aα–54aβ (Book 4, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-017",
+			"categoryId": "sadness",
+			"sequence": 17,
+			"sourceNumber": "4.17",
+			"prompt": "Against a soul that wishes to know the reason for these temptations.",
+			"response": "That he might humble you and test you, to do you good in the end.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 8,
+					"verseStart": 16,
+					"display": "Deuteronomy 8:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aβ (Book 4, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg breaks off after 'ἵνα κακώσῃ σε κτλ'; the remainder is supplied from the LXX and is not printed in the edited text. The reference printed after the lemma is not decisive at the delivered scan resolution ('deut. 8, 10' as against the draft's 8:16, which follows the LXX wording), so confirm the edition's reference on p. 505. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-018",
+			"categoryId": "sadness",
+			"sequence": 18,
+			"sourceNumber": "4.18",
+			"prompt": "Against human thoughts thrown into turmoil by the sight of demons coming upon us at night and rolling over on their backs in the form of wild beasts.",
+			"response": "Let not our heart grow faint; do not fear, and do not be dismayed, nor turn aside from before their face; for the Lord your God goes before you, who brought you up out of the land of Egypt; he himself will fight for us against our wicked enemies, and will save you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 20,
+					"verseStart": 3,
+					"verseEnd": 4,
+					"display": "Deuteronomy 20:3–4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aβ (Book 4, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg's Greek retroversion prints this lemma without κτλ: 'μὴ ἐκλυέσθω ἡ καρδία ἡμῶν … αὐτὸς πολεμήσει ὑπὲρ ἡμῶν τοῖς πονηροῖς ἐχθροῖς ἡμῶν καὶ σώσει ὑμᾶς (deut. 20, 3f.)'; the lemma shifts within itself between first person plural and second person plural (…ὑμᾶς). The clause '…προπορεύεταί σου … ἐκ γῆς Αἰγύπτου' is printed corrupt/garbled and the draft's 'who brought you up out of the land of Egypt' is a reconstruction — confirm against the Syriac on p. 504. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-019",
+			"categoryId": "sadness",
+			"sequence": 19,
+			"sourceNumber": "4.19",
+			"prompt": "Against a sad soul that is dissolved by demons flashing with light above it during the nights.",
+			"response": "Be courageous and strong; do not fear or be in dread of them, for it is the Lord your God who goes with you; he will not fail you or forsake you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 31,
+					"verseStart": 6,
+					"display": "Deuteronomy 31:6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54aβ (Book 4, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify full Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-020",
+			"categoryId": "sadness",
+			"sequence": 20,
+			"sourceNumber": "4.19a",
+			"prompt": "Against a soul that wishes to grow strong through withdrawal from the world in fear, yet is hindered by terror of the demons.",
+			"response": "Be strong and courageous; be not frightened, neither be dismayed, for the Lord your God is with you wherever you go.",
+			"scriptureReferences": [
+				{
+					"book": "Joshua",
+					"chapter": 1,
+					"verseStart": 9,
+					"display": "Joshua 1:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54bα (Book 4, unnumbered between nos. 19 and 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. This Joshua 1:9 entry is unnumbered in Frankenberg (appearing under the 'ιησου' heading between no. 19 and '20. (!)'), so it is assigned sourceNumber '4.19a' to preserve Frankenberg's printed numbering for nos. 20–76. Frankenberg also abbreviates with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify facing Syriac on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-021",
+			"categoryId": "sadness",
+			"sequence": 21,
+			"sourceNumber": "4.20",
+			"prompt": "Against thoughts that hesitate to set their hand to works of piety out of terror at dreadful visions and torches of fire flying through the air.",
+			"response": "Do not be afraid or dismayed; for thus the Lord will do to all your enemies against whom you fight.",
+			"scriptureReferences": [
+				{
+					"book": "Joshua",
+					"chapter": 10,
+					"verseStart": 25,
+					"display": "Joshua 10:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54bα (Book 4, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints '20. (!)' following the unnumbered Joshua 1:9 entry, gives citation-only '+ (Jos. 10, 25)', and notes '(ανδριζεσθε και ισχυετε fehlen bei Euagrius)' ('be courageous and strong' omitted in Evagrius). Verify facing Syriac on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-022",
+			"categoryId": "sadness",
+			"sequence": 22,
+			"sourceNumber": "4.21",
+			"prompt": "Against a soul that falls under sadness and on that account is thrown into turmoil by nocturnal visions.",
+			"response": "Awake, awake, Deborah! Awake, awake, utter a song! Arise, Barak, lead away your captives, O son of Abinoam.",
+			"scriptureReferences": [
+				{
+					"book": "Judges",
+					"chapter": 5,
+					"verseStart": 12,
+					"display": "Judges 5:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54bα (Book 4, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jud. 5, 12)'; verify facing Syriac quotation on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-023",
+			"categoryId": "sadness",
+			"sequence": 23,
+			"sourceNumber": "4.22",
+			"prompt": "Against a thought that does not realize that melody joined to the psalms alters the temperament of the body and drives away a demon that touches the back, chills the sinews, and disturbs all the limbs.",
+			"response": "And whenever the evil spirit from God was upon Saul, David took the lyre and played it with his hand; so Saul was refreshed and was well, and the evil spirit departed from him.",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 16,
+					"verseStart": 23,
+					"display": "1 Samuel 16:23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 504–505; BL Add. 14578 fol. 54bβ (Book 4, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg notes a marginal variant 'ψυχην' ('soul') for 'λογισμον' ('thought') and abbreviates the verse with 'κτλ.'; the text beyond the break is supplied from the LXX and is not printed in the edited text. Verify facing Syriac on p. 504 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-024",
+			"categoryId": "sadness",
+			"sequence": 24,
+			"sourceNumber": "4.23",
+			"prompt": "Against a demon that appears bearing a sword, it is fitting for us to answer as in war, just as our father the blessed Macarius answered it when he saw it opposing him with a sword as he went to see the garden that Jannes and Jambres made.",
+			"response": "You come to me with a sword and with a spear and with a javelin; but I come to you in the name of the Lord of hosts, the God of the armies of Israel, whom you have defied.",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 17,
+					"verseStart": 45,
+					"display": "1 Samuel 17:45"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 54bβ (Book 4, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Sam. 17, 45)'; verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-025",
+			"categoryId": "sadness",
+			"sequence": 25,
+			"sourceNumber": "4.24",
+			"prompt": "Against demons that make a noise in the air and afterward cause us to hear their voices.",
+			"response": "And all this assembly shall know that the Lord saves not with sword and spear; for the battle is the Lord's, and he will give you into our hand.",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 17,
+					"verseStart": 47,
+					"display": "1 Samuel 17:47"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aα (Book 4, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '(I Sam. 17, 47)'; verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-026",
+			"categoryId": "sadness",
+			"sequence": 26,
+			"sourceNumber": "4.25",
+			"prompt": "Against a demon that threatens me with oaths, saying: \"I will make you a reproach and a mockery among all the monks because you have investigated and exposed all the natures of all the impure thoughts.\"",
+			"response": "Let it suffice! Let not the crooked boast like the upright.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 20,
+					"verseStart": 11,
+					"display": "1 Kings 20:11 (LXX 3 Kingdoms 21:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aα (Book 4, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg cites 'I Reg. 21, 11' (LXX 3 Kingdoms 21:11 = modern 1 Kings 20:11) and follows the LXX/Syriac proverb 'let not the crooked boast like the upright' rather than MT's 'he who puts on armor'. Verify facing Syriac on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-027",
+			"categoryId": "sadness",
+			"sequence": 27,
+			"sourceNumber": "4.26",
+			"prompt": "Against a soul thrown into turmoil by demons that suddenly appear in the air.",
+			"response": "Do not be afraid, for those who are with us are more than those who are with them.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 6,
+					"verseStart": 16,
+					"display": "2 Kings 6:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aα (Book 4, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; verify full Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-028",
+			"categoryId": "sadness",
+			"sequence": 28,
+			"sourceNumber": "4.27",
+			"prompt": "Against a soul that does not believe that the air is full of holy angels who fight alongside us and are not seen by the demons.",
+			"response": "Then Elisha prayed and said, \"O Lord, open his eyes that he may see.\" So the Lord opened the eyes of the young man, and he saw; and behold, the mountain was full of horses and chariots of fire round about Elisha.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 6,
+					"verseStart": 17,
+					"display": "2 Kings 6:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aα–55aβ (Book 4, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Reg. 6, 17)'; verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-029",
+			"categoryId": "sadness",
+			"sequence": 29,
+			"sourceNumber": "4.28",
+			"prompt": "Against a thought that casts me into trembling and terror as though the demons were coming to fight against me.",
+			"response": "He who sits in the heavens laughs; the Lord holds them in derision. Then he will speak to them in his wrath, and terrify them in his fury.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 2,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "Psalm 2:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aβ (Book 4, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 2, 4–5)'; verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-030",
+			"categoryId": "sadness",
+			"sequence": 30,
+			"sourceNumber": "4.29",
+			"prompt": "To the Lord, concerning disturbing and loathsome visions that appear to us at night.",
+			"response": "Be gracious to me, O Lord, for I am languishing; O Lord, heal me, for my bones are troubled. My soul also is sorely troubled. But you, O Lord—how long? Turn, O Lord, save my life; deliver me for the sake of your steadfast love.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 6,
+					"verseStart": 2,
+					"verseEnd": 4,
+					"display": "Psalm 6:2–4 (LXX Psalm 6:3–5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aβ (Book 4, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 6, 3–5)' (LXX Psalm 6:3–5 = modern Psalm 6:2–4); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-031",
+			"categoryId": "sadness",
+			"sequence": 31,
+			"sourceNumber": "4.30",
+			"prompt": "Against thoughts that advise us to flee from the face of the malice of the demons and not to withstand them courageously in the contest.",
+			"response": "In the Lord I take refuge; how can you say to my soul, \"Flee like a bird to the mountains\"?",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 11,
+					"verseStart": 1,
+					"display": "Psalm 11:1 (LXX Psalm 10:1)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55aβ–55bα (Book 4, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 10, 1)' (LXX Psalm 10:1 = modern Psalm 11:1); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-032",
+			"categoryId": "sadness",
+			"sequence": 32,
+			"sourceNumber": "4.31",
+			"prompt": "To the Lord, concerning the supposition that the demons are about to come against us in the night.",
+			"response": "Arise, O Lord, confront them and trip them up, and deliver my soul from the ungodly and from the sword.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 17,
+					"verseStart": 13,
+					"display": "Psalm 17:13 (LXX Psalm 16:13)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bα (Book 4, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). LXX Psalm 16:13 corresponds to modern Psalm 17:13; verify facing Syriac on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-033",
+			"categoryId": "sadness",
+			"sequence": 33,
+			"sourceNumber": "4.32",
+			"prompt": "Against a soul terrified by frightening voices and noises and by the disturbance of the demons.",
+			"response": "Some boast of chariots, and some of horses; but we boast of the name of the Lord our God. They will collapse and fall; but we shall rise and stand upright.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 20,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Psalm 20:7–8 (LXX Psalm 19:8–9)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bα (Book 4, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 19, 8 f.)' (LXX Psalm 19:8–9 = modern Psalm 20:7–8); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-034",
+			"categoryId": "sadness",
+			"sequence": 34,
+			"sourceNumber": "4.33",
+			"prompt": "Against demons that cling to our bodies at night and strike our limbs in the likeness of scorpions.",
+			"response": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid? When evildoers assail me to eat up my flesh, my adversaries and foes, they shall stumble and fall.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 27,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Psalm 27:1–2 (LXX Psalm 26:1–2)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bα (Book 4, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 26, 1 f.)' (LXX Psalm 26:1–2 = modern Psalm 27:1–2); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-035",
+			"categoryId": "sadness",
+			"sequence": 35,
+			"sourceNumber": "4.34",
+			"prompt": "Against demons that suddenly peer down upon us from the air like Indians.",
+			"response": "Though a host encamp against me, my heart shall not fear; though war arise against me, yet I will be confident.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 27,
+					"verseStart": 3,
+					"display": "Psalm 27:3 (LXX Psalm 26:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bβ (Book 4, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's retroversion prints 'Ἰνδοὶ (Αἰθίοπες)' — the parenthetical is his alternative rendering of the Syriac ethnonym (the Syriac face, p. 506, is not legible at this resolution); the base text's reading is 'Indians'. His Greek retroversion gives citation-only '+ (ψ 26, 3)' (LXX Psalm 26:3 = modern Psalm 27:3); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-036",
+			"categoryId": "sadness",
+			"sequence": 36,
+			"sourceNumber": "4.35",
+			"prompt": "To the Lord, concerning the demon of sadness drawing near to me, which alone does not produce desire, but works entirely in the head and in the back, sometimes with thoughts that bring sadness, and sometimes without seeking thoughts, reducing the soul to great and useless affliction.",
+			"response": "Shelter me and keep me from my enemies; surround me with glory and deliverance, that I may understand you.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 32,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Psalm 32:7–8 (LXX Psalm 31:7–8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bβ (Book 4, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg notes '(cf. ψ 31, 7 f.)' (LXX Psalm 31:7–8 = modern Psalm 32:7–8); the Syriac quotation diverges substantially from standard LXX/MT wording and should be verified on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-037",
+			"categoryId": "sadness",
+			"sequence": 37,
+			"sourceNumber": "4.36",
+			"prompt": "To the Lord, concerning demons that fall upon the skin of the body and place burns like fire upon it and make circular marks as if from cupping-glasses, which indeed I have often seen with my own eyes and marveled at.",
+			"response": "Contend, O Lord, with those who contend with me; fight against those who fight against me! Take hold of shield and buckler, and rise for my help!",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 35,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Psalm 35:1–2 (LXX Psalm 34:1–2)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506–507; BL Add. 14578 fol. 55bβ (Book 4, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '(ψ 34, 1–2)' (LXX Psalm 34:1–2 = modern Psalm 35:1–2); verify facing Syriac quotation on p. 506 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-038",
+			"categoryId": "sadness",
+			"sequence": 38,
+			"sourceNumber": "4.37",
+			"prompt": "To the Lord, concerning the demon of sadness that alters the mind and fixes it fast in a single preoccupation full of severe affliction; and this is a sign of great folly.",
+			"response": "Restore my soul from their ravages, my only life from the lions.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 35,
+					"verseStart": 17,
+					"display": "Psalm 35:17 (LXX Psalm 34:17)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 506, 508 (Syriac), 507 (Greek retroversion); BL Add. 14578 fol. 56aα (Book 4, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.' and cites LXX Psalm 34:17 (= modern Psalm 35:17); verify the Syriac, which begins at the foot of p. 506 and continues on the first five lines of p. 508, during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-039",
+			"categoryId": "sadness",
+			"sequence": 39,
+			"sourceNumber": "4.38",
+			"prompt": "Against a thought that says to me with threats that in the night sword-bearing demons are coming.",
+			"response": "Their sword shall enter their own heart, and their bows shall be broken.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 15,
+					"display": "Psalm 37:15 (LXX Psalm 36:15)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aα (Book 4, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 36, 15)' (LXX Psalm 36:15 = modern Psalm 37:15); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-040",
+			"categoryId": "sadness",
+			"sequence": 40,
+			"sourceNumber": "4.39",
+			"prompt": "Against a thought that prophesies about a blow that will be inflicted on me by the demons.",
+			"response": "For I am ready for scourges, and my pain is ever before me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 38,
+					"verseStart": 17,
+					"display": "Psalm 38:17 (LXX Psalm 37:18)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aα (Book 4, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 37, 18)' (LXX Psalm 37:18 = modern Psalm 38:17, where LXX reads 'for scourges' vs MT 'to fall'); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-041",
+			"categoryId": "sadness",
+			"sequence": 41,
+			"sourceNumber": "4.40",
+			"prompt": "Against a soul that in a time of sadness seeks to find spiritual words in prayer.",
+			"response": "Do not forsake me, O Lord! O my God, be not far from me! Make haste to help me, O Lord, my salvation!",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 38,
+					"verseStart": 21,
+					"verseEnd": 22,
+					"display": "Psalm 38:21–22 (LXX Psalm 37:22–23)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aα (Book 4, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 37, 22 f.)' (LXX Psalm 37:22–23 = modern Psalm 38:21–22); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-042",
+			"categoryId": "sadness",
+			"sequence": 42,
+			"sourceNumber": "4.41",
+			"prompt": "To the Lord, concerning demons that have burned the sinews of the body.",
+			"response": "Remove your stroke from me; I am spent by the blows of your hand.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 39,
+					"verseStart": 10,
+					"display": "Psalm 39:10 (LXX Psalm 38:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aβ (Book 4, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 38, 11)' (LXX Psalm 38:11 = modern Psalm 39:10); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-043",
+			"categoryId": "sadness",
+			"sequence": 43,
+			"sourceNumber": "4.42",
+			"prompt": "Against a soul, concerning a thought of sadness that depicts before our eyes the old age of our father, the weakness of our mother, and the inconsolable grief of our relatives.",
+			"response": "Their words were softer than oil … yet they were darts.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 55,
+					"verseStart": 21,
+					"display": "Psalm 55:21 (LXX Psalm 54:22)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aβ (Book 4, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg prints 'ἡπαλύνθησαν οἱ λόγοι αὐτῶν κτλ (ψ 54, 22)' — plural 'their words', not 'his' — and abbreviates after the first clause; the second clause follows the LXX ('βολίδες', 'darts'), not the MT's 'drawn swords', and is not printed in the edited text (LXX Psalm 54:22 = modern Psalm 55:21). Verify facing Syriac on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-044",
+			"categoryId": "sadness",
+			"sequence": 44,
+			"sourceNumber": "4.43",
+			"prompt": "To the Lord, concerning a demon that threatens me in my mind with madness and folly, to the shame of both myself and those who seek the Lord through the monastic way of life.",
+			"response": "Let not those who hope in you be put to shame through me, O Lord God of hosts; let not those who seek you be brought to dishonor through me, O God of Israel.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 69,
+					"verseStart": 6,
+					"display": "Psalm 69:6 (LXX Psalm 68:7)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aβ (Book 4, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 68, 7)' (LXX Psalm 68:7 = modern Psalm 69:6); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-045",
+			"categoryId": "sadness",
+			"sequence": 45,
+			"sourceNumber": "4.44",
+			"prompt": "Against a soul that does not understand what the rulers of the demons say about those who have been abandoned by the Lord.",
+			"response": "For my enemies speak concerning me, those who watch for my life consult together, and say, \"God has forsaken him; pursue and seize him, for there is none to deliver him.\"",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 71,
+					"verseStart": 10,
+					"verseEnd": 11,
+					"display": "Psalm 71:10–11 (LXX Psalm 70:10–11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56aβ–56bα (Book 4, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 70, 10 f.)' (LXX Psalm 70:10–11 = modern Psalm 71:10–11); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-046",
+			"categoryId": "sadness",
+			"sequence": 46,
+			"sourceNumber": "4.45",
+			"prompt": "To the Lord, concerning wild beasts that appear as though flying in the air and make themselves come out from the walls, we ought to say what the Egyptian elder, the blessed Macarius, opened his mouth and said.",
+			"response": "Do not deliver the soul of your dove to the wild beasts; do not forget the life of your poor forever.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 74,
+					"verseStart": 19,
+					"display": "Psalm 74:19 (LXX Psalm 73:19)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bα (Book 4, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 73, 19)' (LXX Psalm 73:19 = modern Psalm 74:19, where LXX reads 'a soul that confesses you' vs MT 'your dove'); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-047",
+			"categoryId": "sadness",
+			"sequence": 47,
+			"sourceNumber": "4.46",
+			"prompt": "Against a soul not persuaded of what the impure demons say to one another about us.",
+			"response": "They say, \"Come, let us wipe them out as a nation; let the name of Israel be remembered no more!\"",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 83,
+					"verseStart": 4,
+					"display": "Psalm 83:4 (LXX Psalm 82:5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bα (Book 4, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 82, 5)' (LXX Psalm 82:5 = modern Psalm 83:4); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-048",
+			"categoryId": "sadness",
+			"sequence": 48,
+			"sourceNumber": "4.47",
+			"prompt": "Against demons that gradually begin to take the likeness of loathsome images and peer down from the air, we ought to answer what the righteous and blessed Antony answered, saying.",
+			"response": "The Lord is on my side to help me; I shall look in triumph on those who hate me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 118,
+					"verseStart": 7,
+					"display": "Psalm 118:7 (LXX Psalm 117:7)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bα (Book 4, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 117, 7)' (LXX Psalm 117:7 = modern Psalm 118:7); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-049",
+			"categoryId": "sadness",
+			"sequence": 49,
+			"sourceNumber": "4.48",
+			"prompt": "Against a demon that flared up like fire and, changing shape again, dissolved in smoke.",
+			"response": "We have escaped as a bird from the snare of the fowlers; the snare is broken, and we have escaped! Our help is in the name of the Lord, who made heaven and earth.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 124,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Psalm 124:7–8 (LXX Psalm 123:7–8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bα (Book 4, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 123, 7 f.)' (LXX Psalm 123:7–8 = modern Psalm 124:7–8); verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-050",
+			"categoryId": "sadness",
+			"sequence": 50,
+			"sourceNumber": "4.49",
+			"prompt": "To the Lord, concerning a demon that threatens me that it will burn me up with blazing fire.",
+			"response": "Burning coals shall fall upon them; they shall fall into the fire and shall not be able to stand.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 140,
+					"verseStart": 10,
+					"display": "Psalm 140:10 (LXX Psalm 139:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bβ (Book 4, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). LXX Psalm 139:11 corresponds to modern Psalm 140:10; verify facing Syriac on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-051",
+			"categoryId": "sadness",
+			"sequence": 51,
+			"sourceNumber": "4.50",
+			"prompt": "Against a thought that says to me that the path leading up to the knowledge of Jesus Christ is full of great danger and affliction.",
+			"response": "The sluggard says, \"There is a lion outside! I shall be slain in the streets!\"",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 13,
+					"display": "Proverbs 22:13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bβ (Book 4, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 22, 13)'; verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-052",
+			"categoryId": "sadness",
+			"sequence": 52,
+			"sourceNumber": "4.51",
+			"prompt": "Against a soul that does not know that the devil cannot even approach a beast of burden without God's command.",
+			"response": "You have blessed the work of his hands, and his possessions have increased in the land. But put forth your hand now, and touch all that he has, and he will curse you to your face.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 1,
+					"verseStart": 10,
+					"verseEnd": 11,
+					"display": "Job 1:10–11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bβ (Book 4, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; verify full Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-053",
+			"categoryId": "sadness",
+			"sequence": 53,
+			"sourceNumber": "4.52",
+			"prompt": "Against a soul that does not know that after temptations have come upon it through thoughts, Satan hastens to ask God to give him power over the body.",
+			"response": "Then Satan answered the Lord, \"Skin for skin! All that a man has he will give for his life. But put forth your hand now, and touch his bone and his flesh, and he will curse you to your face.\"",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 2,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "Job 2:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 56bβ–57aα (Book 4, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Job. 2, 4 f.)'; verify facing Syriac quotation on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-054",
+			"categoryId": "sadness",
+			"sequence": 54,
+			"sourceNumber": "4.53",
+			"prompt": "Against thoughts that shake us by prophesying to us that in the night demons will come in the form of stars and appear in the cell and burn your eyes and faces; in this time of temptation it benefits us to kneel, persevere in prayer, and turn our face away so as not to look upon them as they strive to throw us into turmoil.",
+			"response": "Let darkness cover that night; let the stars of its dawn be darkened; let it wait for light and have none, nor see the morning star rising.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 3,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Job 3:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 508–509; BL Add. 14578 fol. 57aα (Book 4, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg cites 'Job. 3, 8 f.' though the opening clause aligns with Job 3:6 and the rest with Job 3:9; verify facing Syriac on p. 508 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-055",
+			"categoryId": "sadness",
+			"sequence": 55,
+			"sourceNumber": "4.54",
+			"prompt": "Against a thought that prophesies to me that death at the hands of the demons will befall me.",
+			"response": "If a man dies, shall he live again? All the days of my service I would wait, till my release should come.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 14,
+					"verseStart": 14,
+					"display": "Job 14:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57aα (Book 4, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Job. 14, 14)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-056",
+			"categoryId": "sadness",
+			"sequence": 56,
+			"sourceNumber": "4.55",
+			"prompt": "Against an evil spirit that opposes my soul, pointing out to me its former sins and striving to cast sadness into it.",
+			"response": "Rejoice not over me, O my enemy; when I fall, I shall rise; when I sit in darkness, the Lord will be a light to me.",
+			"scriptureReferences": [
+				{
+					"book": "Micah",
+					"chapter": 7,
+					"verseStart": 8,
+					"display": "Micah 7:8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57aα–57aβ (Book 4, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Micha 7, 8)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-057",
+			"categoryId": "sadness",
+			"sequence": 57,
+			"sourceNumber": "4.56",
+			"prompt": "Against a soul that does not courageously endure the demon which comes suddenly at the time of prayer, settles upon the shoulders and neck, tickles the ears, and pricks the nostrils.",
+			"response": "The Lord is good to those who wait for him, a stronghold in the day of trouble; and he knows those who take refuge in him.",
+			"scriptureReferences": [
+				{
+					"book": "Nahum",
+					"chapter": 1,
+					"verseStart": 7,
+					"display": "Nahum 1:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57aβ (Book 4, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg places '(?)' after 'μεταφρενων' (\"shoulders/upper back\") and abbreviates the verse with 'κτλ.'; his Greek prints only 'χρηστὸς κύριος τοῖς ὑπομένουσιν ἐν ἡμέρᾳ κτλ (Nah. 1, 7)', so the 'stronghold … he knows those who take refuge in him' clauses rest on the Syriac alone and are not controlled by the retroversion. Verify facing Syriac on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-058",
+			"categoryId": "sadness",
+			"sequence": 58,
+			"sourceNumber": "4.57",
+			"prompt": "Against a soul that desires to learn what will happen to the demons on the day of judgment and to what kind of torment they will be handed over; concerning this torment the prophet speaks mystically, saying.",
+			"response": "And this shall be the plague with which the Lord will smite all the peoples that wage war against Jerusalem: their flesh shall rot while they are still on their feet, their eyes shall rot in their sockets, and their tongues shall rot in their mouths.",
+			"scriptureReferences": [
+				{
+					"book": "Zechariah",
+					"chapter": 14,
+					"verseStart": 12,
+					"display": "Zechariah 14:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57aβ (Book 4, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Zach. 14, 12)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-059",
+			"categoryId": "sadness",
+			"sequence": 59,
+			"sourceNumber": "4.58",
+			"prompt": "Against demons that suddenly kindle fire and cause disturbance with confused voices; though they cast the soul into trembling, they did not let it fall in dread of them; it is fitting for us to say what our holy father Macarius also answered them, saying:",
+			"response": "Be dismayed, you nations, and be defeated, and give ear, all you farthest parts of the earth; grow strong and be defeated; take counsel together, and it shall come to nothing; speak a word, and it shall not stand, because of Emmanuel.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 8,
+					"verseStart": 9,
+					"verseEnd": 10,
+					"display": "Isaiah 8:9–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bα (Book 4, no. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). The closing clause renders 'because of Emmanuel', which Frankenberg's retroversion gives as 'διὰ ἐμμανουήλ' (p. 511), following the Syriac; the LXX does not read 'because of Emmanuel' but \"ὅτι μεθ' ἡμῶν ὁ θεός\" ('for God is with us'). Verify facing Syriac on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-060",
+			"categoryId": "sadness",
+			"sequence": 60,
+			"sourceNumber": "4.59",
+			"prompt": "Against thoughts that come upon us because of the weakness that the demons produce in us.",
+			"response": "And I did not turn backward nor contradict; I gave my back to the smiters, and my cheeks to those who pulled out the beard; I hid not my face from shame and spitting.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 50,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Isaiah 50:5–6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bα (Book 4, no. 59)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Note that the manuscript rubric prints 'ιερεμ.' (Jeremiah) here even though the verse is Isaiah 50:5–6; Frankenberg also abbreviates with 'κτλ.'. Verify facing Syriac on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-061",
+			"categoryId": "sadness",
+			"sequence": 61,
+			"sourceNumber": "4.60",
+			"prompt": "Against the thought of a soul saddened over its friends and relatives who reproach it for not sharing its possessions with them, while it receives no consolation from them.",
+			"response": "Fear not the reproach of men, and be not dismayed at their revilings.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 51,
+					"verseStart": 7,
+					"display": "Isaiah 51:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bβ (Book 4, no. 60)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg abbreviates with 'κτλ.'; verify full Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-062",
+			"categoryId": "sadness",
+			"sequence": 62,
+			"sourceNumber": "4.61",
+			"prompt": "Against a soul that does not understand that vain thoughts engender fear and trembling within it and darken the holy light that gives confidence to the mind.",
+			"response": "Keep far from injustice, and you shall not fear; and from terror, for it shall not come near you.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 54,
+					"verseStart": 14,
+					"display": "Isaiah 54:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bβ (Book 4, no. 61)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg follows LXX ('ἀπέχου ἀπὸ ἀδίκου') and abbreviates with 'κτλ.'; verify facing Syriac on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-063",
+			"categoryId": "sadness",
+			"sequence": 63,
+			"sourceNumber": "4.62",
+			"prompt": "Against a soul trembling at flashes of lightning occurring on the walls.",
+			"response": "Do not be afraid of them, for I am with you to deliver you, says the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 1,
+					"verseStart": 8,
+					"display": "Jeremiah 1:8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bβ (Book 4, no. 62)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jerem. 1, 8)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-064",
+			"categoryId": "sadness",
+			"sequence": 64,
+			"sourceNumber": "4.63",
+			"prompt": "To the Lord, concerning thoughts of sadness that lead the mind away into an abyss full of the dead and imprint loathsome visions upon the heart; and this is a sign of a soul cast into perils.",
+			"response": "Why is my sadness mighty and my wound severe, refusing to be healed? And my heart has become like deceitful water that cannot be trusted.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 15,
+					"verseStart": 18,
+					"display": "Jeremiah 15:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 57bβ–58aα (Book 4, no. 63)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg renders 'my heart has become like water' reflecting Syriac wording and abbreviates with 'κτλ.'; verify facing Syriac on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-065",
+			"categoryId": "sadness",
+			"sequence": 65,
+			"sourceNumber": "4.64",
+			"prompt": "To the Lord, concerning demons that say to us in our mind: \"Soon you will be put to shame in your conduct.\"",
+			"response": "Let those be put to shame who persecute me, but let me not be put to shame; let them be dismayed, but let me not be dismayed; bring upon them the day of evil; destroy them with double destruction!",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 17,
+					"verseStart": 18,
+					"display": "Jeremiah 17:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 58aα (Book 4, no. 64)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jerem. 17, 18)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-066",
+			"categoryId": "sadness",
+			"sequence": 66,
+			"sourceNumber": "4.65",
+			"prompt": "Against a soul growing cowardly because of battles with demons waged through physical touch.",
+			"response": "Like adamant harder than flint have I made your forehead; fear them not, nor be dismayed at their looks, for they are a rebellious house.",
+			"scriptureReferences": [
+				{
+					"book": "Ezekiel",
+					"chapter": 3,
+					"verseStart": 9,
+					"display": "Ezekiel 3:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 58aα (Book 4, no. 65)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Ezech. 3, 9)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-067",
+			"categoryId": "sadness",
+			"sequence": 67,
+			"sourceNumber": "4.66",
+			"prompt": "Against a soul not persuaded that the demons do not even have power over swine, though they boast, saying: \"We have power over human beings and enslave them according to our will.\"",
+			"response": "Now a herd of many swine was feeding at some distance from them. And the demons begged him, \"If you cast us out, send us away into the herd of swine.\" And he said to them, \"Go.\" So they came out and went into the swine; and behold, the whole herd rushed down the steep bank into the sea, and perished in the waters.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 8,
+					"verseStart": 30,
+					"verseEnd": 32,
+					"display": "Matthew 8:30–32"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 58aα (Book 4, no. 66)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 8, 30–32)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-068",
+			"categoryId": "sadness",
+			"sequence": 68,
+			"sourceNumber": "4.67",
+			"prompt": "Against a soul that does not understand that weakness of faith produces disturbance and cowardice in the heart.",
+			"response": "Let not your hearts be troubled; believe in God, believe also in me.",
+			"scriptureReferences": [
+				{
+					"book": "John",
+					"chapter": 14,
+					"verseStart": 1,
+					"display": "John 14:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 58aβ (Book 4, no. 67)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Joh. 14, 1)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-069",
+			"categoryId": "sadness",
+			"sequence": 69,
+			"sourceNumber": "4.68",
+			"prompt": "Against a soul that is saddened because it was reviled for the name of the Lord.",
+			"response": "Then they left the presence of the council, rejoicing that they were counted worthy to suffer dishonor for the name.",
+			"scriptureReferences": [
+				{
+					"book": "Acts",
+					"chapter": 5,
+					"verseStart": 41,
+					"display": "Acts 5:41"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 510–511; BL Add. 14578 fol. 58aβ (Book 4, no. 68)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (act. 5, 41)'; verify facing Syriac quotation on p. 510 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-070",
+			"categoryId": "sadness",
+			"sequence": 70,
+			"sourceNumber": "4.69",
+			"prompt": "Concerning affliction that arises from temptations.",
+			"response": "More than that, we rejoice in our sufferings, knowing that suffering produces endurance, and endurance produces character, and character produces hope, and hope does not disappoint us, because God's love has been poured into our hearts through the Holy Spirit who has been given to us.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 5,
+					"verseStart": 3,
+					"verseEnd": 5,
+					"display": "Romans 5:3–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58aβ (Book 4, no. 69)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Röm. 5, 3–5)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-071",
+			"categoryId": "sadness",
+			"sequence": 71,
+			"sourceNumber": "4.70",
+			"prompt": "Against a thought that prophesies to me that severe afflictions will come upon me from temptations.",
+			"response": "I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 8,
+					"verseStart": 18,
+					"display": "Romans 8:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bα (Book 4, no. 70)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Röm. 8, 18)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-072",
+			"categoryId": "sadness",
+			"sequence": 72,
+			"sourceNumber": "4.71",
+			"prompt": "Against the thought of a soul that supposes it is being tempted beyond what it is able to bear.",
+			"response": "No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your strength, but with the temptation will also provide the way of escape, that you may be able to endure it.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 10,
+					"verseStart": 13,
+					"display": "1 Corinthians 10:13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bα (Book 4, no. 71)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Cor. 10, 13)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-073",
+			"categoryId": "sadness",
+			"sequence": 73,
+			"sourceNumber": "4.72",
+			"prompt": "Against a soul, concerning a strange and unspeakable temptation—which I do not wish to disclose in words because of people who, out of both malice and ignorance, mock both serious and trivial accounts and do not believe that the demons visibly crush monks; for these people have no experience at all of battles with the demons, who receive authority from God by request to tempt us.",
+			"response": "Why, we felt that we had received the sentence of death; but that was to make us rely not on ourselves but on God who raises the dead; he delivered us from so deadly a peril, and he will deliver us; on him we have set our hope that he will deliver us again.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 1,
+					"verseStart": 9,
+					"verseEnd": 10,
+					"display": "2 Corinthians 1:9–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bα–58bβ (Book 4, no. 72)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 1, 9 f.)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-074",
+			"categoryId": "sadness",
+			"sequence": 74,
+			"sourceNumber": "4.73",
+			"prompt": "Against a demon that brings before me the sins of my youth.",
+			"response": "Therefore, if any one is in Christ, he is a new creation; the old has passed away, behold, the new has come.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 5,
+					"verseStart": 17,
+					"display": "2 Corinthians 5:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bβ (Book 4, no. 73)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 5, 17)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-075",
+			"categoryId": "sadness",
+			"sequence": 75,
+			"sourceNumber": "4.74",
+			"prompt": "Against thoughts of sadness that come upon us over temporary things, plunging the mind into great affliction and slaying it.",
+			"response": "For godly sadness produces a repentance that leads to salvation and brings no regret, but the sadness of the world produces death.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 7,
+					"verseStart": 10,
+					"display": "2 Corinthians 7:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bβ (Book 4, no. 74)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 7, 10)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-076",
+			"categoryId": "sadness",
+			"sequence": 76,
+			"sourceNumber": "4.75",
+			"prompt": "Against the thoughts of a soul that has grown weary in open warfare against the demons.",
+			"response": "Submit yourselves therefore to God. Resist the devil and he will flee from you.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 4,
+					"verseStart": 7,
+					"display": "James 4:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 58bβ (Book 4, no. 75)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jac. 4, 7)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "sadness-077",
+			"categoryId": "sadness",
+			"sequence": 77,
+			"sourceNumber": "4.76",
+			"prompt": "Against thoughts that expect the soul to be overwhelmed with terror by the demons and the body to fall into an incurable illness.",
+			"response": "Now who is there to harm you if you are zealous for what is right? But even if you do suffer for righteousness' sake, you will be blessed. Have no fear of them, nor be troubled, but in your hearts reverence Christ as Lord.",
+			"scriptureReferences": [
+				{
+					"book": "1 Peter",
+					"chapter": 3,
+					"verseStart": 13,
+					"verseEnd": 15,
+					"display": "1 Peter 3:13–15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aα (Book 4, no. 76)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Petr. 3, 13–15)'; verify facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 502–513 (Book 4 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}

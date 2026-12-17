@@ -1,0 +1,1852 @@
+{
+	"categoryId": "fornication",
+	"entries": [
+		{
+			"id": "fornication-001",
+			"categoryId": "fornication",
+			"sequence": 1,
+			"sourceNumber": "2.1",
+			"prompt": "Against a thought of fornication that pictures a married woman in my mind.",
+			"response": "You shall not covet your neighbor's wife.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 20,
+					"verseStart": 17,
+					"display": "Exodus 20:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42aα (Book 2, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-002",
+			"categoryId": "fornication",
+			"sequence": 2,
+			"sourceNumber": "2.2",
+			"prompt": "Against a thought of sadness that arises in us from the many temptations of fornication and destroys our hope, saying to us: \"What good do you expect after all this toil?\"",
+			"response": "If you indeed listen to my voice and do all that I say, I will be an enemy to your enemies and oppose those who oppose you; for my angel will go before you and bring you to the Amorites, and the Hittites, and the Perizzites, and the Canaanites, and the Girgashites, and the Hivites, and the Jebusites, and you shall blot them out.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 22,
+					"verseEnd": 23,
+					"display": "Exodus 23:22–23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42aα–42aβ (Book 2, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates the list of nations with 'κτλ.484. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-003",
+			"categoryId": "fornication",
+			"sequence": 3,
+			"sourceNumber": "2.3",
+			"prompt": "Against the thought that supposes wicked thoughts of fornication will flee from it in a single hour.",
+			"response": "I will not drive them out before you in one year, lest the land become desolate and the wild beasts of the earth multiply against you; little by little I will drive them out before you, until you increase and inherit the land.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 29,
+					"verseEnd": 30,
+					"display": "Exodus 23:29–30"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42aβ (Book 2, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.484. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-004",
+			"categoryId": "fornication",
+			"sequence": 4,
+			"sourceNumber": "2.4",
+			"prompt": "Against a thought of fornication claiming that youth can by no means cease from desires of fornication and offer pure thoughts to God.",
+			"response": "Everyone who is numbered in the census, from twenty years old and upward, shall give the offering to the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 30,
+					"verseStart": 14,
+					"display": "Exodus 30:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42aβ (Book 2, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-005",
+			"categoryId": "fornication",
+			"sequence": 5,
+			"sourceNumber": "2.5",
+			"prompt": "Against a thought of fornication that says youth is neither guilty nor blameworthy if it commits fornication or gladly entertains defiled thoughts.",
+			"response": "And the Lord said to Moses: Whoever has sinned against me, him I will blot out of my book.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 32,
+					"verseStart": 33,
+					"display": "Exodus 32:33"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42aβ–42bα (Book 2, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.484. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-006",
+			"categoryId": "fornication",
+			"sequence": 6,
+			"sourceNumber": "2.6",
+			"prompt": "Against the thought that does not strive to keep watch over the soul against fornication dwelling within it, but speaks and acts lawlessly with a woman pictured before its eyes.",
+			"response": "Hear, O Israel, and be careful to do it, that it may go well with you and that you may multiply greatly, just as the Lord God of your fathers has spoken to you, a land flowing with milk and honey.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 3,
+					"display": "Deuteronomy 6:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42bα (Book 2, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.484. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-007",
+			"categoryId": "fornication",
+			"sequence": 7,
+			"sourceNumber": "2.7",
+			"prompt": "Against the thought that seeks through impure desire to draw near to the demon of fornication.",
+			"response": "You shall fear the Lord your God, and him alone you shall serve, and by his name you shall swear.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 13,
+					"display": "Deuteronomy 6:13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42bα (Book 2, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-008",
+			"categoryId": "fornication",
+			"sequence": 8,
+			"sourceNumber": "2.8",
+			"prompt": "Against the soul crushed day and night by thoughts of fornication and casting away its hope of victory over them.",
+			"response": "Do not say in your mind: \"This nation is stronger than I; how shall I be able to destroy it?\" Do not fear them; remember well what the Lord your God did to Pharaoh and to all Egypt.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 7,
+					"verseStart": 17,
+					"verseEnd": 18,
+					"display": "Deuteronomy 7:17–18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 42bα–42bβ (Book 2, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.484. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-009",
+			"categoryId": "fornication",
+			"sequence": 9,
+			"sourceNumber": "2.9",
+			"prompt": "Against the thought of a soul distressed by mental representations of fornication—which the wicked passion of fornication divides into various images, gathering defiled thoughts and clinging to one of those enslaving thoughts so that it lingers over the wretched soul.",
+			"response": "Know therefore today that the Lord your God is the one who goes before you; he is a consuming fire; he will destroy them and turn them back from before you, and you shall destroy them swiftly as the Lord has spoken to you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 9,
+					"verseStart": 3,
+					"display": "Deuteronomy 9:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–487; BL Add. 14578 fol. 42bβ (Book 2, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-010",
+			"categoryId": "fornication",
+			"sequence": 10,
+			"sourceNumber": "2.10",
+			"prompt": "Against thoughts that quickly turn back to foods as soon as the spirit of fornication that has been assaulting them ceases for a little while, supposing on this account that they have attained the boundary of chastity.",
+			"response": "You shall not do as you are doing here today, each one whatever is pleasing in his own eyes; for you have not yet come to the rest and to the inheritance that the Lord your God is giving you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 12,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Deuteronomy 12:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 42bβ–43aα (Book 2, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.486. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-011",
+			"categoryId": "fornication",
+			"sequence": 11,
+			"sourceNumber": "2.11",
+			"prompt": "Against the soul that is shaken and trembling because of demons that touch its limbs—those who have been tested by this demon understand what is said.",
+			"response": "Your defender and your helper is God, and your boast is not in the sword; your enemies shall prove false to you, and you shall tread upon their necks.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 33,
+					"verseStart": 29,
+					"display": "Deuteronomy 33:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43aα (Book 2, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-012",
+			"categoryId": "fornication",
+			"sequence": 12,
+			"sourceNumber": "2.12",
+			"prompt": "Against the soul that has fallen from sadness into acedia and is no longer able to bear the defiled thoughts that stain its prayer.",
+			"response": "Arise, for this is the day in which the Lord has delivered Sisera into your hand; behold, the Lord goes out before you. And Barak went down from Mount Tabor, and ten thousand men after him. And the Lord routed Sisera and all his chariots and all his army with the edge of the sword before Barak.",
+			"scriptureReferences": [
+				{
+					"book": "Judges",
+					"chapter": 4,
+					"verseStart": 14,
+					"verseEnd": 15,
+					"display": "Judges 4:14–15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43aα (Book 2, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion prints only 'αναστηθι κτλ (Jud.486. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-013",
+			"categoryId": "fornication",
+			"sequence": 13,
+			"sourceNumber": "2.13",
+			"prompt": "Against the thought that is aroused by mental images of fornication and does not wish to shake them off altogether, nor perceives the bonds of sin and the craft of evil powers.",
+			"response": "And Delilah said: \"The Philistines are upon you, Samson.\" And he awoke from his sleep and said: \"I will go out as always and shake myself free.\" And he did not know that the Lord had departed from him. And the Philistines seized him and gouged out his eyes and bound him in bronze fetters and brought him down to Gaza, and he was grinding in the prison house.",
+			"scriptureReferences": [
+				{
+					"book": "Judges",
+					"chapter": 16,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Judges 16:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43aα–43aβ (Book 2, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-014",
+			"categoryId": "fornication",
+			"sequence": 14,
+			"sourceNumber": "2.14",
+			"prompt": "To an angel of the Lord who suddenly appeared in my mind and cooled the thought of fornication and drove away from it all the thoughts surrounding it.",
+			"response": "My heart has been established in the Lord, and my horn has been exalted in my God; my mouth has been opened wide against my enemies, because I rejoiced in your salvation.",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 2,
+					"verseStart": 1,
+					"display": "1 Samuel 2:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43aβ (Book 2, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Addressed 'To an angel of the Lord'. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-015",
+			"categoryId": "fornication",
+			"sequence": 15,
+			"sourceNumber": "2.15",
+			"prompt": "Against an impure demon of fornication that appeared to me at night in a loathsome vision in the likeness of a woman and did not prevail over my soul with its defiled desires.",
+			"response": "The bows of the mighty have been broken, and the weak have been girded with strength; those who were full have hired themselves out for bread, and those who were hungry have abounded.",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 2,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "1 Samuel 2:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43aβ–43bα (Book 2, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-016",
+			"categoryId": "fornication",
+			"sequence": 16,
+			"sourceNumber": "2.16",
+			"prompt": "Against the soul that does not wish to flee from impure desire and lingers in the thought of Nahash the Ammonite—whose name is interpreted as \"serpent.\"",
+			"response": "And all the men of Lachish said to Nahash: \"Make a covenant with us and we will serve you.\" And Nahash the Ammonite said to them: \"On this condition I will make a covenant with you: that I gouge out every right eye of yours and set you as a reproach upon all Israel.\"",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 11,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "1 Samuel 11:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bα (Book 2, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 486. The Syriac reads \"Lachish\" (Frankenberg Greek: Lachis) where the biblical text has \"Jabesh\" (1 Sam 11:1); the witness reading is preserved, not harmonized."
+		},
+		{
+			"id": "fornication-017",
+			"categoryId": "fornication",
+			"sequence": 17,
+			"sourceNumber": "2.17",
+			"prompt": "Against a demon of fornication that seeks through thoughts to corrupt and defile my chastity.",
+			"response": "Far be it from me from the Lord that I should give you the inheritance of my fathers.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 21,
+					"verseStart": 3,
+					"display": "1 Kings 21:3 (LXX 3 Kingdoms 20:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bα (Book 2, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints 'μη γενοιτο κτλ (1 Reg.486. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-018",
+			"categoryId": "fornication",
+			"sequence": 18,
+			"sourceNumber": "2.18",
+			"prompt": "Against the soul that supposes it is being tested by the demon of fornication beyond its strength.",
+			"response": "And David longed and said: \"Who will give me water to drink from the well of Bethlehem that is at the gate?\" And the three broke through into the camp of the Philistines, and drew water from the well of Bethlehem that is at the gate, and took and brought it to David; and he would not drink, and poured them out to the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "1 Chronicles",
+					"chapter": 11,
+					"verseStart": 17,
+					"verseEnd": 19,
+					"display": "1 Chronicles 11:17–19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bα–43bβ (Book 2, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion omits the verse and cites '(cf. II Reg. 23, 35)' under the heading 'παραλειπομ.' (Chronicles).486 during human review. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-019",
+			"categoryId": "fornication",
+			"sequence": 19,
+			"sourceNumber": "2.19",
+			"prompt": "To the Lord, concerning thoughts of fornication that show us loathsome images in the night.",
+			"response": "O Lord, I said, O Lord, I am ashamed and confounded before you, for our iniquity is great above our heads and our guilt reaches up to heaven; from the days of our fathers we have been in great sin until this day.",
+			"scriptureReferences": [
+				{
+					"book": "Ezra",
+					"chapter": 9,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Ezra 9:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bβ (Book 2, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Addressed 'To the Lord'. Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-020",
+			"categoryId": "fornication",
+			"sequence": 20,
+			"sourceNumber": "2.20",
+			"prompt": "Against the soul that, after a fierce battle against thoughts of fornication, has acquired chastity and purity.",
+			"response": "The land that you are entering to inherit is a shifting land in the shifting of the peoples and the nations, who filled it from end to end with impurities.",
+			"scriptureReferences": [
+				{
+					"book": "Ezra",
+					"chapter": 9,
+					"verseStart": 11,
+					"display": "Ezra 9:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bβ (Book 2, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 486. The Syriac follows the LXX reading (metakinoumene / metakinesei, shifting/unsettled) rather than the Masoretic \"defiled with the uncleanness\"."
+		},
+		{
+			"id": "fornication-021",
+			"categoryId": "fornication",
+			"sequence": 21,
+			"sourceNumber": "2.21",
+			"prompt": "To the Lord, concerning the multitude of defiled thoughts that crush and compel us and distract our mind toward various faces.",
+			"response": "O Lord, how many are those who afflict me! Many rise up against me; many say to my soul: \"There is no salvation for you in your God.\" But you, O Lord, are my protector, my glory, and the one who lifts up my head.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 3,
+					"verseStart": 1,
+					"verseEnd": 3,
+					"display": "Psalm 3:1–3 (LXX 3:2–4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–487; BL Add. 14578 fol. 43bβ–44aα (Book 2, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 3:2 ff. (= modern Psalm 3:1–3). Cross-checked against Frankenberg 1912 scans pp. 484–487 (Book II batch 1 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-022",
+			"categoryId": "fornication",
+			"sequence": 22,
+			"sourceNumber": "2.22",
+			"prompt": "Against the soul that does not know that the force of anger is opposed to the thought of fornication—for anger is by nature from fire, whereas defiled thoughts are born from water.",
+			"response": "Be angry and do not sin; speak in your hearts and ponder upon your beds.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 4,
+					"verseStart": 4,
+					"display": "Psalm 4:4 (LXX 4:5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 486–489; BL Add. 14578 fol. 44aα (Book 2, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 4:5 (= modern Psalm 4:4). Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-023",
+			"categoryId": "fornication",
+			"sequence": 23,
+			"sourceNumber": "2.23",
+			"prompt": "Against impure thoughts that linger in us, frequently picturing loathsome images within us and binding our mind through desires of shameful limbs.",
+			"response": "Depart from me, all you workers of iniquity, for the Lord has heard the voice of my weeping; the Lord has heard my supplication; the Lord has accepted my prayer.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 6,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Psalm 6:8–9 (LXX 6:9–10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44aα (Book 2, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints only \"+ (ψ 6, 9 f.)\" in Greek (= modern Psalm 6:8–9); the Syriac prints the full quotation and reads \"our mind\" without \"passionate\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-024",
+			"categoryId": "fornication",
+			"sequence": 24,
+			"sourceNumber": "2.24",
+			"prompt": "To the Lord, concerning a demon of fornication that, when unable to harm us through bodily desire, then displays to us in our mind a monk or a minister of God.",
+			"response": "The enemy's swords have failed forever; you have destroyed cities, and their memory has perished from them, and the Lord abides forever.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 9,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Psalm 9:6–7 (LXX 9:7–8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44aβ (Book 2, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 9:7 f. (= modern Psalm 9:6–7). The Syriac reads \"a monk or a minister (deacon) of God\" where Frankenberg's Greek has \"committing that defiled sin\", and keeps \"from them\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-025",
+			"categoryId": "fornication",
+			"sequence": 25,
+			"sourceNumber": "2.25",
+			"prompt": "To the Lord, concerning the defiled demon of fornication that openly approaches the thighs of those striving to withdraw from it, suddenly seizing their mind through frenzy and altering the soul with a multitude of violent thoughts of fornication. When we are tested by this demon, it is very helpful to leap up at once and walk briskly and frequently inside our cell—let him who is able to understand, understand.",
+			"response": "Enlighten my eyes, lest I sleep in death, lest my enemy say: \"I have prevailed against him,\" and my adversaries rejoice if I am shaken.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 13,
+					"verseStart": 3,
+					"verseEnd": 4,
+					"display": "Psalm 13:3–4 (LXX 12:4–5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44aβ–44bα (Book 2, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 12:4 f. (= modern Psalm 13:3–4) and abbreviates with κτλ.; the Syriac prints the full verse and reads \"their mind\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-026",
+			"categoryId": "fornication",
+			"sequence": 26,
+			"sourceNumber": "2.26",
+			"prompt": "Against the soul that supposes thoughts of fornication are stronger than the commandments of God given to us to destroy this passion.",
+			"response": "I will beat them fine as dust before the face of the wind; I will trample them down like mud in the streets.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 18,
+					"verseStart": 42,
+					"display": "Psalm 18:42 (LXX 17:43)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44bα (Book 2, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints only \"+ (ψ 17, 43)\" in Greek (= modern Psalm 18:42); the Syriac prints the full verse. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-027",
+			"categoryId": "fornication",
+			"sequence": 27,
+			"sourceNumber": "2.27",
+			"prompt": "To the Lord, concerning a demon that suddenly falls upon the body and is unable to conquer the mind through the impure thoughts it brings.",
+			"response": "You have turned my mourning into joy; you have loosed my sackcloth and girded me with gladness, so that I may sing glory to you and not feel compunction.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 30,
+					"verseStart": 11,
+					"verseEnd": 12,
+					"display": "Psalm 30:11–12 (LXX 29:12–13)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44bα (Book 2, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 29:12 f. (= modern Psalm 30:11–12). The Syriac reads \"and not feel compunction\" (matching LXX), not MT/WEB \"be silent\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-028",
+			"categoryId": "fornication",
+			"sequence": 28,
+			"sourceNumber": "2.28",
+			"prompt": "Against the thought that says to me that the demon of fornication will put you to shame if you resist it.",
+			"response": "Let those who seek my soul be put to shame and confounded; let those who devise evil against me be turned back and disgraced.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 35,
+					"verseStart": 4,
+					"display": "Psalm 35:4 (LXX 34:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44bβ (Book 2, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints only \"+ (ψ 34, 4)\" in Greek (= modern Psalm 35:4). The Syriac addresses the reader in the second person (\"put you to shame\"), and its margin marks fol. 44bβ at the opening of 2.28. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-029",
+			"categoryId": "fornication",
+			"sequence": 29,
+			"sourceNumber": "2.29",
+			"prompt": "Against the thought that threatens me that another demon of fornication—harsher, swifter, and stronger than the first—will be sent against you, which will easily overpower and drag your soul into actual sin.",
+			"response": "[Scripture quotation omitted in the Syriac witness; Frankenberg cites Psalm 35:5–6 (LXX 34:5–6).]",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 35,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Psalm 35:5–6 (LXX 34:5–6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44bβ (Book 2, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Neither the Syriac (p. 488 lines 21–25) nor Frankenberg's Greek prints the text of Psalm 35:5–6; only the citation is given, so no wording is supplied. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-030",
+			"categoryId": "fornication",
+			"sequence": 30,
+			"sourceNumber": "2.30",
+			"prompt": "Against the soul that in a time of affliction from thoughts of fornication despises sackcloth and does not remember David doing this very thing for our instruction when he says:",
+			"response": "But as for me, in their sickness I put on sackcloth and humbled my soul with fasting, and my prayer shall return to my bosom.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 35,
+					"verseStart": 13,
+					"display": "Psalm 35:13 (LXX 34:13)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 44bβ–45aα (Book 2, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 34:13 (= modern Psalm 35:13) with κτλ.; the Syriac prints the full verse and reads \"in their sickness\". Fol. 45aα falls inside 2.30 in the Syriac margin but inside 2.31 in the Greek column. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-031",
+			"categoryId": "fornication",
+			"sequence": 31,
+			"sourceNumber": "2.31",
+			"prompt": "Against the soul that grieves because impure thoughts remain in it and does not expect victory over them, seeing that one of the defiled images is fixed in its mind and continually crushes it.",
+			"response": "Yet a little while, and the sinner will be no more; and you will search his place and not find it.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 10,
+					"display": "Psalm 37:10 (LXX 36:10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 45aα (Book 2, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 36:10 (= modern Psalm 37:10) with κτλ.; the Syriac prints the full verse without \"you will look for the sinner\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-032",
+			"categoryId": "fornication",
+			"sequence": 32,
+			"sourceNumber": "2.32",
+			"prompt": "Against a demon of fornication that takes the form of a naked woman's beauty, walking seductively and indulging sensually with her whole body foully, seizing the mind of many and making them forget better things.",
+			"response": "Therefore God will pull you down forever, pluck you up from your dwelling, and uproot your root from the land of the living.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 52,
+					"verseStart": 5,
+					"display": "Psalm 52:5 (LXX 51:7)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 45aα (Book 2, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 51:7 (= modern Psalm 52:5). The Syriac uses madʿā (\"mind\"), where Frankenberg's Greek has φρόνησιν. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-033",
+			"categoryId": "fornication",
+			"sequence": 33,
+			"sourceNumber": "2.33",
+			"prompt": "Against the thought that prophesies to me that I will fall from chastity and be put to shame before people.",
+			"response": "Let all who hate Zion be turned back and become like grass upon the housetops, which when the wind blows upon it is no more and not even its place is known.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 129,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Psalm 129:5–6 (LXX 128:5–6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–489; BL Add. 14578 fol. 45aα–45aβ (Book 2, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 128:5 f. (= modern Psalm 129:5–6); note blending with Ps 103:16 ('when the wind blows upon it'). Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-034",
+			"categoryId": "fornication",
+			"sequence": 34,
+			"sourceNumber": "2.34",
+			"prompt": "Against a demon of fornication that drew me at night through a dream toward a defiled deed and then in the daytime reproaches and insults us through thoughts.",
+			"response": "I also will laugh at their destruction and rejoice when terror and sudden ruin come upon them, and their calamity arrives like a storm.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 1,
+					"verseStart": 26,
+					"verseEnd": 27,
+					"display": "Proverbs 1:26–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 488–490; BL Add. 14578 fol. 45aβ (Book 2, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-035",
+			"categoryId": "fornication",
+			"sequence": 35,
+			"sourceNumber": "2.35",
+			"prompt": "Against thoughts that compel us to linger in conversation with a married woman, on the pretext that she visits us often or will be spiritually helped by us.",
+			"response": "Do not linger much with a strange woman.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 5,
+					"verseStart": 20,
+					"display": "Proverbs 5:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 489–490; BL Add. 14578 fol. 45aβ (Book 2, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-036",
+			"categoryId": "fornication",
+			"sequence": 36,
+			"sourceNumber": "2.36",
+			"prompt": "Against the thought that pictures within itself the likeness of a woman's beauty and eagerly wishes to converse with her or do something evil that ought never to happen—just as the holy John, the prophet of the Thebaid, recounted to us.",
+			"response": "Do not desire the beauty of a woman, nor be ensnared by her eyes, nor be taken captive by her eyelids; for the price of a prostitute is as much as a single loaf of bread.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 6,
+					"verseStart": 25,
+					"verseEnd": 26,
+					"display": "Proverbs 6:25–26"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45aβ–45bα (Book 2, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Mentions John of Lycopolis ('the holy John, prophet of the Thebaid'). Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-037",
+			"categoryId": "fornication",
+			"sequence": 37,
+			"sourceNumber": "2.37",
+			"prompt": "Against the thought that persuades me that we suffer no harm from looking at a prostitute.",
+			"response": "Can a man put fire in his bosom and his clothes not be burned? Or can someone walk on burning coals and his feet not be scorched? So he who goes in to a married woman and touches her will not be held guiltless.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 6,
+					"verseStart": 27,
+					"verseEnd": 29,
+					"display": "Proverbs 6:27–29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bα (Book 2, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-038",
+			"categoryId": "fornication",
+			"sequence": 38,
+			"sourceNumber": "2.38",
+			"prompt": "Against the soul that does not know the reason for temptations nor consider that when the demon of fornication departs from us defeated, it leaves behind perfect chastity in us.",
+			"response": "The crucible tests silver and the furnace gold, and the Lord tests hearts.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 17,
+					"verseStart": 3,
+					"display": "Proverbs 17:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bα (Book 2, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-039",
+			"categoryId": "fornication",
+			"sequence": 39,
+			"sourceNumber": "2.39",
+			"prompt": "Against an impure thought that entices and turns us back again to the sin for which we have often repented before the Lord.",
+			"response": "Like a dog returning to its own vomit, so is a fool in his folly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 26,
+					"verseStart": 11,
+					"display": "Proverbs 26:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bα–45bβ (Book 2, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-040",
+			"categoryId": "fornication",
+			"sequence": 40,
+			"sourceNumber": "2.40",
+			"prompt": "Against the thought that brings to our memory the house in which we yielded many fruits to Satan.",
+			"response": "The heart of the wise is in the house of mourning, and the heart of fools is in the house of mirth.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 7,
+					"verseStart": 4,
+					"display": "Ecclesiastes 7:4 (LXX 7:5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bβ (Book 2, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Eccl 7:5 (= modern Eccl 7:4). Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-041",
+			"categoryId": "fornication",
+			"sequence": 41,
+			"sourceNumber": "2.41",
+			"prompt": "Against the soul that encounters temptations of impure thoughts and does not seek to repel them through hunger, thirst, vigil, and prayer.",
+			"response": "If the spirit of the ruler rises against you, do not leave your place, for healing puts an end to great sins.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 10,
+					"verseStart": 4,
+					"display": "Ecclesiastes 10:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bβ (Book 2, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek abbreviates with κτλ.; the Syriac prints the full verse and reads \"healing\" (matching LXX ἴαμα), not MT/WEB \"calmness\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-042",
+			"categoryId": "fornication",
+			"sequence": 42,
+			"sourceNumber": "2.42",
+			"prompt": "To the holy angels, concerning impure thoughts that linger in the soul.",
+			"response": "Do not gaze at me because I am darkened, for the sun has scorched me.",
+			"scriptureReferences": [
+				{
+					"book": "Song of Solomon",
+					"chapter": 1,
+					"verseStart": 6,
+					"display": "Song of Solomon 1:6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 45bβ (Book 2, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Addressed 'To the holy angels'. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-043",
+			"categoryId": "fornication",
+			"sequence": 43,
+			"sourceNumber": "2.43",
+			"prompt": "Against the soul that supposes it is beyond its nature to guard the swift thought from committing fornication in its mind.",
+			"response": "For Job said: \"[Perhaps my sons have sinned and cursed God in their heart.]\"",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 1,
+					"verseStart": 5,
+					"display": "Job 1:5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aα (Book 2, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks the Syriac quotation of Job 1:5 with \"??\" before corrupt or uncertain text; the bracketed wording follows his 1912 Greek retroversion. Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-044",
+			"categoryId": "fornication",
+			"sequence": 44,
+			"sourceNumber": "2.44",
+			"prompt": "Against the soul that is terribly and unspeakably tested by the demon of fornication and, astounded in this temptation, marvels how this demon feels neither shame nor fear.",
+			"response": "Behold, there is a trial for a human being upon the earth, and his life is like the days of a hired laborer.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 7,
+					"verseStart": 1,
+					"display": "Job 7:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aα (Book 2, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. The Syriac reads \"his life\" (matching LXX) in Job 7:1b, not MT/WEB \"his days\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-045",
+			"categoryId": "fornication",
+			"sequence": 45,
+			"sourceNumber": "2.45",
+			"prompt": "Against the thought that prophesies to me concerning demons of fornication that they will come, touch our limbs, and set them ablaze.",
+			"response": "They search at midday as in darkness; they grope darkness and not light, and he makes them stagger like drunkards.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 5,
+					"verseStart": 14,
+					"display": "Job 5:14 (cf. Job 12:25)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aα (Book 2, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Job 5:14 conflated with Job 12:25 and marks (?) in the Greek because the Syriac omits the preposition \"in\" before \"darkness\" and \"light\". Cross-checked against Frankenberg 1912 scans pp. 488–491 (Book II batch 2 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-046",
+			"categoryId": "fornication",
+			"sequence": 46,
+			"sourceNumber": "2.46",
+			"prompt": "Against a demon of fornication that presses Israel to gather straw and stubble instead of wheat.",
+			"response": "Far be it from me to act ungodly before the Lord, and far be it from me to commit sin; for he repays a person according to his deeds.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 34,
+					"verseStart": 10,
+					"verseEnd": 11,
+					"display": "Job 34:10–11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aα–46aβ (Book 2, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-047",
+			"categoryId": "fornication",
+			"sequence": 47,
+			"sourceNumber": "2.47",
+			"prompt": "Against the soul that does not know from where these fiery thoughts are hurled into us.",
+			"response": "Out of his mouth go flaming torches, like coals of fire.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 41,
+					"verseStart": 19,
+					"display": "Job 41:19 (LXX 41:10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aβ (Book 2, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Job 41:10 (= modern Job 41:19). Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-048",
+			"categoryId": "fornication",
+			"sequence": 48,
+			"sourceNumber": "2.48",
+			"prompt": "Against a thought of fornication that says: \"I am neither harmed nor destroyed by hunger, thirst, and much fasting.\"",
+			"response": "He will destroy your root with famine, and your remnant shall be slain.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 14,
+					"verseStart": 30,
+					"display": "Isaiah 14:30"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aβ (Book 2, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-049",
+			"categoryId": "fornication",
+			"sequence": 49,
+			"sourceNumber": "2.49",
+			"prompt": "Against a demon that advises me in my mind to marry a woman and become a father of sons rather than struggle thus in hunger with thoughts of fornication.",
+			"response": "The fool speaks folly and his heart devises vanity, to practice lawlessness and speak error, to destroy a hungry soul and withhold drink from the thirsty.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 32,
+					"verseStart": 6,
+					"display": "Isaiah 32:6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–491; BL Add. 14578 fol. 46aβ (Book 2, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Syriac p. 490 reads \"to practice lawlessness\" and \"to destroy a hungry soul\", omitting MT \"against the Lord\"; Frankenberg p. 491 adds a parenthetical Peshitta collation note. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-050",
+			"categoryId": "fornication",
+			"sequence": 50,
+			"sourceNumber": "2.50",
+			"prompt": "To the Lord, concerning demons of fornication that draw pretexts for themselves from the Scriptures and from the narratives written in them.",
+			"response": "O mighty Lord, who tests the righteous, who understands kidneys and heart, let me see vengeance from you upon them, for to you I have revealed my cause.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 20,
+					"verseStart": 12,
+					"display": "Jeremiah 20:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–493; BL Add. 14578 fol. 46aβ–46bα (Book 2, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Addressed 'To the Lord'. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-051",
+			"categoryId": "fornication",
+			"sequence": 51,
+			"sourceNumber": "2.51",
+			"prompt": "To the Lord, concerning thoughts of fornication that linger within me.",
+			"response": "Her uncleanness was in her skirts; she did not consider her end, and she came down wondrously, with no one to comfort her. See, O Lord, my affliction, for the enemy has magnified himself.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 1,
+					"verseStart": 9,
+					"display": "Lamentations 1:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 490–493; BL Add. 14578 fol. 46bα (Book 2, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek prints \"(Thren. 1, 9).\" without \"+\"; Syriac p. 490 line 42–p. 492 line 1 is brief (~14–15 words without a ÷ separator before 2.52), so the full Lam 1:9 wording in response requires specialist Syriac verification. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-052",
+			"categoryId": "fornication",
+			"sequence": 52,
+			"sourceNumber": "2.52",
+			"prompt": "To the Lord, concerning a demon that stirred up a cursed thought against my soul at night and troubled every feature of my face.",
+			"response": "See, O Lord, and consider, for I have become despised.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 1,
+					"verseStart": 11,
+					"display": "Lamentations 1:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 46bα (Book 2, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Syriac p. 492 line 2 prints ÷ followed by a brief (~8–9 word) citation of Lam 1:11 diverging lexically from standard Peshitta; exact Syriac wording requires specialist verification. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-053",
+			"categoryId": "fornication",
+			"sequence": 53,
+			"sourceNumber": "2.53",
+			"prompt": "Against the soul that has fallen into loathsome visions of the night.",
+			"response": "Arise, cry out in the night at the beginning of the watches; pour out your heart like water before the face of the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 2,
+					"verseStart": 19,
+					"display": "Lamentations 2:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 46bα (Book 2, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek abbreviates with κτλ.; Syriac p. 492 lines 3–4 completes Lam 2:19a–b through \"of the Lord\" without continuing into v. 19c. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-054",
+			"categoryId": "fornication",
+			"sequence": 54,
+			"sourceNumber": "2.54",
+			"prompt": "To the Lord, concerning a demon of fornication that fixes the sight of a defiled image in my mind through the passion of desire.",
+			"response": "I called upon your name, O Lord; from the lowest pit you heard my voice; do not close your ear, but give me relief and save me. You drew near on the day I called upon you, and you said to me: \"Do not fear.\"",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 55,
+					"verseEnd": 57,
+					"display": "Lamentations 3:55–57"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 46bα–46bβ (Book 2, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Syriac p. 492 lines 5–6 prints full Lam 3:55–57 without \"and\" before \"from the lowest pit\"; Frankenberg's Greek \"(?)\" marks his rendering of the verb before \"your ear\". Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-055",
+			"categoryId": "fornication",
+			"sequence": 55,
+			"sourceNumber": "2.55",
+			"prompt": "Against a demon of fornication that, once the thoughts cease, begins to search and touch the limbs of the body—those who have been tested by this demon know what I mean. It helps those struggling with it in the time of battle to walk and pray in their cell for much of the night and day, snatching a little sleep while seated, to wear rough sackcloth, and to flee fullness of bread and water. And let those fighting this contest know that if in the power of the Lord they conquer this demon, they will possess an unshakeable chastity.",
+			"response": "Your kingdom has been taken from you, and they shall drive you out from among human beings, and your dwelling shall be with the wild beasts; [and grass ... they shall feed you ... until you know that] God [... of the earth ... and gives it to whomever he wills].",
+			"scriptureReferences": [
+				{
+					"book": "Daniel",
+					"chapter": 4,
+					"verseStart": 31,
+					"verseEnd": 32,
+					"display": "Daniel 4:31–32 (LXX/Theodotion 4:21–23)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 46bβ–47aα (Book 2, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Dan 4:21–23 Theod. (= modern Dan 4:31–32) and truncates with κτλ.; Syriac p. 492 lines 12–15 continues across fol. 47aα through the end of Dan 4:32 reading \"God\" and \"of the earth\". Bracketed continuation requires specialist Syriac transcription. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-056",
+			"categoryId": "fornication",
+			"sequence": 56,
+			"sourceNumber": "2.56",
+			"prompt": "Against a thought eager to commit sin through images of men or women established within it.",
+			"response": "Everyone who looks at a woman to desire her has already committed adultery with her in his heart.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 28,
+					"display": "Matthew 5:28"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aα (Book 2, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-057",
+			"categoryId": "fornication",
+			"sequence": 57,
+			"sourceNumber": "2.57",
+			"prompt": "Against the soul tested by impure thoughts of fornication and unwilling to keep vigil and pray.",
+			"response": "Watch and pray, that you may not enter into temptation; the spirit is willing, but the flesh is weak.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 26,
+					"verseStart": 41,
+					"display": "Matthew 26:41"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aα (Book 2, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek prints only \"+ (Mt. 26, 41)\"; Syriac p. 492 lines 17–18 quotes Matt 26:41 in full without \"indeed\". Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-058",
+			"categoryId": "fornication",
+			"sequence": 58,
+			"sourceNumber": "2.58",
+			"prompt": "Against thoughts that at one time drive us into marketplaces and at another force us to wander outside the marketplaces.",
+			"response": "Do not be deceived: neither fornicators, nor [idolaters], nor [adulterers/effeminate], nor those who lie with males, nor the greedy, nor thieves, nor drunkards, nor robbers shall inherit the kingdom of God.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 6,
+					"verseStart": 9,
+					"verseEnd": 10,
+					"display": "1 Corinthians 6:9–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aα (Book 2, no. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek abbreviates with κτλ.; Syriac p. 492 lines 18–19 prints 1 Cor 6:9–10 through \"kingdom of God\" (placing \"the greedy\" before \"thieves\", Peshitta-style, and using \"fornicators\"). Exact single-word items in line 18 slots 2–3 require specialist verification. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-059",
+			"categoryId": "fornication",
+			"sequence": 59,
+			"sourceNumber": "2.59",
+			"prompt": "Against thoughts that establish fornication in our heart, which the Lord sees as already committed.",
+			"response": "Nor let us commit fornication, as some of them committed fornication, and twenty-four thousand fell in a single day.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 10,
+					"verseStart": 8,
+					"display": "1 Corinthians 10:8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aα–47aβ (Book 2, no. 59)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Syriac p. 492 lines 20–21 reads \"twenty-four thousand\" (noted by Frankenberg p. 493: \"aber εικοσιτεσσαρες\"); witness reading is preserved rather than harmonized to 23,000. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-060",
+			"categoryId": "fornication",
+			"sequence": 60,
+			"sourceNumber": "2.60",
+			"prompt": "Against impure thoughts that at one time hand us over to dreams and at another begin by day to picture a vision of images in our mind.",
+			"response": "For know this, that everyone who is a fornicator, or impure, or greedy—who is an idolater—has no inheritance in the kingdom of Christ and of God.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 5,
+					"verseStart": 5,
+					"display": "Ephesians 5:5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aβ (Book 2, no. 60)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek prints only \"+ (Eph. 5, 5)\"; Syriac p. 492 lines 22–24 quotes Eph 5:5 in full reading \"fornicator\" without \"with certainty\". Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-061",
+			"categoryId": "fornication",
+			"sequence": 61,
+			"sourceNumber": "2.61",
+			"prompt": "Against the thought that supposes temptations come from God.",
+			"response": "Let no one say when he is tempted, \"I am being tempted by God\"; for God cannot be tempted by evil, and he himself tempts no one, but each person is tempted when lured and enticed by his own desire.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 1,
+					"verseStart": 13,
+					"verseEnd": 14,
+					"display": "James 1:13–14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aβ (Book 2, no. 61)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek prints only \"+ (Jac. 1, 13 f.)\"; Syriac p. 492 lines 25–27 quotes Jas 1:13–14 in full. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-062",
+			"categoryId": "fornication",
+			"sequence": 62,
+			"sourceNumber": "2.62",
+			"prompt": "Against the soul that does not know that every kind of temptation from the demons befalls it because of the things it desires.",
+			"response": "Where do wars and fights among you come from? Do they not come from your pleasures that wage war in your members?",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 4,
+					"verseStart": 1,
+					"display": "James 4:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47aβ (Book 2, no. 62)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek abbreviates with κτλ.; Syriac p. 492 lines 29–31 quotes Jas 4:1 in full. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-063",
+			"categoryId": "fornication",
+			"sequence": 63,
+			"sourceNumber": "2.63",
+			"prompt": "Against the thought of a soul that cannot endure the touch of a demon suddenly falling between the loins, moving beneath them, and setting them ablaze.",
+			"response": "Beloved, if a distressing [desire/trial] comes upon you, do not be surprised as though something strange were happening to you; but rejoice insofar as you share Christ's sufferings.",
+			"scriptureReferences": [
+				{
+					"book": "1 Peter",
+					"chapter": 4,
+					"verseStart": 12,
+					"verseEnd": 13,
+					"display": "1 Peter 4:12–13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–493; BL Add. 14578 fol. 47bα (Book 2, no. 63)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg Greek abbreviates with κτλ.; Syriac p. 492 lines 33–34 stops at \"Christ's sufferings\" and reads \"distressing\" (Greek: επιθυμια θλιβουσα) without \"fiery\". Exact noun before \"distressing\" requires specialist verification. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-064",
+			"categoryId": "fornication",
+			"sequence": 64,
+			"sourceNumber": "2.64",
+			"prompt": "Against the thought of a soul that has fallen through affliction and sadness and supposes that it alone is tested so harshly.",
+			"response": "Be sober, be watchful, and remember that our adversary the devil prowls around like a roaring lion, seeking someone to devour; resist him, firm in the faith, knowing that the same sufferings are being experienced by our brothers throughout the world.",
+			"scriptureReferences": [
+				{
+					"book": "1 Peter",
+					"chapter": 5,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "1 Peter 5:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 492–494; BL Add. 14578 fol. 47bα (Book 2, no. 64)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks \"(?)\" in the Syriac prompt on p. 492 line 35; Syriac p. 492 line 35–p. 494 line 1 prints 1 Pet 5:8–9 in full with first-person plural \"our adversary\" and \"our brothers\". Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		},
+		{
+			"id": "fornication-065",
+			"categoryId": "fornication",
+			"sequence": 65,
+			"sourceNumber": "2.65",
+			"prompt": "Against the thought that threatens me and says: \"You are about to suffer unspeakable evils from the demons\"—evils I did not wish to set down in writing lest I dampen the zeal of those who struggle, cast turmoil upon those who have already withdrawn from the world, or scandalize ordinary people in the world. Truly, I have seen the demons do many unspeakable things that cannot be spoken to most people, and great amazement seized me at the forbearance of the holy angels, that they did not burn them up and destroy them with a flame of unquenchable fire.",
+			"response": "The Lord knows how to rescue the godly from temptation and to keep the unrighteous under punishment until the day of judgment.",
+			"scriptureReferences": [
+				{
+					"book": "2 Peter",
+					"chapter": 2,
+					"verseStart": 9,
+					"display": "2 Peter 2:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 47bα–47bβ (Book 2, no. 65)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks \"(?)\" in the Syriac prompt on p. 494 line 1; Syriac p. 494 lines 7–8 prints 2 Pet 2:9 in full followed by the Book II closing doxology. Cross-checked against Frankenberg 1912 scans pp. 490–495 (Book II batch 3 audit); pending specialist Syriac peer review."
+		}
+	]
+}

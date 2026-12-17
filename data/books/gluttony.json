@@ -1,0 +1,1970 @@
+{
+	"categoryId": "gluttony",
+	"entries": [
+		{
+			"id": "gluttony-001",
+			"categoryId": "gluttony",
+			"sequence": 1,
+			"sourceNumber": "1.1",
+			"prompt": "Against thoughts that seek to cultivate the rational land without the labor of fasting.",
+			"response": "Issachar is a man of war, resting between the paths; and he saw his resting place that it was good, and his land that it was fertile, and he bowed his shoulder to servitude and became subject to tribute.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 49,
+					"verseStart": 14,
+					"verseEnd": 15,
+					"display": "Genesis 49:14–15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36aβ (Book 1, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Textual divergence: Syriac/Peshitta reads 'man of war, resting between the paths', whereas Masoretic/WEB reads 'strong donkey, lying down between the saddlebags'. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-002",
+			"categoryId": "gluttony",
+			"sequence": 2,
+			"sourceNumber": "1.2",
+			"prompt": "Against the thought that says to me: \"Do not weary your soul with much fasting, which neither benefits you nor purifies your mind\".",
+			"response": "And he made the bronze basin and its bronze base so that the women who fasted and came to pray at the door of the tent might wash themselves.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 38,
+					"verseStart": 8,
+					"display": "Exodus 38:8"
+				},
+				{
+					"book": "Exodus",
+					"chapter": 30,
+					"verseStart": 18,
+					"display": "Exodus 30:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36aβ–36bα (Book 1, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Evagrius's response relies on the LXX/Peshitta reading 'the women who fasted' at the door of the tent (cf. Exod 38:8), which differs from Masoretic/WEB ('out of the mirrors of the ministering women'). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-003",
+			"categoryId": "gluttony",
+			"sequence": 3,
+			"sourceNumber": "1.3",
+			"prompt": "Against thoughts that stir up in us a desire to eat meat on a feast day and advise us to eat again on account of bodily weakness.",
+			"response": "Say to the people: Sanctify yourselves for tomorrow, and you shall eat meat; you shall not eat for one day, nor two, nor five days, nor ten days, nor twenty days, but for a whole month of days you shall eat, until it comes out of your nostrils and becomes loathsome to you, because you have disobeyed the Lord who is among you.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 11,
+					"verseStart": 18,
+					"verseEnd": 20,
+					"display": "Numbers 11:18–20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36bα (Book 1, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Evagrius condenses Num 11:18–20; verify rendering of 'loathsome' (Frankenberg Greek retroversion: χολέραν) against the Syriac during human review."
+		},
+		{
+			"id": "gluttony-004",
+			"categoryId": "gluttony",
+			"sequence": 4,
+			"sourceNumber": "1.4",
+			"prompt": "Against the thought that seeks to be filled with food and drink and does not look upon the ruin that springs up from a full belly.",
+			"response": "And you shall eat and be filled; then beware lest you forget the Lord your God, who brought you out of the land of Egypt, out of the house of bondage.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 11,
+					"verseEnd": 12,
+					"display": "Deuteronomy 6:11–12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36bα–36bβ (Book 1, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Opening clause ('and you shall eat and be filled') is from Deut 6:11, continuing into Deut 6:12. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-005",
+			"categoryId": "gluttony",
+			"sequence": 5,
+			"sourceNumber": "1.5",
+			"prompt": "Against the thought that says to me that the commandment of fasting is burdensome.",
+			"response": "For this commandment which I command you today is neither too burdensome nor far from you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 30,
+					"verseStart": 11,
+					"display": "Deuteronomy 30:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36bβ (Book 1, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-006",
+			"categoryId": "gluttony",
+			"sequence": 6,
+			"sourceNumber": "1.6",
+			"prompt": "Against the thought that desires to be filled with food and drink and supposes that no harm will come to the soul from them.",
+			"response": "And Israel grew fat and kicked, and forsook God who made him, and reviled the Mighty One who saved him.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 32,
+					"verseStart": 15,
+					"display": "Deuteronomy 32:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36bβ (Book 1, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-007",
+			"categoryId": "gluttony",
+			"sequence": 7,
+			"sourceNumber": "1.7",
+			"prompt": "Against a thought of gluttony that presses me to eat at the ninth hour.",
+			"response": "May God do so to me and more also, if I eat or drink anything before the sun goes down.",
+			"scriptureReferences": [
+				{
+					"book": "2 Samuel",
+					"chapter": 3,
+					"verseStart": 35,
+					"display": "2 Samuel 3:35"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–475; BL Add. 14578 fol. 36bβ (Book 1, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-008",
+			"categoryId": "gluttony",
+			"sequence": 8,
+			"sourceNumber": "1.8",
+			"prompt": "Against the thought that causes me anxiety in a scarcity of bread, oil, and the things we need.",
+			"response": "Thus says the Lord: The jar of flour shall not fail, and the jug of oil shall not diminish, until the Lord gives rain upon the earth.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 17,
+					"verseStart": 14,
+					"display": "1 Kings 17:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 474–477; BL Add. 14578 fol. 36bβ–37aα (Book 1, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (Frankenberg cites I Reg. 17, 14 = 1 Kings 17:14). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-009",
+			"categoryId": "gluttony",
+			"sequence": 9,
+			"sourceNumber": "1.9",
+			"prompt": "Against the soul that seeks to walk in the way of the saints while filled with bread and water.",
+			"response": "And the king of Israel said: Take Micaiah and return him to Amon the governor of the city and to Joash the king's son, and let him be in prison, and feed him with bread of great affliction until I return in peace.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 22,
+					"verseStart": 26,
+					"verseEnd": 27,
+					"display": "1 Kings 22:26–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aα (Book 1, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (Frankenberg cites I Reg. 22, 26 f. = 1 Kings 22:26–27). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-010",
+			"categoryId": "gluttony",
+			"sequence": 10,
+			"sourceNumber": "1.10",
+			"prompt": "Against the thought that says to me that what we have gathered will not suffice for us and for the brothers who come to us.",
+			"response": "Thus says the Lord: They shall eat and have some left over. And they ate and had some left over, according to the word of the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 4,
+					"verseStart": 43,
+					"verseEnd": 44,
+					"display": "2 Kings 4:43–44"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aα (Book 1, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (Frankenberg cites II Reg. 4, 43 f. = 2 Kings 4:43–44). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-011",
+			"categoryId": "gluttony",
+			"sequence": 11,
+			"sourceNumber": "1.11",
+			"prompt": "Against the thought that embitters me over a life of harsh poverty.",
+			"response": "The Lord shepherds me, and I shall lack nothing.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 23,
+					"verseStart": 1,
+					"display": "Psalm 23:1 (LXX 22:1)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aα (Book 1, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 22:1 (= modern Psalm 23:1). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-012",
+			"categoryId": "gluttony",
+			"sequence": 12,
+			"sourceNumber": "1.12",
+			"prompt": "Against the thought that, when there is no famine, gathers bread beyond need under the pretext of hospitality.",
+			"response": "I have been young and now am old, and I have not seen the righteous forsaken, nor his offspring begging for bread.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 25,
+					"display": "Psalm 37:25 (LXX 36:25)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aα–37aβ (Book 1, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 36:25 (= modern Psalm 37:25). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-013",
+			"categoryId": "gluttony",
+			"sequence": 13,
+			"sourceNumber": "1.13",
+			"prompt": "Against the thought that is anxious about food and clothing while neglecting the true concern.",
+			"response": "For I will confess my transgressions to you, and I shall be cleansed from my sins.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 38,
+					"verseStart": 18,
+					"display": "Psalm 38:18 (LXX 37:19)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aβ (Book 1, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 37:19 (= modern Psalm 38:18); note Syriac wording 'and I shall be cleansed from my sins' vs Masoretic 'I am anxious because of my sin'. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-014",
+			"categoryId": "gluttony",
+			"sequence": 14,
+			"sourceNumber": "1.14",
+			"prompt": "Against thoughts that advise me and say: \"Do not live so harshly, nor crush your weak body with fasting and continual labor\".",
+			"response": "Labor forever, and you shall live to the end and shall not see corruption when you see the wise dying.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 49,
+					"verseStart": 8,
+					"verseEnd": 10,
+					"display": "Psalm 49:8–10 (LXX 48:9–11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aβ (Book 1, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 48:9 f. (= modern Psalm 49:8–10); LXX/Peshitta wording differs significantly from Masoretic/WEB. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-015",
+			"categoryId": "gluttony",
+			"sequence": 15,
+			"sourceNumber": "1.15",
+			"prompt": "Against the thought that says to me: \"Do not so pitilessly crush and humble your soul with vigil\".",
+			"response": "A broken and humbled heart God will not despise.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 51,
+					"verseStart": 17,
+					"display": "Psalm 51:17 (LXX 50:19)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aβ (Book 1, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 50:19 (= modern Psalm 51:17). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-016",
+			"categoryId": "gluttony",
+			"sequence": 16,
+			"sourceNumber": "1.16",
+			"prompt": "Against the thought that concerns itself with food and drink and frets over where to obtain them.",
+			"response": "Cast your care upon the Lord, and he will sustain you.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 55,
+					"verseStart": 22,
+					"display": "Psalm 55:22 (LXX 54:23)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aβ (Book 1, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 54:23 (= modern Psalm 55:22). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-017",
+			"categoryId": "gluttony",
+			"sequence": 17,
+			"sourceNumber": "1.17",
+			"prompt": "Against the thought that suggests to me: \"Vigil does not benefit you at all, but gathers many thoughts against you\".",
+			"response": "I kept vigil and became like a lonely sparrow flying upon a housetop.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 102,
+					"verseStart": 7,
+					"display": "Psalm 102:7 (LXX 101:8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37aβ–37bα (Book 1, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 101:8 (= modern Psalm 102:7). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-018",
+			"categoryId": "gluttony",
+			"sequence": 18,
+			"sourceNumber": "1.18",
+			"prompt": "Against the thought that reproaches us for abstaining from oil and does not remember David doing this very thing and saying.",
+			"response": "My knees have grown weak from fasting, and my flesh is changed for lack of oil.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 109,
+					"verseStart": 24,
+					"display": "Psalm 109:24 (LXX 108:24)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bα (Book 1, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 108:24 (= modern Psalm 109:24). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-019",
+			"categoryId": "gluttony",
+			"sequence": 19,
+			"sourceNumber": "1.19",
+			"prompt": "Against thoughts that turn us away from our way of life by frightening us and saying that a miserable death will come upon us from harsh fasting.",
+			"response": "I shall not die, but I shall live and declare the works of the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 118,
+					"verseStart": 17,
+					"display": "Psalm 118:17 (LXX 117:17)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bα (Book 1, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 117:17 (= modern Psalm 118:17). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-020",
+			"categoryId": "gluttony",
+			"sequence": 20,
+			"sourceNumber": "1.20",
+			"prompt": "Against thoughts that urge me to desist a little from much fasting and to grant a little rest to this weak and pitiable body.",
+			"response": "I will not enter the tent of my house, nor go up onto the couch of my bed; I will not give sleep to my eyes nor slumber to my eyelids, until I find a place for the Lord, a dwelling for the God of Jacob.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 132,
+					"verseStart": 3,
+					"verseEnd": 5,
+					"display": "Psalm 132:3–5 (LXX 131:3–5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bα–37bβ (Book 1, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 131:3 f. (= modern Psalm 132:3–5). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-021",
+			"categoryId": "gluttony",
+			"sequence": 21,
+			"sourceNumber": "1.21",
+			"prompt": "Against the thought that prophesies to me a famine or great affliction soon to come.",
+			"response": "The Lord will not let the souls of his servants go hungry, but he will overturn the life of the ungodly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 10,
+					"verseStart": 3,
+					"display": "Proverbs 10:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bβ (Book 1, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Syriac/LXX reads 'souls of his servants' (vs Masoretic 'soul of the righteous'). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-022",
+			"categoryId": "gluttony",
+			"sequence": 22,
+			"sourceNumber": "1.22",
+			"prompt": "Against the thought that insinuates into me a desire for wine, as though the liver and kidneys were troubled by water.",
+			"response": "He who finds pleasure in banquets of wine will leave dishonor in his own strongholds.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 12,
+					"verseStart": 11,
+					"display": "Proverbs 12:11a (LXX)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bβ (Book 1, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion cites only 'prov. 12, 11a' without printing the Greek verse; Prov 12:11a is a Septuagint/Peshitta expansion absent from Masoretic/WEB. Verify exact Syriac wording on p. 476 during human review."
+		},
+		{
+			"id": "gluttony-023",
+			"categoryId": "gluttony",
+			"sequence": 23,
+			"sourceNumber": "1.23",
+			"prompt": "Against the thought that is bound to anxiety over foods while neglecting the care of right actions.",
+			"response": "In every diligent care there is something profitable for you, whereas one who is in want in his conduct will be pleasant and without pain.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 14,
+					"verseStart": 23,
+					"display": "Proverbs 14:23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bβ (Book 1, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 476. Evagrius's Syriac text of Prov 14:23 diverges from both Masoretic/WEB and standard LXX syntax ('one who is in want in his conduct will be pleasant and without pain')."
+		},
+		{
+			"id": "gluttony-024",
+			"categoryId": "gluttony",
+			"sequence": 24,
+			"sourceNumber": "1.24",
+			"prompt": "Against the thought that weeps over cheap foods and dry bread.",
+			"response": "Better is a dry morsel in peace than a house full of sacrifices with strife.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 17,
+					"verseStart": 1,
+					"display": "Proverbs 17:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–477; BL Add. 14578 fol. 37bβ–38aα (Book 1, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-025",
+			"categoryId": "gluttony",
+			"sequence": 25,
+			"sourceNumber": "1.25",
+			"prompt": "Against thoughts that urge us on a feast day to take a little pity on the body by offering it a small luxury.",
+			"response": "Luxury is not fitting for a fool, nor for a slave to associate with rulers.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 19,
+					"verseStart": 10,
+					"display": "Proverbs 19:10 (LXX 19:7)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 476–479; BL Add. 14578 fol. 38aα (Book 1, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 478. Frankenberg cites Prov 19:7 (= modern Prov 19:10); the Syriac second clause uses the preposition 'with' (matching LXX/Frankenberg 'associate/converse with rulers' rather than MT 'rule over princes') and warrants specialist Syriac verification."
+		},
+		{
+			"id": "gluttony-026",
+			"categoryId": "gluttony",
+			"sequence": 26,
+			"sourceNumber": "1.26",
+			"prompt": "Against the thought that, without any severe illness, urges us to drink wine and prophesies to us pain of the stomach and of all the inward parts.",
+			"response": "Wine is unruly and strong drink is insolent; everyone who associates with them will not be wise.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 20,
+					"verseStart": 1,
+					"display": "Proverbs 20:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aα (Book 1, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks 'εντερων(?)' with a question mark; verify exact anatomical term in Syriac on p. 478."
+		},
+		{
+			"id": "gluttony-027",
+			"categoryId": "gluttony",
+			"sequence": 27,
+			"sourceNumber": "1.27",
+			"prompt": "Against the thought that carries away our mind to bind our fasting and our way of life by oaths—a thing altogether foreign to the monastic life.",
+			"response": "It is a snare for a man to vow as sacred, and after making the vow to repent.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 20,
+					"verseStart": 25,
+					"display": "Proverbs 20:25 (LXX 20:19)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aα (Book 1, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 478. Syriac uses hawnā ('mind'). Frankenberg cites Prov 20:19 (= modern Prov 20:25)."
+		},
+		{
+			"id": "gluttony-028",
+			"categoryId": "gluttony",
+			"sequence": 28,
+			"sourceNumber": "1.28",
+			"prompt": "Against the thought that prevents us through anxiety from sharing our bread with the needy, saying: \"He can find it anywhere, whereas we cannot approach another's door\".",
+			"response": "He who shows mercy will be blessed, for he has given of his own bread to the poor.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 9,
+					"display": "Proverbs 22:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aα–38aβ (Book 1, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-029",
+			"categoryId": "gluttony",
+			"sequence": 29,
+			"sourceNumber": "1.29",
+			"prompt": "Against thoughts that gently suggest to us on a feast day to taste meat and wine just once after a long time.",
+			"response": "Do not be a wine-drinker or a glutton, for every drunkard and fornicator will perish, and the drowsy will be clothed in rags.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 23,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Proverbs 23:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aβ (Book 1, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 478. Syriac zallīlā ('glutton/profligate', Frankenberg 'ασωτος(?)') in clause 1 and zannāyā ('fornicator') in clause 2."
+		},
+		{
+			"id": "gluttony-030",
+			"categoryId": "gluttony",
+			"sequence": 30,
+			"sourceNumber": "1.30",
+			"prompt": "Against the thought that recalls former luxury, sweet wines, and the bowls in our hands when we reclined and drank.",
+			"response": "Do not fix your eye on wine when its sparkle shines in the cup, but walk in uprightness; for its end is like the bite of a serpent and like a flying viper.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 23,
+					"verseStart": 31,
+					"verseEnd": 32,
+					"display": "Proverbs 23:31–32"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aβ (Book 1, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-031",
+			"categoryId": "gluttony",
+			"sequence": 31,
+			"sourceNumber": "1.31",
+			"prompt": "Against thoughts that stir us up to fill our belly with bread and water.",
+			"response": "Do not give the couch of the righteous to the sinner, and do not be led astray by fullness of the belly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 24,
+					"verseStart": 15,
+					"display": "Proverbs 24:15 (cf. LXX Prov 24:15)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38aβ–38bα (Book 1, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks the citation as uncertain ('(?)'); the wording parallels LXX Proverbs 24:15 ('do not be deceived by fullness of the belly'). Verify identification during human review."
+		},
+		{
+			"id": "gluttony-032",
+			"categoryId": "gluttony",
+			"sequence": 32,
+			"sourceNumber": "1.32",
+			"prompt": "Against the shame that makes us defer to our fathers when they urge us to break the fast and eat a few vegetables on the feast day.",
+			"response": "There is a shame that brings sin, and there is a shame whose glory is grace.",
+			"scriptureReferences": [
+				{
+					"book": "Sirach",
+					"chapter": 4,
+					"verseStart": 21,
+					"display": "Sirach 4:21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bα (Book 1, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-033",
+			"categoryId": "gluttony",
+			"sequence": 33,
+			"sourceNumber": "1.33",
+			"prompt": "Against a demon that persuades me with flattery and says to me with oaths: \"From now on you will lack nothing of food and drink, because your body is so weak and dried up from prolonged fasting\".",
+			"response": "The enemy speaks softly with his lips, while in his heart he devises evil.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 26,
+					"verseStart": 24,
+					"display": "Proverbs 26:24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bα (Book 1, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg notes 'prov. 26, 24 ?'. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-034",
+			"categoryId": "gluttony",
+			"sequence": 34,
+			"sourceNumber": "1.34",
+			"prompt": "Against the thought that shows me how harsh the commandments of God are and tells me that they bring many toils and pains upon both body and soul.",
+			"response": "Better are the wounds of a friend than the kisses of an enemy.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 27,
+					"verseStart": 6,
+					"display": "Proverbs 27:6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bα–38bβ (Book 1, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-035",
+			"categoryId": "gluttony",
+			"sequence": 35,
+			"sourceNumber": "1.35",
+			"prompt": "Against the thought that seeks a little wine without illness and says to me that wine was created for human beings.",
+			"response": "Everything that he has made is good in its own time.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 3,
+					"verseStart": 11,
+					"display": "Ecclesiastes 3:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bβ (Book 1, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-036",
+			"categoryId": "gluttony",
+			"sequence": 36,
+			"sourceNumber": "1.36",
+			"prompt": "Against the thought that makes us dwell upon former luxury and a banquet and seeks that old custom.",
+			"response": "It is better to go to a house of mourning than to go to a house of drinking.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 7,
+					"verseStart": 2,
+					"display": "Ecclesiastes 7:2 (LXX 7:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bβ (Book 1, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Eccl 7:3 (= modern Eccl 7:2). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-037",
+			"categoryId": "gluttony",
+			"sequence": 37,
+			"sourceNumber": "1.37",
+			"prompt": "Against the vain thought that urges us to stretch our way of life beyond what is right—binding sackcloth around our loins, going out into the waterless desert to live continually under the open sky grazing on desert roots—and advises us again to flee the sight of people who comfort us and are comforted by us.",
+			"response": "Do not be overly righteous, and do not make yourself excessively wise, lest you be confounded.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 7,
+					"verseStart": 16,
+					"display": "Ecclesiastes 7:16 (LXX 7:17)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 38bβ (Book 1, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Eccl 7:17 (= modern Eccl 7:16). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-038",
+			"categoryId": "gluttony",
+			"sequence": 38,
+			"sourceNumber": "1.38",
+			"prompt": "Against thoughts that remind us of former pleasures and point out the affliction now coming upon us.",
+			"response": "We have received the good things of God; shall we not receive the evil?",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 2,
+					"verseStart": 10,
+					"display": "Job 2:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 39aα (Book 1, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-039",
+			"categoryId": "gluttony",
+			"sequence": 39,
+			"sourceNumber": "1.39",
+			"prompt": "Against a thought of the soul that has gone off to its relatives according to the flesh and found a table full of every kind of food.",
+			"response": "Arise and go, for this is not your resting place.",
+			"scriptureReferences": [
+				{
+					"book": "Micah",
+					"chapter": 2,
+					"verseStart": 10,
+					"display": "Micah 2:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–479; BL Add. 14578 fol. 39aα (Book 1, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-040",
+			"categoryId": "gluttony",
+			"sequence": 40,
+			"sourceNumber": "1.40",
+			"prompt": "Against a thought of gluttony that on a feast day depicts to us many people reclining at splendid tables, enjoying themselves and rejoicing.",
+			"response": "Yet I will rejoice in the Lord [...] in God my Savior.",
+			"scriptureReferences": [
+				{
+					"book": "Habakkuk",
+					"chapter": 3,
+					"verseStart": 18,
+					"display": "Habakkuk 3:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 478–481; BL Add. 14578 fol. 39aα (Book 1, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scans pp. 478 & 480. Frankenberg marks MS lacunae/conjectures on p. 478 line 32 and a four-dot lacuna (....) in Hab 3:18 on p. 480 line 1 between the verb (I will rejoice) and \"in God my Savior\"."
+		},
+		{
+			"id": "gluttony-041",
+			"categoryId": "gluttony",
+			"sequence": 41,
+			"sourceNumber": "1.41",
+			"prompt": "Against thoughts that remind us of pleasures and a table full [of all good things] and glorify these above the virtues of monks.",
+			"response": "Woe to those who call evil good and good evil, who put darkness for light and light for darkness, who put sweet for bitter and bitter for sweet.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 5,
+					"verseStart": 20,
+					"display": "Isaiah 5:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39aα–39aβ (Book 1, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 480. Frankenberg marks a lacuna (. . .) after \"that was full\" on p. 480 line 2 (bracketed supplement follows Frankenberg’s 1912 Greek retroversion) and (?) after \"and glorify these\"."
+		},
+		{
+			"id": "gluttony-042",
+			"categoryId": "gluttony",
+			"sequence": 42,
+			"sourceNumber": "1.42",
+			"prompt": "Against the thought of a soul grown weary and faint in the hunger of little bread and scant water.",
+			"response": "The Lord will give you a little bread and water of affliction, and those who lead you astray shall no longer draw near to you, for your eyes shall see those who lead you astray, and your ears shall hear the voice of those who led you astray behind you.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 30,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Isaiah 30:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39aβ (Book 1, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 480."
+		},
+		{
+			"id": "gluttony-043",
+			"categoryId": "gluttony",
+			"sequence": 43,
+			"sourceNumber": "1.43",
+			"prompt": "To the Lord, concerning the weakness of my body, which has grown feeble from much fasting and thin from harsh ascetic practices, and concerning my soul, which has been filled with wicked thoughts of fornication.",
+			"response": "Remember me, O my Lord, and visit me, and vindicate me from those who persecute me; and do not in your longsuffering destroy me, and know that for your sake I have borne reproach from those who reject your word.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 15,
+					"verseStart": 15,
+					"verseEnd": 16,
+					"display": "Jeremiah 15:15–16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39aβ (Book 1, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 480. Syriac reads \"do not in your longsuffering destroy me\" (matching Peshitta Jer 15:15); \"from those who reject your word\" follows LXX 15:15b / Peshitta v. 16a."
+		},
+		{
+			"id": "gluttony-044",
+			"categoryId": "gluttony",
+			"sequence": 44,
+			"sourceNumber": "1.44",
+			"prompt": "To the Lord, concerning the demon that chills the stomach and all the joints of the body and casts great weakness into our body as if from famine and prolonged illness.",
+			"response": "See, O Lord, that I am in distress; my belly is troubled and my heart is overturned within me.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 1,
+					"verseStart": 20,
+					"display": "Lamentations 1:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39aβ–39bα (Book 1, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (Frankenberg cites Thren. 1, 20 = Lamentations 1:20). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-045",
+			"categoryId": "gluttony",
+			"sequence": 45,
+			"sourceNumber": "1.45",
+			"prompt": "Against the soul that is not content with eating bread and drinking water, but seeks vegetables in addition and does not remember the affliction of the seeds that Daniel and his companions ate.",
+			"response": "And Daniel said to Menasar, whom the chief eunuch had appointed over Daniel, Hananiah, Azariah, and Mishael: Test your servants for ten days, and let seeds be given us to eat and water to drink, and look upon our appearance and the appearance of the youths who eat from the king's table, and deal with your servants according to what you see. And he listened to them and tested them for ten days; and at the end of the ten days he saw that their faces were fair and their flesh strong and fuller than all the youths who ate from the king's table. So Menasar took away their portion and gave them seeds.",
+			"scriptureReferences": [
+				{
+					"book": "Daniel",
+					"chapter": 1,
+					"verseStart": 11,
+					"verseEnd": 16,
+					"display": "Daniel 1:11–16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39bα–39bβ (Book 1, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 480. Syriac reads \"Menasar\" (Frankenberg Greek retroversion: Amensar; MT: Melzar); entry opening on p. 480 line 12 has minor MS damage (. . .)."
+		},
+		{
+			"id": "gluttony-046",
+			"categoryId": "gluttony",
+			"sequence": 46,
+			"sourceNumber": "1.46",
+			"prompt": "Against the soul that seeks to find a strong weapon in the time of battle.",
+			"response": "Then the Spirit drove Jesus out into the wilderness to be tempted by the devil; and after fasting forty days and forty nights, afterward he was hungry.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 4,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Matthew 4:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39bβ (Book 1, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-047",
+			"categoryId": "gluttony",
+			"sequence": 47,
+			"sourceNumber": "1.47",
+			"prompt": "Against thoughts that are anxious about food and clothing under the pretext of hospitality and on account of sickness and prolonged bodily pains.",
+			"response": "Do not be anxious for your soul, what you will eat, nor for your body, what you will wear; for the soul is more than food.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 25,
+					"display": "Matthew 6:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 39bβ–40aα (Book 1, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-048",
+			"categoryId": "gluttony",
+			"sequence": 48,
+			"sourceNumber": "1.48",
+			"prompt": "Against the soul that is bound to gluttony and supposes that the way of life runs through bodily ease and pleasures.",
+			"response": "Narrow and afflicted is the way that leads to life, and few are those who find it.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 7,
+					"verseStart": 14,
+					"display": "Matthew 7:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 40aα (Book 1, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-049",
+			"categoryId": "gluttony",
+			"sequence": 49,
+			"sourceNumber": "1.49",
+			"prompt": "Against the thought that hinders us from sharing our food and clothing with the poor—on the grounds that what we have is not enough for us and for them, and that there is someone else weaker and needier to whom we ought to give rather than this one, who is lazy and seeks to eat and be clothed without labor.",
+			"response": "Let him who has two tunics share with him who has none, and let him who has food do likewise.",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 3,
+					"verseStart": 11,
+					"display": "Luke 3:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 40aα (Book 1, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-050",
+			"categoryId": "gluttony",
+			"sequence": 50,
+			"sourceNumber": "1.50",
+			"prompt": "Against the soul that loves desirable things and gathers food and clothing for itself alone.",
+			"response": "And all who believed were together and had all things in common; and they sold [their possessions] and distributed [them] to all, as anyone had need.",
+			"scriptureReferences": [
+				{
+					"book": "Acts",
+					"chapter": 2,
+					"verseStart": 44,
+					"verseEnd": 45,
+					"display": "Acts 2:44–45"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–481; BL Add. 14578 fol. 40aα–40aβ (Book 1, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 480. Bracketed \"[their possessions]\" and \"[them]\" are implied in Syriac (explicit in Acts 2:45 / Frankenberg Greek retroversion)."
+		},
+		{
+			"id": "gluttony-051",
+			"categoryId": "gluttony",
+			"sequence": 51,
+			"sourceNumber": "1.51",
+			"prompt": "Against the soul that grows faint in the affliction coming upon it from abstinence from bread and water.",
+			"response": "Through many afflictions we must enter into the kingdom of God.",
+			"scriptureReferences": [
+				{
+					"book": "Acts",
+					"chapter": 14,
+					"verseStart": 22,
+					"display": "Acts 14:22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 480–483; BL Add. 14578 fol. 40aβ (Book 1, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-052",
+			"categoryId": "gluttony",
+			"sequence": 52,
+			"sourceNumber": "1.52",
+			"prompt": "Against thoughts that urge us to take a little care of the body with food and drink.",
+			"response": "Make no provision for your flesh to gratify its desires.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 13,
+					"verseStart": 14,
+					"display": "Romans 13:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40aβ (Book 1, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-053",
+			"categoryId": "gluttony",
+			"sequence": 53,
+			"sourceNumber": "1.53",
+			"prompt": "Against the thought that encourages us to comfort ourselves with a small morsel of vegetables.",
+			"response": "He who is weak eats vegetables.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 14,
+					"verseStart": 2,
+					"display": "Romans 14:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40aβ (Book 1, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-054",
+			"categoryId": "gluttony",
+			"sequence": 54,
+			"sourceNumber": "1.54",
+			"prompt": "Against the thought that in the harvest season casts into us a desire for fresh foods.",
+			"response": "Everyone who competes exercises self-control in all things—they to receive a perishable crown, but we to receive an imperishable [one].",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 9,
+					"verseStart": 25,
+					"display": "1 Corinthians 9:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40aβ–40bα (Book 1, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-055",
+			"categoryId": "gluttony",
+			"sequence": 55,
+			"sourceNumber": "1.55",
+			"prompt": "Against thoughts that arise in us on account of great want and gradually dissolve the strength of the soul.",
+			"response": "Afflicted in every way, yet not crushed; perplexed, yet not driven to despair; persecuted, yet not forsaken; struck down, yet not destroyed; always carrying in our body the death of Jesus, so that the life of Jesus also may be revealed in our body.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 4,
+					"verseStart": 8,
+					"verseEnd": 10,
+					"display": "2 Corinthians 4:8–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40bα (Book 1, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482. Syriac quotes 2 Cor 4:8–10 in full (Frankenberg’s Greek column abbreviated with κτλ.)."
+		},
+		{
+			"id": "gluttony-056",
+			"categoryId": "gluttony",
+			"sequence": 56,
+			"sourceNumber": "1.56",
+			"prompt": "Against the thought that paints before our eyes pain of the stomach, liver, and kidneys, and a seizing swelling of the navel.",
+			"response": "Therefore we do not lose heart; though our outer person is wasting away, our inner person is being renewed day by day.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 4,
+					"verseStart": 16,
+					"display": "2 Corinthians 4:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40bα–40bβ (Book 1, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482 (prompt medical phrase verified against Syriac)."
+		},
+		{
+			"id": "gluttony-057",
+			"categoryId": "gluttony",
+			"sequence": 57,
+			"sourceNumber": "1.57",
+			"prompt": "Against thoughts that arise in us when our whole body is gradually wasting away.",
+			"response": "For we know that if our earthly house of the body is dissolved, we have a building from God, a house not made with hands, eternal in the heavens.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 5,
+					"verseStart": 1,
+					"display": "2 Corinthians 5:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40bβ (Book 1, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482. Syriac reads \"house of the body\" (matching Peshitta 2 Cor 5:1, vs Greek/WEB \"tent\")."
+		},
+		{
+			"id": "gluttony-058",
+			"categoryId": "gluttony",
+			"sequence": 58,
+			"sourceNumber": "1.58",
+			"prompt": "Against the thought that stirs up mercy in us and persuades us to give to the poor, but afterward grieves and distresses us over what we gave.",
+			"response": "Not reluctantly or under compulsion, for God loves a cheerful giver; and he who shows mercy to the poor will be blessed.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 9,
+					"verseStart": 7,
+					"display": "2 Corinthians 9:7"
+				},
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 9,
+					"display": "Proverbs 22:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40bβ (Book 1, no. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Combines 2 Cor 9:7 with Prov 22:9 (Frankenberg notes 'Dublette aus prov. 22, 8'). Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-059",
+			"categoryId": "gluttony",
+			"sequence": 59,
+			"sourceNumber": "1.59",
+			"prompt": "Against the thought that depicts in us grave weakness from illnesses that will come upon us from fasting, and urges us to eat a little cooked food.",
+			"response": "When I am weak, then I am strong.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 12,
+					"verseStart": 10,
+					"display": "2 Corinthians 12:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 40bβ (Book 1, no. 59)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-060",
+			"categoryId": "gluttony",
+			"sequence": 60,
+			"sourceNumber": "1.60",
+			"prompt": "Against the thought that seeks fullness of wine on a feast day.",
+			"response": "Do not get drunk with wine, in which is debauchery, but be filled with the Spirit, and speak with yourselves in psalms and spiritual hymns, singing in your heart to the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 5,
+					"verseStart": 18,
+					"verseEnd": 19,
+					"display": "Ephesians 5:18–19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 41aα (Book 1, no. 60)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482. Syriac quotes Eph 5:18–19 in full (omitting a separate \"and songs\" phrase)."
+		},
+		{
+			"id": "gluttony-061",
+			"categoryId": "gluttony",
+			"sequence": 61,
+			"sourceNumber": "1.61",
+			"prompt": "Against thoughts that cause the soul not to seek to gather its food by the labor of its hands, nor to be persuaded to accept anything from its relatives—on the pretext that they are poor or far away—while advising it to supply its need from others.",
+			"response": "Our Lord is at hand. Be anxious for nothing, but at all times by prayer and supplication and with thanksgiving let [your requests] be made known before God.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 4,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Philippians 4:5–6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 41aα (Book 1, no. 61)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482. Syriac reads \"Our Lord\", \"at all times\", and \"before God\", and omits the explicit noun \"[your requests]\" before the feminine plural verb."
+		},
+		{
+			"id": "gluttony-062",
+			"categoryId": "gluttony",
+			"sequence": 62,
+			"sourceNumber": "1.62",
+			"prompt": "Against the thought that prophesies famine and scarcity of bread to me and fills me with shameful anxiety as though I would have to receive charity from others.",
+			"response": "In every and all circumstances I have learned the secret both of being filled and of being hungry; I can do all things in Christ who strengthens me.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 4,
+					"verseStart": 12,
+					"verseEnd": 13,
+					"display": "Philippians 4:12–13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 41aα–41aβ (Book 1, no. 62)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-063",
+			"categoryId": "gluttony",
+			"sequence": 63,
+			"sourceNumber": "1.63",
+			"prompt": "Against the thought that draws us away from manual labor and persuades us to expect to receive what we need from others.",
+			"response": "We urge you, my brothers, to abound, and to aspire to live quietly, to mind your own affairs, and to work with your own hands, just as we commanded you, so that you may walk properly toward outsiders and be in need of no one.",
+			"scriptureReferences": [
+				{
+					"book": "1 Thessalonians",
+					"chapter": 4,
+					"verseStart": 10,
+					"verseEnd": 12,
+					"display": "1 Thessalonians 4:10–12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 41aβ (Book 1, no. 63)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 482. Syriac quotes 1 Thess 4:10–12 in full."
+		},
+		{
+			"id": "gluttony-064",
+			"categoryId": "gluttony",
+			"sequence": 64,
+			"sourceNumber": "1.64",
+			"prompt": "Against the thought that prevents us from working with our hands while pressing us to eat bread to the full.",
+			"response": "If anyone does not work, neither let him eat.",
+			"scriptureReferences": [
+				{
+					"book": "2 Thessalonians",
+					"chapter": 3,
+					"verseStart": 10,
+					"display": "2 Thessalonians 3:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–483; BL Add. 14578 fol. 41aβ–41bα (Book 1, no. 64)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-065",
+			"categoryId": "gluttony",
+			"sequence": 65,
+			"sourceNumber": "1.65",
+			"prompt": "Against the thought that says that the monastic way of life is harsh and excessive, miserably destroying our body through affliction while bringing no benefit to the soul.",
+			"response": "All discipline seems for the present not to be joyful, but painful; yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 12,
+					"verseStart": 11,
+					"display": "Hebrews 12:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 482–484; BL Add. 14578 fol. 41bα (Book 1, no. 65)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scans pp. 482 & 484."
+		},
+		{
+			"id": "gluttony-066",
+			"categoryId": "gluttony",
+			"sequence": 66,
+			"sourceNumber": "1.66",
+			"prompt": "Against the thought that gapes eagerly after food while neglecting almsgiving to the poor.",
+			"response": "Do not forget to do good and to share, for with such sacrifices God is well pleased.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 13,
+					"verseStart": 16,
+					"display": "Hebrews 13:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 483–485; BL Add. 14578 fol. 41bα (Book 1, no. 66)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Cross-checked against Frankenberg 1912 scan and WEB; pending specialist Syriac peer review."
+		},
+		{
+			"id": "gluttony-067",
+			"categoryId": "gluttony",
+			"sequence": 67,
+			"sourceNumber": "1.67",
+			"prompt": "Against the thought that, without stomach pain or severe illnesses, advises us to drink wine and reminds us of the blessed Apostle's instruction to Timothy in his epistle.",
+			"response": "Keep yourself pure; and no longer drink water, but drink a little wine for the sake of your stomach and your frequent illnesses.",
+			"scriptureReferences": [
+				{
+					"book": "1 Timothy",
+					"chapter": 5,
+					"verseStart": 22,
+					"verseEnd": 23,
+					"display": "1 Timothy 5:22–23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 41bα–41bβ (Book 1, no. 67)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 484."
+		},
+		{
+			"id": "gluttony-068",
+			"categoryId": "gluttony",
+			"sequence": 68,
+			"sourceNumber": "1.68",
+			"prompt": "Against thoughts that turn us back again toward the world and its commands.",
+			"response": "Do you not know that friendship with the world is enmity with God? Therefore whoever wishes to be a friend of the world makes himself an enemy of God.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 4,
+					"verseStart": 4,
+					"display": "James 4:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 41bβ (Book 1, no. 68)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 484."
+		},
+		{
+			"id": "gluttony-069",
+			"categoryId": "gluttony",
+			"sequence": 69,
+			"sourceNumber": "1.69",
+			"prompt": "Against the thought that supposes the commandment of fasting is burdensome.",
+			"response": "And his commandments are not burdensome; for whatever is born of God overcomes the world; and this is the victory that has overcome the world: our faith.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 5,
+					"verseStart": 3,
+					"verseEnd": 4,
+					"display": "1 John 5:3–4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 484–485; BL Add. 14578 fol. 41bβ (Book 1, no. 69)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness, cross-checked against scan p. 484. Syriac quotes 1 John 5:3–4 in full (fol. 42aα falls inside the closing doxology following 1.69)."
+		}
+	]
+}

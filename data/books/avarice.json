@@ -1,0 +1,1644 @@
+{
+	"categoryId": "avarice",
+	"entries": [
+		{
+			"id": "avarice-001",
+			"categoryId": "avarice",
+			"sequence": 1,
+			"sourceNumber": "3.1",
+			"prompt": "Against a demon promising me in my mind, \"In a dream I will prompt one of your relatives or one of the rich to send you gold.\"",
+			"response": "I will stretch out my hand to God Most High, who created heaven and earth, that I will not take a thread or a sandal strap or anything that is yours, lest you say, \"I have made Abram rich.\"",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 14,
+					"verseStart": 22,
+					"verseEnd": 23,
+					"display": "Genesis 14:22–23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aα (Book 3, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg's Greek retroversion abbreviates the quotation with 'κτλ.'; verify full Syriac wording on p. 494 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-002",
+			"categoryId": "avarice",
+			"sequence": 2,
+			"sourceNumber": "3.2",
+			"prompt": "Against a thought that shows me bitter poverty and the evils springing from it, causing me anxiety lest in the day of my need no helper be found for me.",
+			"response": "If the Lord God will be with me and will keep me in this way that I go, and will give me bread to eat and clothing to wear, so that I return to my father's house in safety, then the Lord shall be my God.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 28,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Genesis 28:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aα (Book 3, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.' and cites 'gen. 28, 20 ff.'; verify exact Syriac endpoint (whether v. 22 is included) on p. 494 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-003",
+			"categoryId": "avarice",
+			"sequence": 3,
+			"sourceNumber": "3.3",
+			"prompt": "Against a thought of avarice that makes us revile our parents because they did not share their possessions with us.",
+			"response": "Whoever reviles his father or his mother shall surely be put to death.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 21,
+					"verseStart": 17,
+					"display": "Exodus 21:17 (LXX 21:16)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aα–48aβ (Book 3, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Exodus 21:16 (= Exodus 21:17 in modern/MT numbering) and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 494 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-004",
+			"categoryId": "avarice",
+			"sequence": 4,
+			"sourceNumber": "3.4",
+			"prompt": "Against a thought that through avarice urges us to oppress a newly arrived disciple with the burden of many labors.",
+			"response": "You shall not oppress a stranger, for you know the soul of a stranger, since you were strangers in the land of Egypt.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 9,
+					"display": "Exodus 23:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aβ (Book 3, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) prints \"βαρει (μοχθηριαι) πολλων πονων\" (unresolved editorial alternative: \"with a burden\" / \"with wickedness\") and abbreviates the quotation with κτλ. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-005",
+			"categoryId": "avarice",
+			"sequence": 5,
+			"sourceNumber": "3.5",
+			"prompt": "Against a thought of avarice that shuts up our compassion against one who is in need and advises us to store things up for ourselves alone.",
+			"response": "You shall love your neighbor as yourself; I am the Lord your God.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 19,
+					"verseStart": 18,
+					"display": "Leviticus 19:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aβ (Book 3, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) quotes Lev 19:18 in full without κτλ.; Syriac confirmation of \"your God\" after \"I am the Lord\" pending. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-006",
+			"categoryId": "avarice",
+			"sequence": 6,
+			"sourceNumber": "3.6",
+			"prompt": "Against a thought of avarice that makes us prevent a brother from reading the Scriptures or learning instruction, and urges us to drive him into toil and labor for the sake of temporary gain.",
+			"response": "Let no man oppress his neighbor, and you shall fear the Lord your God; for I am the Lord your God.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 25,
+					"verseStart": 17,
+					"display": "Leviticus 25:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48aβ–48bα (Book 3, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.'; verify full Syriac quotation on p. 494 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-007",
+			"categoryId": "avarice",
+			"sequence": 7,
+			"sourceNumber": "3.7",
+			"prompt": "Against a thought of avarice that turns away from one who is held fast by a chronic illness and is also grievously afflicted by poverty.",
+			"response": "If your brother becomes poor and his hands fail beside you, you shall support him as a stranger and a sojourner, and he shall live with you.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 25,
+					"verseStart": 35,
+					"display": "Leviticus 25:35"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48bα (Book 3, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) reads \"αντιληψηι αυτον\" (LXX Lev 25:35, \"you shall support him\"); earlier misprint note withdrawn. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-008",
+			"categoryId": "avarice",
+			"sequence": 8,
+			"sourceNumber": "3.8",
+			"prompt": "Against a thought that demands manual labor from a brother beyond his strength.",
+			"response": "Each shall not crush his brother with hard labors.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 25,
+					"verseStart": 46,
+					"display": "Leviticus 25:46"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48bα (Book 3, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) reads \"ου κατα τενει εν τοις μοχθοις\" (Lev 25:46, \"shall not exact rigorously / oppress\"); confirm Syriac verb before retaining \"crush\". Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-009",
+			"categoryId": "avarice",
+			"sequence": 9,
+			"sourceNumber": "3.9",
+			"prompt": "Against a thought that does not permit us to give something to a needy brother who asks to borrow from us.",
+			"response": "You shall not shut your hand against the one who is in need, but you shall open your hand to him and lend him as much as he needs.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 15,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Deuteronomy 15:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48bα (Book 3, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints the citation '(Deut. 15, 17 f.)', a typographical error for Deuteronomy 15:7–8, which matches the quoted text. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-010",
+			"categoryId": "avarice",
+			"sequence": 10,
+			"sourceNumber": "3.10",
+			"prompt": "Against a thought that seeks to guard storehouses for itself and is unwilling to refresh any of the brothers from them.",
+			"response": "Cursed shall be your basket and your kneading bowl; cursed shall be the produce of your land.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 28,
+					"verseStart": 17,
+					"verseEnd": 18,
+					"display": "Deuteronomy 28:17–18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48bα–48bβ (Book 3, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) ends inside Deut 28:18a (\"fruits of your ground\"); check whether Syriac continues into v. 18b. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-011",
+			"categoryId": "avarice",
+			"sequence": 11,
+			"sourceNumber": "3.11",
+			"prompt": "Against a thought that prefers wealth over poverty.",
+			"response": "Is not the gleaning of Ephraim better than the vintage of Abiezer?",
+			"scriptureReferences": [
+				{
+					"book": "Judges",
+					"chapter": 8,
+					"verseStart": 2,
+					"display": "Judges 8:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–495; BL Add. 14578 fol. 48bβ (Book 3, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 495) omits the comparative adjective in Judg 8:2; confirm Syriac reading for \"better than\". Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-012",
+			"categoryId": "avarice",
+			"sequence": 12,
+			"sourceNumber": "3.12",
+			"prompt": "Against a thought of the soul that has mercy on the poor, yet turns back and immediately regrets the money it spends on them.",
+			"response": "Let our hearts be wholly devoted to the Lord our God, to walk in his statutes and to keep his commandments, as at this day.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 8,
+					"verseStart": 61,
+					"display": "1 Kings 8:61"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 494–496; BL Add. 14578 fol. 48bβ (Book 3, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.' (and reads 'our hearts' matching LXX 'ημων'); verify full Syriac quotation on pp. 494–496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-013",
+			"categoryId": "avarice",
+			"sequence": 13,
+			"sourceNumber": "3.13",
+			"prompt": "Against a soul that seeks to find the dying of Christ while still holding on to some money, and forgets how Elisha the prophet, when renouncing the world, emptied himself of all that he had.",
+			"response": "So he departed from there and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he was with the twelfth. Elijah passed by him and cast his cloak upon him. And he left the oxen and ran after Elijah and said, \"Let me kiss my father and my mother, and then I will follow you.\" And he said to him, \"Go back again, for what have I done to you?\" And he returned from following him and took the yoke of oxen and sacrificed them and boiled their flesh with the yokes of the oxen and gave it to the people, and they ate. Then he arose and went after Elijah and assisted him.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 19,
+					"verseStart": 19,
+					"verseEnd": 21,
+					"display": "1 Kings 19:19–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 48bβ–49aα (Book 3, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Reg. 19, 19–21)'; verify exact Syriac wording and extent of quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-014",
+			"categoryId": "avarice",
+			"sequence": 14,
+			"sourceNumber": "3.14",
+			"prompt": "Against a soul that spares its silver and all that is stored up for it, and is unwilling to spend from them for the brothers who come to visit.",
+			"response": "And Elisha said to his servant, \"Set on the large pot, and boil stew for the sons of the prophets.\"",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 4,
+					"verseStart": 38,
+					"display": "2 Kings 4:38"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49aα (Book 3, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-015",
+			"categoryId": "avarice",
+			"sequence": 15,
+			"sourceNumber": "3.15",
+			"prompt": "Against a soul that has received gold as if for the necessities of the brothers and desires to spend it according to its own desires, forgetting the leprosy of Gehazi—and let the readers consider how Elisha the prophet exposed the thought of avarice, setting down first the evil passions and afterward the remaining thoughts around them, from which arises the lingering of thoughts that hold the mind in evil practices and make it leprous.",
+			"response": "And Elisha said to him, \"Where have you been, Gehazi?\" And he said, \"Your servant has not gone anywhere.\" And he said to him, \"Did not my heart go with you when the man turned from his chariot to meet you? Was it a time to accept money and garments, olive orchards and vineyards, sheep and oxen, male servants and female servants? Therefore the leprosy of Naaman shall cling to you and to your descendants forever.\" So he went out from his presence a leper, like snow.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 5,
+					"verseStart": 25,
+					"verseEnd": 27,
+					"display": "2 Kings 5:25–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49aα–49aβ (Book 3, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks 'εγχρονιζον (?)' in the prompt and abbreviates the quotation with 'κτλ.'; verify full Syriac text on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-016",
+			"categoryId": "avarice",
+			"sequence": 16,
+			"sourceNumber": "3.16",
+			"prompt": "To the Lord concerning a thought of avarice that through anxiety reminds me, \"You have departed from the inheritance of your fathers.\"",
+			"response": "The Lord is the portion of my inheritance and of my cup; you are the one who restores my inheritance to me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 16,
+					"verseStart": 5,
+					"display": "Psalm 16:5 (LXX 15:5)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49aβ (Book 3, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 15:5 (= Psalm 16:5 in modern numbering) and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-017",
+			"categoryId": "avarice",
+			"sequence": 17,
+			"sourceNumber": "3.17",
+			"prompt": "Against thoughts that reproach us because our parents have forsaken us and do not send gold to supply our need.",
+			"response": "For my father and my mother have forsaken me, but the Lord has taken me in.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 27,
+					"verseStart": 10,
+					"display": "Psalm 27:10 (LXX 26:10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49aβ (Book 3, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 26:10 (= Psalm 27:10 in modern numbering) and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-018",
+			"categoryId": "avarice",
+			"sequence": 18,
+			"sourceNumber": "3.18",
+			"prompt": "Against thoughts that disturb us because our brothers in the world are rich and honored by all on account of their wealth.",
+			"response": "My soul shall boast in the Lord; let the humble hear and be glad.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 34,
+					"verseStart": 2,
+					"display": "Psalm 34:2 (LXX 33:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49aβ–49bα (Book 3, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 33:3 (= Psalm 34:2 in modern numbering) and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-019",
+			"categoryId": "avarice",
+			"sequence": 19,
+			"sourceNumber": "3.19",
+			"prompt": "Against a soul that does not know that we have a judgment with the devil if we do not properly administer the money given to us by God.",
+			"response": "The sinner watches the righteous and seeks to put him to death; yet the Lord will not abandon him into his hands, but will condemn him in the judgment.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 32,
+					"verseEnd": 33,
+					"display": "Psalm 37:32–33 (LXX 36:32–33)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bα (Book 3, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 36:32–33 (= Psalm 37:32–33 in modern numbering) and retroverts the final clause as 'αλλα καταδικασει αυτον εν τηι κρισει' (differing from LXX 'ουδε μη καταδικασηται αυτον'); verify Syriac Peshitta wording on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-020",
+			"categoryId": "avarice",
+			"sequence": 20,
+			"sourceNumber": "3.20",
+			"prompt": "Against a soul that is held fast in the world, loves temporary things, and longs for its house, its possessions, and its parents.",
+			"response": "Hear, O daughter, and see, and incline your ear; forget your people and your father's house, so that the king may desire your beauty.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 45,
+					"verseStart": 10,
+					"verseEnd": 11,
+					"display": "Psalm 45:10–11 (LXX 44:11–12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bα (Book 3, printed as no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt and response match Frankenberg's un-abbreviated Greek retroversion on p. 497 (Ps 45:10–11 / LXX 44:11–12); printed as no. 21 after skipped no. 20. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-021",
+			"categoryId": "avarice",
+			"sequence": 21,
+			"sourceNumber": "3.21",
+			"prompt": "Against thoughts that meditate on money and do not look steadily at the wretchedness of wealth.",
+			"response": "When property abounds, your heart shall not rejoice in it.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 62,
+					"verseStart": 10,
+					"display": "Psalm 62:10 (LXX 61:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bα (Book 3, printed as no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints this entry as no. 22 (after skipped no. 20) with no biblical citation; p. 497 reads \"κτηματος πλεοναζοντος ου χαρησεται επ αυτωι η καρδια σου\", diverging from LXX Ps 61:11 (Ps 62:10 identification is editorial). Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-022",
+			"categoryId": "avarice",
+			"sequence": 22,
+			"sourceNumber": "3.22",
+			"prompt": "Against a thought that displays to us our parents' glorious house and belittles the small cell in our eyes.",
+			"response": "I have chosen to sojourn in the house of my God rather than to dwell in the tents of sinners.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 84,
+					"verseStart": 10,
+					"display": "Psalm 84:10 (LXX 83:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bα–49bβ (Book 3, printed as no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints this entry as '23' (following skipped '20'), cites LXX Psalm 83:11 (= Psalm 84:10 in modern numbering), and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-023",
+			"categoryId": "avarice",
+			"sequence": 23,
+			"sourceNumber": "3.23",
+			"prompt": "Against a thought that needs silver as if out of necessity and despairs of the grace of God.",
+			"response": "The Lord will not withhold good things from those who walk in innocence.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 84,
+					"verseStart": 11,
+					"display": "Psalm 84:11 (LXX 83:12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bβ (Book 3, printed as first no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints this as the first of two entries numbered '24', cites LXX Psalm 83:12 (= Psalm 84:11 in modern numbering), and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 496 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-024",
+			"categoryId": "avarice",
+			"sequence": 24,
+			"sourceNumber": "3.24",
+			"prompt": "To the Lord concerning a thought of avarice that lingers in us and disturbs our mind, whether through the memory of money we have spent, or through eagerness for things not yet seen that we strive to acquire, or through guarding and keeping what we currently possess.",
+			"response": "Incline my heart to your testimonies and not to greed.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 119,
+					"verseStart": 36,
+					"display": "Psalm 119:36 (LXX 118:36)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bβ (Book 3, printed as second no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints this as a duplicate '24' (and skips '25'), cites LXX Psalm 118:36 (= Psalm 119:36 in modern numbering), and notes the Syriac word glossed as 'πλεονεξιαν!'. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-025",
+			"categoryId": "avarice",
+			"sequence": 25,
+			"sourceNumber": "3.25",
+			"prompt": "Against avaricious thoughts that paint hospitality before me, force my soul to defraud others, and urge it to go to law for temporary gain.",
+			"response": "In the path of my steps the proud have hidden snares for me; they have stretched out the cords of their nets in my way and set a trap for me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 140,
+					"verseStart": 5,
+					"display": "Psalm 140:5 (LXX 139:6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 496–497; BL Add. 14578 fol. 49bβ–50aα (Book 3, printed as no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Ps 139:6 (= modern Ps 140:5); Greek p. 497 reads \"σχοινια των σκανδαλων αυτων\" (\"cords of their stumbling-blocks\") rather than \"nets\". Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-026",
+			"categoryId": "avarice",
+			"sequence": 26,
+			"sourceNumber": "3.26",
+			"prompt": "Against a thought of avarice that prophesies to us that we are going to live a long time in bitter poverty.",
+			"response": "Man is like vanity; his days pass away like a shadow.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 144,
+					"verseStart": 4,
+					"display": "Psalm 144:4 (LXX 143:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aα (Book 3, printed as first no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints this as the first of two entries numbered '27', cites LXX Psalm 143:4 (= Psalm 144:4 in modern numbering), and abbreviates with 'κτλ.'; verify full Syriac quotation on p. 498 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-027",
+			"categoryId": "avarice",
+			"sequence": 27,
+			"sourceNumber": "3.27",
+			"prompt": "Against a soul that through the passion of avarice scarcely grows toward almsgiving.",
+			"response": "Let not mercy and faithfulness forsake you, but bind them around your neck and write them on the tablets of your heart, and you will find mercy and favor before God and men.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 3,
+					"verseStart": 3,
+					"verseEnd": 4,
+					"display": "Proverbs 3:3–4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aα (Book 3, printed as no. 27 [sic])",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints '27 (sic)' here, after which sequential numbering realigns at 28. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-028",
+			"categoryId": "avarice",
+			"sequence": 28,
+			"sourceNumber": "3.28",
+			"prompt": "Against a thought of avarice that prevents us from doing good and disturbs us with anxiety over poverty and bodily weakness.",
+			"response": "Do not withhold good when it is in your hand to do it; and if you have it, do not say to your neighbor, \"Go away, come back tomorrow, and I will give it to you.\"",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 3,
+					"verseStart": 27,
+					"verseEnd": 28,
+					"display": "Proverbs 3:27–28"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aα–50aβ (Book 3, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt and response match Frankenberg's un-abbreviated Greek retroversion on p. 499. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-029",
+			"categoryId": "avarice",
+			"sequence": 29,
+			"sourceNumber": "3.29",
+			"prompt": "Against a thought of avarice that through greed urges us night and day to manual labor, tears us away from reading the Holy Scriptures, and prevents us from visiting the sick and serving them.",
+			"response": "Riches do not profit in the day of wrath, but righteousness delivers from death.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 11,
+					"verseStart": 4,
+					"display": "Proverbs 11:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aβ (Book 3, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg abbreviates with 'κτλ.' and cites 'prov. 11, 4 cod. A.'; verify full Syriac quotation on p. 498 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-030",
+			"categoryId": "avarice",
+			"sequence": 30,
+			"sourceNumber": "3.30",
+			"prompt": "Against a thought that wears us down because we scatter our money unsparingly.",
+			"response": "The ransom of a man's soul is his own wealth, but a poor man does not endure a threat.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 13,
+					"verseStart": 8,
+					"display": "Proverbs 13:8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aβ (Book 3, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'κτλ.'; verify full Syriac quotation on p. 498 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-031",
+			"categoryId": "avarice",
+			"sequence": 31,
+			"sourceNumber": "3.31",
+			"prompt": "Against a thought that through insatiability prefers silver to the wisdom of God.",
+			"response": "To acquire wisdom is better than gold, and to acquire understanding is to be chosen over silver.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 16,
+					"verseStart": 16,
+					"display": "Proverbs 16:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50aβ–50bα (Book 3, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt corrected from Frankenberg p. 499 (\"δι απληστιαν\", insatiability/greed). Greek quotes Prov 16:16 in full without κτλ. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-032",
+			"categoryId": "avarice",
+			"sequence": 32,
+			"sourceNumber": "3.32",
+			"prompt": "Against a thought of avarice that seeks rest and glory from wealth.",
+			"response": "A good name is to be chosen rather than great riches, and good favor rather than silver and gold.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 1,
+					"display": "Proverbs 22:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bα (Book 3, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-033",
+			"categoryId": "avarice",
+			"sequence": 33,
+			"sourceNumber": "3.33",
+			"prompt": "Against a mind that has been loosed from thoughts of avarice through almsgiving, yet is bound to them again through sadness and grumbling; these things happen to a soul that does not understand the passions of thoughts and does not recognize the bonds of a rational nature striving toward the knowledge of God.",
+			"response": "God loves a cheerful giver, and he will bring the fruits of his works to completion.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 8,
+					"display": "Proverbs 22:8 (LXX 22:8a)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bα (Book 3, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites Prov 22:8a (LXX); pronoun \"his\" (αυτου) may refer to the giver or to God. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-034",
+			"categoryId": "avarice",
+			"sequence": 34,
+			"sourceNumber": "3.34",
+			"prompt": "Against thoughts that remind us of our house, our possessions, and our way of life among them.",
+			"response": "Vanity of vanities, says the Preacher, vanity of vanities! All is vanity.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 1,
+					"verseStart": 2,
+					"display": "Ecclesiastes 1:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bα (Book 3, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-035",
+			"categoryId": "avarice",
+			"sequence": 35,
+			"sourceNumber": "3.35",
+			"prompt": "Against a thought of avarice that seeks to guard what is stored in common and wants to collect still more from outside, as if for the refreshment of the brothers and for acquiring the Holy Scriptures.",
+			"response": "He who loves silver will not be satisfied with silver, and he who loves wealth will not enjoy it; this also is vanity.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 5,
+					"verseStart": 10,
+					"display": "Ecclesiastes 5:10 (LXX 5:9)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bα–50bβ (Book 3, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX/MT Ecclesiastes 5:9 (= Ecclesiastes 5:10 in English numbering). Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-036",
+			"categoryId": "avarice",
+			"sequence": 36,
+			"sourceNumber": "3.36",
+			"prompt": "Against a thought that pictures before our eyes the loss of money and possessions, which had been a great bodily comfort to Job.",
+			"response": "The Lord gave, and the Lord has taken away; blessed be the name of the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 1,
+					"verseStart": 21,
+					"display": "Job 1:21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bβ (Book 3, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt and response match Frankenberg's un-abbreviated Greek retroversion on p. 499. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-037",
+			"categoryId": "avarice",
+			"sequence": 37,
+			"sourceNumber": "3.37",
+			"prompt": "Against a thought of avarice that advises us to lay aside food and clothing and not share them with the poor.",
+			"response": "Share your bread with the hungry, and bring the homeless poor into your house; when you see the naked, cover him, and do not hide yourself from your own flesh.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 58,
+					"verseStart": 7,
+					"display": "Isaiah 58:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bβ (Book 3, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-038",
+			"categoryId": "avarice",
+			"sequence": 38,
+			"sourceNumber": "3.38",
+			"prompt": "Against a soul that does not incline to mercy when it sees the poverty of the brothers.",
+			"response": "Blessed are the merciful, for they shall receive mercy.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 7,
+					"display": "Matthew 5:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 50bβ–51aα (Book 3, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-039",
+			"categoryId": "avarice",
+			"sequence": 39,
+			"sourceNumber": "3.39",
+			"prompt": "Against a soul that wants to go to law over money and possessions seized from it, and does not know that it will not be loosed from the bonds of the thoughts arising in it because something was taken away, unless in love it also gives its tunic as well.",
+			"response": "If anyone would sue you and take your tunic, let him have your cloak as well.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 40,
+					"display": "Matthew 5:40"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 51aα (Book 3, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-040",
+			"categoryId": "avarice",
+			"sequence": 40,
+			"sourceNumber": "3.40",
+			"prompt": "Against a thought that prevents us from lending to a brother on the grounds that he cannot repay.",
+			"response": "Give to the one who begs from you, and do not refuse the one who would borrow from you.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 42,
+					"display": "Matthew 5:42"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 51aα (Book 3, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek column (p. 499) supplies citation-only without retroverted verse text; English response requires Syriac column collation. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-041",
+			"categoryId": "avarice",
+			"sequence": 41,
+			"sourceNumber": "3.41",
+			"prompt": "Against thoughts that want to take money into a common fund and through anxiety over it render prudence useless.",
+			"response": "Do not lay up for yourselves treasures on earth, where moth and rust destroy and where thieves break in and steal.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 19,
+					"display": "Matthew 6:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 51aα (Book 3, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg p. 499 marks \"εις κοινον (?)\" (\"common fund\") and prints the alternative \"μεριμνης (μελετης)\" (\"anxiety / study\"), with citation-only \"+ (Mt. 6, 19)\". Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-042",
+			"categoryId": "avarice",
+			"sequence": 42,
+			"sourceNumber": "3.42",
+			"prompt": "Against a demon telling us that it is possible for someone who possesses money to serve God.",
+			"response": "No one can serve two masters, for either he will hate the one and love the other, or he will be devoted to the one and despise the other. You cannot serve God and mammon.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 24,
+					"display": "Matthew 6:24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 498–499; BL Add. 14578 fol. 51aβ (Book 3, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 6, 24)'; verify full Syriac quotation on p. 498 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-043",
+			"categoryId": "avarice",
+			"sequence": 43,
+			"sourceNumber": "3.43",
+			"prompt": "Against a soul that in a time of need wants to have its own want filled by others, yet is unwilling to refresh others who are afflicted and in need.",
+			"response": "So whatever you wish that others would do to you, do also to them, for this is the Law and the Prophets.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 7,
+					"verseStart": 12,
+					"display": "Matthew 7:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51aβ (Book 3, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 7, 12)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-044",
+			"categoryId": "avarice",
+			"sequence": 44,
+			"sourceNumber": "3.44",
+			"prompt": "Against a thought that does not allow us to distribute our money, inventing fine pretexts before our eyes.",
+			"response": "How difficult it will be for those who have wealth to enter the kingdom of God!",
+			"scriptureReferences": [
+				{
+					"book": "Mark",
+					"chapter": 10,
+					"verseStart": 23,
+					"display": "Mark 10:23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51aβ (Book 3, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Confirmed on p. 501: heading is Mark and incipit is Mark 10:23 (with κτλ.); Frankenberg's \"(Mt. 10, 23)\" is a misprint for Mark 10:23. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-045",
+			"categoryId": "avarice",
+			"sequence": 45,
+			"sourceNumber": "3.45",
+			"prompt": "Against a mind that acts as if doing deeds of righteousness while putting on a show of toil, grumbling, and gloominess—things foreign to the love of the commandments—and is unwilling to be humbled under such passions for the sake of the holy knowledge that comes to a mind stripped of loathsome passions.",
+			"response": "He who shows mercy, let him do so with cheerfulness; and let love be without hypocrisy.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 12,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Romans 12:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51aβ–51bα (Book 3, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg p. 501 prints a corrupt form \"βλεχθεντων\" (rendered \"loathsome\", presumably βδελυχθεντων/εκβληθεντων) and quotes Rom 12:8b–9a. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-046",
+			"categoryId": "avarice",
+			"sequence": 46,
+			"sourceNumber": "3.46",
+			"prompt": "Against a thought of avarice that counts our brothers according to the flesh and our relatives in the world blessed because they possess visible silver.",
+			"response": "As we look not to the things that are seen but to the things that are unseen; for the things that are seen are transient, but the things that are unseen are eternal.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 4,
+					"verseStart": 18,
+					"display": "2 Corinthians 4:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51bα (Book 3, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 4, 18)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-047",
+			"categoryId": "avarice",
+			"sequence": 47,
+			"sourceNumber": "3.47",
+			"prompt": "Against a thought that is stingy with what it gives to the needy: by giving alms it releases the mind from thoughts, yet by turning back and regretting what it has given, it binds the mind again to the thoughts that hinder it and cause it to receive the knowledge of God in diminished measure.",
+			"response": "Whoever sows sparingly will also reap sparingly, and whoever sows bountifully will also reap bountifully.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 9,
+					"verseStart": 6,
+					"display": "2 Corinthians 9:6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51bα–51bβ (Book 3, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 9, 6)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-048",
+			"categoryId": "avarice",
+			"sequence": 48,
+			"sourceNumber": "3.48",
+			"prompt": "Against thoughts of avarice that corrupt kindness toward the brothers.",
+			"response": "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 4,
+					"verseStart": 32,
+					"display": "Ephesians 4:32"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51bβ (Book 3, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Eph. 4, 32)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-049",
+			"categoryId": "avarice",
+			"sequence": 49,
+			"sourceNumber": "3.49",
+			"prompt": "Against a thought that seeks to gain things for itself alone.",
+			"response": "Let each of you look not only to his own interests, but also to the interests of others.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 2,
+					"verseStart": 4,
+					"display": "Philippians 2:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 51bβ (Book 3, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt corrected from Frankenberg p. 501 (αποκτασθαι = \"gain/acquire\", not \"lay up\"); Greek gives citation-only. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-050",
+			"categoryId": "avarice",
+			"sequence": 50,
+			"sourceNumber": "3.50",
+			"prompt": "Against a thought that brings the gain of money before us and shows us our former wealth, saying that it could have sufficed for many brothers.",
+			"response": "Whatever gain I had, I counted as loss for the sake of Christ. Indeed, I count everything as loss because of the surpassing worth of knowing Christ Jesus my Lord. For his sake I have suffered the loss of all things and count them as rubbish, in order that I may gain Christ.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 3,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Philippians 3:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 52aα (Book 3, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Phil. 3, 7–8)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-051",
+			"categoryId": "avarice",
+			"sequence": 51,
+			"sourceNumber": "3.51",
+			"prompt": "Against thoughts that disturb us through the anxiety of greed and do not see the idolatry born from it.",
+			"response": "Put to death therefore what is earthly in you: sexual immorality, impurity, and covetousness, which is idolatry. On account of these the wrath of God is coming upon the sons of disobedience.",
+			"scriptureReferences": [
+				{
+					"book": "Colossians",
+					"chapter": 3,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Colossians 3:5–6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 52aα (Book 3, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Col. 3, 5 f.)' and notes that 'παθος επιθυμιαν κακην' ('passion, evil desire') is omitted here in the Syriac; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-052",
+			"categoryId": "avarice",
+			"sequence": 52,
+			"sourceNumber": "3.52",
+			"prompt": "Against thoughts that seek to collect beyond our need and are avaricious.",
+			"response": "Keep your life free from love of money, and be content with what you have, for he has said, \"I will never leave you nor forsake you.\"",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 13,
+					"verseStart": 5,
+					"display": "Hebrews 13:5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 52aα–52aβ (Book 3, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Hebr. 13, 5)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-053",
+			"categoryId": "avarice",
+			"sequence": 53,
+			"sourceNumber": "3.53",
+			"prompt": "Against a soul that seeks something beyond food and clothing, and does not remember that its entrance into the world was bare and its departure is again naked.",
+			"response": "For we brought nothing into the world, and we cannot take anything out of the world. But if we have food and clothing, with these we will be content.",
+			"scriptureReferences": [
+				{
+					"book": "1 Timothy",
+					"chapter": 6,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "1 Timothy 6:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 500–501; BL Add. 14578 fol. 52aβ (Book 3, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Tim. 6, 7 f.)'; verify full Syriac quotation on p. 500 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-054",
+			"categoryId": "avarice",
+			"sequence": 54,
+			"sourceNumber": "3.54",
+			"prompt": "Against a thought of avarice saying that no evil clings to avarice, but rather that it will be a great comfort both to the brothers and to strangers.",
+			"response": "For the love of money is a root of all kinds of evils. It is through this craving that some have wandered away from the faith and pierced themselves with many pangs.",
+			"scriptureReferences": [
+				{
+					"book": "1 Timothy",
+					"chapter": 6,
+					"verseStart": 10,
+					"display": "1 Timothy 6:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52aβ–52bα (Book 3, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Tim. 6, 10)'; verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-055",
+			"categoryId": "avarice",
+			"sequence": 55,
+			"sourceNumber": "3.55",
+			"prompt": "Against a thought that because of their need seeks to become entangled in the affairs of the world.",
+			"response": "No soldier gets entangled in civilian pursuits, since his aim is to please the one who enlisted him. An athlete is not crowned unless he competes according to the rules.",
+			"scriptureReferences": [
+				{
+					"book": "2 Timothy",
+					"chapter": 2,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "2 Timothy 2:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52bα (Book 3, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Prompt preserves plural \"their need\" from Frankenberg p. 503 (\"δια την ενδειαν αυτων\"); Greek gives citation-only. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-056",
+			"categoryId": "avarice",
+			"sequence": 56,
+			"sourceNumber": "3.56",
+			"prompt": "Against a thought that frets in distress because the money is gone, none remains now, and it is impossible to have any again.",
+			"response": "If anyone serves, let him serve according to the strength supplied to him by God, and he will be pleasing to God.",
+			"scriptureReferences": [
+				{
+					"book": "1 Peter",
+					"chapter": 4,
+					"verseStart": 11,
+					"display": "1 Peter 4:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52bα (Book 3, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's retroversion ends 'και ευαρεστησει τωι θεωι' ('and he will be pleasing to God'), reflecting the Syriac witness rather than the standard Greek doxological ending of 1 Peter 4:11; verify on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-057",
+			"categoryId": "avarice",
+			"sequence": 57,
+			"sourceNumber": "3.57",
+			"prompt": "Against a thought of avarice that is unwilling to give alms among the brothers on the grounds that they are not in need, and denies the love of God in deed.",
+			"response": "If anyone has the world's goods and sees his brother in need, yet closes his heart against him, how does God's love abide in him?",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 3,
+					"verseStart": 17,
+					"display": "1 John 3:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52bβ (Book 3, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Joh. 3, 17)'; verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "avarice-058",
+			"categoryId": "avarice",
+			"sequence": 58,
+			"sourceNumber": "3.58",
+			"prompt": "Against thoughts that make us confess in word that we love the brothers, yet deny it in deed through avarice.",
+			"response": "Little children, let us not love in word or talk, but in deed and in truth.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 3,
+					"verseStart": 18,
+					"display": "1 John 3:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 502–503; BL Add. 14578 fol. 52bβ (Book 3, no. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Joh. 3, 18)'; verify full Syriac quotation on p. 502 during human review. Cross-checked against Frankenberg 1912 scans pp. 494–503 (Book III pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}

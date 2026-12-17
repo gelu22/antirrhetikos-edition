@@ -1,0 +1,1848 @@
+{
+	"categoryId": "pride",
+	"entries": [
+		{
+			"id": "pride-001",
+			"categoryId": "pride",
+			"sequence": 1,
+			"sourceNumber": "8.1",
+			"prompt": "Against a thought of pride that says to me, \"I am the holy one of the Lord.\"",
+			"response": "Because you have done this, cursed are you above all livestock and above all beasts of the field; on your belly you shall go, and dust you shall eat all the days of your life.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 3,
+					"verseStart": 14,
+					"display": "Genesis 3:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bα (Book 8, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (gen. 3, 14)'; confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-002",
+			"categoryId": "pride",
+			"sequence": 2,
+			"sourceNumber": "8.2",
+			"prompt": "Against a thought of pride that glorifies me and exalts me on high as one who is pure and no longer receives impure thoughts.",
+			"response": "Behold, I have undertaken to speak to the Lord, I who am dust and ashes.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 18,
+					"verseStart": 27,
+					"display": "Genesis 18:27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bβ (Book 8, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (gen. 18, 27)'; confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-003",
+			"categoryId": "pride",
+			"sequence": 3,
+			"sourceNumber": "8.3",
+			"prompt": "Against a blasphemous thought that denies that God nourishes me and slanders the angel who helps me.",
+			"response": "The God before whom my fathers Abraham and Isaac walked, the God who has been my shepherd all my life long to this day, the angel who has redeemed me from all evil, bless the boys.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 48,
+					"verseStart": 15,
+					"verseEnd": 16,
+					"display": "Genesis 48:15–16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bβ (Book 8, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (gen. 48, 15 f.)'; Frankenberg prints a double rendering for the second verb, 'αδικουντα (συκοφαντουντα)' (p. 537), and the draft follows 'συκοφαντουντα' (slanders) without recording the alternative ('wrongs/does injustice'). Confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-004",
+			"categoryId": "pride",
+			"sequence": 4,
+			"sourceNumber": "8.4",
+			"prompt": "For a soul that wishes to know what the proud demons say when they see us investigating spiritual matters.",
+			"response": "Let heavier work be laid on the men that they may labor at it and pay no regard to vain words.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 5,
+					"verseStart": 9,
+					"display": "Exodus 5:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bβ (Book 8, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (exod. 5, 9)'; confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-005",
+			"categoryId": "pride",
+			"sequence": 5,
+			"sourceNumber": "8.5",
+			"prompt": "Against a proud thought that denies the salvation of God, by whose help we conquered the other seven deadly demons of pride.",
+			"response": "I will sing to the Lord, for he has triumphed gloriously; the horse and his rider he has thrown into the sea. The Lord is my strength and my song, and he has become my salvation; this is my God, and I will praise him, my father's God, and I will exalt him.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 15,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Exodus 15:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bβ–73aα (Book 8, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (exod. 15, 1 f.)'; Frankenberg's Greek renders the seven demons as 'θανασιους' (deadly), p. 537, and 'companions' in the earlier draft was unsupported. Confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-006",
+			"categoryId": "pride",
+			"sequence": 6,
+			"sourceNumber": "8.6",
+			"prompt": "To the Lord concerning a thought of pride that glorifies me as though by my own great strength I had overthrown the demons of sadness.",
+			"response": "Your right hand, O Lord, glorious in power, your right hand, O Lord, shatters the enemy. In the greatness of your majesty you overthrow your adversaries.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 15,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Exodus 15:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 73aα (Book 8, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (exod. 15, 6 f.)'; confirmed against the scan: the Greek column (p. 537) is legible and prints the reference citation only, while the Syriac column (p. 536) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-007",
+			"categoryId": "pride",
+			"sequence": 7,
+			"sourceNumber": "8.7",
+			"prompt": "Against thoughts of pride that press upon the soul to despise the holy angels as unable to discipline it for its failings, so that by thinking this it may be abandoned by them and fall again into unclean demons, namely the thoughts of pride.",
+			"response": "Behold, I send my angel before you to guard you on the way and to bring you to the place that I have prepared. Pay careful attention to him and obey his voice; do not rebel against him, for he will not pardon your transgression, for my name is in him.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Exodus 23:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73aα (Book 8, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (exod. 23, 20 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-008",
+			"categoryId": "pride",
+			"sequence": 8,
+			"sourceNumber": "8.8",
+			"prompt": "Against a thought of pride that counsels us to despise our holy fathers, as though they had not labored more than we in their way of life.",
+			"response": "You shall stand up before the gray head and honor the face of an old man, and you shall fear your God: I am the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 19,
+					"verseStart": 32,
+					"display": "Leviticus 19:32"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73aβ (Book 8, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Lev. 19, 32)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-009",
+			"categoryId": "pride",
+			"sequence": 9,
+			"sourceNumber": "8.9",
+			"prompt": "Against a blasphemous thought that shakes the mind toward ruin and destruction.",
+			"response": "Whoever curses his God shall bear his sin. Whoever blasphemes the name of the Lord shall surely be put to death.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 24,
+					"verseStart": 15,
+					"verseEnd": 16,
+					"display": "Leviticus 24:15–16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73aβ (Book 8, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, where 'δαινοιαν' is a misprint for 'διανοιαν'). Frankenberg gives citation-only '+ (Lev. 24, 15 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-010",
+			"categoryId": "pride",
+			"sequence": 10,
+			"sourceNumber": "8.10",
+			"prompt": "To the Lord, because blasphemous thoughts that linger in me destroy the confidence of our attention.",
+			"response": "Arise, O Lord, and let your enemies be scattered, and let those who hate you flee before you.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 10,
+					"verseStart": 35,
+					"display": "Numbers 10:35"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73aβ (Book 8, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Num. 10, 35)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-011",
+			"categoryId": "pride",
+			"sequence": 11,
+			"sourceNumber": "8.11",
+			"prompt": "For a soul that does not know the beauty of knowledge and obeys the demon who counsels it to flee from the knowledge of Christ and from his holy commandments, which the demon belittles before it.",
+			"response": "The land which we passed through to spy it out is an exceedingly good land. If the Lord delights in us, he will bring us into this land and give it to us, a land that flows with milk and honey. Only do not rebel against the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 14,
+					"verseStart": 6,
+					"verseEnd": 9,
+					"display": "Numbers 14:6–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73aβ (Book 8, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Num. 14, 6 ff.)'. The Greek column (p. 539) is legible but corrupt at 'ως ευποιον αυτης καταμελιζοντι', the only clear verb being 'cuts/dismembers', so 'belittles' in the prompt is a conjecture; the citation span is open-ended ('ff.'). Confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-012",
+			"categoryId": "pride",
+			"sequence": 12,
+			"sourceNumber": "8.12",
+			"prompt": "Against a blasphemous thought that makes us wonder whether God is among us or not.",
+			"response": "You shall not put the Lord your God to the test, as you tested him at Massah.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 16,
+					"display": "Deuteronomy 6:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bα (Book 8, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (deut. 6, 16)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-013",
+			"categoryId": "pride",
+			"sequence": 13,
+			"sourceNumber": "8.13",
+			"prompt": "For a soul that thinks in pride that by its own power it has overcome the demons who opposed the observance of the commandments.",
+			"response": "Beware lest you say in your heart, \"My power and the might of my hand have gotten me this wealth.\" You shall remember the Lord your God, for it is he who gives you power to get wealth.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 8,
+					"verseStart": 17,
+					"verseEnd": 18,
+					"display": "Deuteronomy 8:17–18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bα (Book 8, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (deut. 8, 17 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-014",
+			"categoryId": "pride",
+			"sequence": 14,
+			"sourceNumber": "8.14",
+			"prompt": "Against a mind that supposes it has conquered its enemies and entered into the inheritance of the knowledge of Christ because of its own righteousness and holiness.",
+			"response": "Do not say in your heart, after the Lord your God has thrust them out before you, \"It is because of my righteousness that the Lord has brought me in to possess this land,\" whereas it is because of the wickedness of these nations that the Lord is driving them out before you. Not because of your righteousness or the uprightness of your heart are you going in to possess their land.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 9,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "Deuteronomy 9:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bα (Book 8, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (deut. 9, 4 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-015",
+			"categoryId": "pride",
+			"sequence": 15,
+			"sourceNumber": "8.15",
+			"prompt": "Against a demon who says to me that all people bless me and that I am the begetter of the wise.",
+			"response": "Cursed shall you be in the city, and cursed shall you be in the field. Cursed shall be your basket and your kneading bowl.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 28,
+					"verseStart": 16,
+					"verseEnd": 17,
+					"display": "Deuteronomy 28:16–17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bβ (Book 8, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (deut. 28, 16 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-016",
+			"categoryId": "pride",
+			"sequence": 16,
+			"sourceNumber": "8.16",
+			"prompt": "Against a blasphemous thought that denies the free will in us and says that we do not sin or become righteous by our own choice, and therefore judgment will not be just.",
+			"response": "See, I have set before you today life and good, death and evil.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 30,
+					"verseStart": 15,
+					"display": "Deuteronomy 30:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bβ (Book 8, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (deut. 30, 15)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-017",
+			"categoryId": "pride",
+			"sequence": 17,
+			"sourceNumber": "8.17",
+			"prompt": "Against the thoughts of a soul that does not know it ought not to take every angel appearing suddenly to it as being from the Lord, but only the one whose word gives perfect joy and peace to the soul that is frightened and afraid at the sight of him; whereas the demons do not grant this calm by their appearance, but cast great fear and trembling into both soul and body, and by their thin voice bring turmoil and confusion upon the heart.",
+			"response": "When Joshua was by Jericho, he lifted up his eyes and looked, and behold, a man was standing before him with his drawn sword in his hand. And Joshua went to him and said to him, \"Are you for us, or for our adversaries?\" And he said, \"No; but I am the commander of the army of the Lord. Now I have come.\"",
+			"scriptureReferences": [
+				{
+					"book": "Joshua",
+					"chapter": 5,
+					"verseStart": 13,
+					"verseEnd": 14,
+					"display": "Joshua 5:13–14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 538–539; BL Add. 14578 fol. 73bβ–74aα (Book 8, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Jos. 5, 13 f.)'; confirmed against the scan: the Greek column (p. 539) is legible and prints the reference citation only, while the Syriac column (p. 538) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-018",
+			"categoryId": "pride",
+			"sequence": 18,
+			"sourceNumber": "8.18",
+			"prompt": "Against a proud thought that denies the goodness of God.",
+			"response": "If someone sins against a man, God will mediate for him, but if someone sins against the Lord, who can intercede for him?",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 2,
+					"verseStart": 25,
+					"display": "1 Samuel 2:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74aα (Book 8, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (I Sam. 2, 25)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-019",
+			"categoryId": "pride",
+			"sequence": 19,
+			"sourceNumber": "8.19",
+			"prompt": "For a soul that wishes and is eager to kneel, yet grows weary in humbling the blasphemous demon who opposes our unceasing prayers.",
+			"response": "And Elijah went up to the top of Mount Carmel; and he bowed himself down on the earth and put his face between his knees.",
+			"scriptureReferences": [
+				{
+					"book": "1 Kings",
+					"chapter": 18,
+					"verseStart": 42,
+					"display": "1 Kings 18:42"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74aβ (Book 8, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (I Reg. 18, 42)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-020",
+			"categoryId": "pride",
+			"sequence": 20,
+			"sourceNumber": "8.20",
+			"prompt": "For a soul that is terrified by dreadful thoughts of blasphemy and has fallen away from boldness in prayer.",
+			"response": "Thus says the Lord: Do not be afraid because of the words that you have heard, with which the servants of the king of Assyria have reviled me. Behold, I will put a spirit in him, so that he shall hear a rumor and return to his own land, and I will make him fall by the sword in his own land.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 19,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "2 Kings 19:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74aβ (Book 8, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (II Reg. 19, 6 f.)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-021",
+			"categoryId": "pride",
+			"sequence": 21,
+			"sourceNumber": "8.21",
+			"prompt": "To the Lord concerning the words of a demon who stirs up in us unspeakable blasphemies against the Lord, which I could not bring myself to write down lest I shake heaven and earth; for this demon resists in wrath without shame, speaking great blasphemy against God and his holy angels—and those who have been tempted by him know what I mean. In the time of this temptation, fasting, reading of the Scriptures, and unceasing prayers offered with tears are good.",
+			"response": "O Lord, the God of Israel, enthroned above the cherubim, you are the God, you alone, of all the kingdoms of the earth; you have made heaven and earth. Incline your ear, O Lord, and hear; open your eyes, O Lord, and see; and hear the words of Sennacherib, which he has sent to mock the living God.",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 19,
+					"verseStart": 15,
+					"verseEnd": 16,
+					"display": "2 Kings 19:15–16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74aβ–74bα (Book 8, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (II Reg. 19, 15 f.)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-022",
+			"categoryId": "pride",
+			"sequence": 22,
+			"sourceNumber": "8.22",
+			"prompt": "To the Lord concerning a thought of pride that denies that victory comes from God.",
+			"response": "From you comes victory; from you comes wisdom, and yours is the glory, and I am your servant. Blessed are you, who have given me wisdom; I give you thanks, O Lord of our fathers.",
+			"scriptureReferences": [
+				{
+					"book": "1 Esdras",
+					"chapter": 4,
+					"verseStart": 59,
+					"verseEnd": 60,
+					"display": "1 Esdras 4:59–60"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bα (Book 8, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Ezra A 4, 59 f.)' (1 Esdras 4:59–60); confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-023",
+			"categoryId": "pride",
+			"sequence": 23,
+			"sourceNumber": "8.23",
+			"prompt": "To the Lord concerning blasphemous thoughts lingering in us.",
+			"response": "O Lord my God, in you do I take refuge; save me from all my pursuers and deliver me, lest like a lion they tear my soul apart, rending it in pieces, with none to deliver.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 7,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Psalm 7:1–2 (LXX 7:2–3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bα (Book 8, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 7:1–2 corresponds to LXX Psalm 7:2–3 ('ψ 7, 2 f.'). Frankenberg gives citation-only; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-024",
+			"categoryId": "pride",
+			"sequence": 24,
+			"sourceNumber": "8.24",
+			"prompt": "To the Lord concerning a demon of pride who has drawn near to us, who often appears in the form of an angel of light with a great force of demons accompanying him.",
+			"response": "Let not the foot of arrogance come upon me, nor the hand of the wicked drive me away.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 36,
+					"verseStart": 11,
+					"display": "Psalm 36:11 (LXX 35:12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bβ (Book 8, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 36:11 corresponds to LXX Psalm 35:12 ('ψ 35, 12'). Frankenberg gives citation-only, so the English 'drive me away' is supplied from the modern text, whereas LXX/Peshitta reads 'shake me' (σαλεύσαι). Confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-025",
+			"categoryId": "pride",
+			"sequence": 25,
+			"sourceNumber": "8.25",
+			"prompt": "To the Lord concerning a thought of pride that denies God's help and credits victory to its own strength.",
+			"response": "For not in our bows do we trust, nor in our weapon that it will save us; you have redeemed us from those who hate us and have put our enemies to shame.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 44,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Psalm 44:6–7 (LXX 43:7–8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bβ (Book 8, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, which prints the full quotation). Modern Psalm 44:6–7 corresponds to LXX Psalm 43:7–8 (Frankenberg cites 'ψ 43, 7'). Confirmed against the scan: the Greek column (p. 541) prints the full quotation, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording remains to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-026",
+			"categoryId": "pride",
+			"sequence": 26,
+			"sourceNumber": "8.26",
+			"prompt": "Against a demon who promises to explain the Scriptures to us, we must say, just as our father the blessed Macarius did.",
+			"response": "What right have you to recite my statutes or take my covenant on your lips? For you hate discipline, and you cast my words behind you.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 50,
+					"verseStart": 16,
+					"verseEnd": 17,
+					"display": "Psalm 50:16–17 (LXX 49:16–17)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bβ (Book 8, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 50:16–17 corresponds to LXX Psalm 49:16–17 ('ψ 49, 16 f.'). Frankenberg gives citation-only; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-027",
+			"categoryId": "pride",
+			"sequence": 27,
+			"sourceNumber": "8.27",
+			"prompt": "Against proud thoughts that surround our mind and cast it into great ruin.",
+			"response": "How long will you attack a man to murder him, like a leaning wall and a tottering fence?",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 62,
+					"verseStart": 3,
+					"display": "Psalm 62:3 (LXX 61:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 74bβ–75aα (Book 8, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, which prints the full quotation). Modern Psalm 62:3 corresponds to LXX Psalm 61:4 ('ψ 61, 4'). Confirmed against the scan: the Greek column (p. 541) prints the full quotation, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording remains to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-028",
+			"categoryId": "pride",
+			"sequence": 28,
+			"sourceNumber": "8.28",
+			"prompt": "To the Lord concerning proud thoughts lingering in us and making our mind stand without boldness at the time of prayer.",
+			"response": "Words of lawless ones have prevailed over us, and as for our impieties, you will forgive them.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 65,
+					"verseStart": 3,
+					"display": "Psalm 65:3 (LXX 64:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 75aα (Book 8, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 65:3 corresponds to LXX Psalm 64:4 ('ψ 64, 4'). Frankenberg gives citation-only; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-029",
+			"categoryId": "pride",
+			"sequence": 29,
+			"sourceNumber": "8.29",
+			"prompt": "Against thoughts of blasphemy that say about God what is not fitting.",
+			"response": "Do not lift up your horn on high; do not speak unrighteousness against God.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 75,
+					"verseStart": 5,
+					"display": "Psalm 75:5 (LXX 74:6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 75aα (Book 8, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 75:5 corresponds to LXX Psalm 74:6 ('ψ 74, 6', where LXX/Peshitta reads 'speak unrighteousness against God'). Frankenberg gives citation-only; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-030",
+			"categoryId": "pride",
+			"sequence": 30,
+			"sourceNumber": "8.30",
+			"prompt": "Against a thought of pride that praises me as one who builds up souls well by virtuous deeds and the knowledge of God.",
+			"response": "Unless the Lord builds the house, those who build it labor in vain. Unless the Lord watches over the city, the watchman stays awake in vain.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 127,
+					"verseStart": 1,
+					"display": "Psalm 127:1 (LXX 126:1)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 75aα (Book 8, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Modern Psalm 127:1 corresponds to LXX Psalm 126:1 ('ψ 126, 1'). Frankenberg gives citation-only; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-031",
+			"categoryId": "pride",
+			"sequence": 31,
+			"sourceNumber": "8.31",
+			"prompt": "Against a thought of pride that mocks the brothers as though they were slack in observing the commandments.",
+			"response": "The Lord opposes the proud, but gives grace to the humble.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 3,
+					"verseStart": 34,
+					"display": "Proverbs 3:34"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 75aα (Book 8, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (prov. 3, 34)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-032",
+			"categoryId": "pride",
+			"sequence": 32,
+			"sourceNumber": "8.32",
+			"prompt": "For a soul that wishes to know what is the food of the bitter demons.",
+			"response": "For they eat the bread of wickedness and drink the wine of violence.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 4,
+					"verseStart": 17,
+					"display": "Proverbs 4:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 540–541; BL Add. 14578 fol. 75aα–75aβ (Book 8, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (prov. 4, 17)'; confirmed against the scan: the Greek column (p. 541) is legible and prints the reference citation only, while the Syriac column (p. 540) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-033",
+			"categoryId": "pride",
+			"sequence": 33,
+			"sourceNumber": "8.33",
+			"prompt": "Against a proud thought that prevents me from visiting the brothers, as though they were not superior to me in knowledge.",
+			"response": "Whoever walks with the wise becomes wise, but the companion of fools will suffer harm.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 13,
+					"verseStart": 20,
+					"display": "Proverbs 13:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75aβ (Book 8, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (prov. 13, 20)', so the second clause ('will suffer harm') is supplied from the modern text; the LXX/Peshitta tradition reads 'will be known' (γνωσθήσεται). Confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-034",
+			"categoryId": "pride",
+			"sequence": 34,
+			"sourceNumber": "8.34",
+			"prompt": "Against a proud thought that prevents me, in a time of severe and prolonged temptation, from entreating the Lord through the brothers.",
+			"response": "A brother helped by a brother is like a strong and high city.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 18,
+					"verseStart": 19,
+					"display": "Proverbs 18:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75aβ (Book 8, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (prov. 18, 19)' (LXX/Peshitta wording); confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-035",
+			"categoryId": "pride",
+			"sequence": 35,
+			"sourceNumber": "8.35",
+			"prompt": "Against a thought of pride that considers me pure and innocent.",
+			"response": "Who can say, \"I have made my heart pure; I am clean from my sin\"?",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 20,
+					"verseStart": 9,
+					"display": "Proverbs 20:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75aβ (Book 8, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (prov. 20, 9)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-036",
+			"categoryId": "pride",
+			"sequence": 36,
+			"sourceNumber": "8.36",
+			"prompt": "Against a thought of pride that calls reverence fear.",
+			"response": "Blessed is the one who fears the Lord always, but whoever hardens his heart will fall into calamity.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 28,
+					"verseStart": 14,
+					"display": "Proverbs 28:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75aβ (Book 8, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, where 'ευλαβειαν (?)' is queried). Frankenberg gives citation-only '+ (prov. 28, 14)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-037",
+			"categoryId": "pride",
+			"sequence": 37,
+			"sourceNumber": "8.37",
+			"prompt": "Against proud thoughts that are puffed up against the brothers because of our lineage according to the flesh, supposing it to be illustrious.",
+			"response": "All go to one place. All are from the dust, and to dust all return.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 3,
+					"verseStart": 20,
+					"display": "Ecclesiastes 3:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75aβ (Book 8, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (eccl. 3, 20)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-038",
+			"categoryId": "pride",
+			"sequence": 38,
+			"sourceNumber": "8.38",
+			"prompt": "Against a proud thought that points out to me the sins of the brothers.",
+			"response": "Do not take to heart all the words that people speak, lest you hear your servant cursing you.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 7,
+					"verseStart": 21,
+					"display": "Ecclesiastes 7:21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα (Book 8, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg cites '+ (eccl. 7, 21)' (p. 543, fol. 75bα) with citation only, no quoted text; the English supplies Eccl 7:21. The facing Syriac on p. 542 is not legible at available scan resolution; confirm the Syriac wording before approval. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-039",
+			"categoryId": "pride",
+			"sequence": 39,
+			"sourceNumber": "8.39",
+			"prompt": "Against a demon who says to me, \"Behold, you have become a perfect monk.\"",
+			"response": "For a living dog is better than a dead lion.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 9,
+					"verseStart": 4,
+					"display": "Ecclesiastes 9:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα (Book 8, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (eccl. 9, 4b)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-040",
+			"categoryId": "pride",
+			"sequence": 40,
+			"sourceNumber": "8.40",
+			"prompt": "Against demons who seek to turn the perfect one from humility toward the pride of the sick, as though healing him.",
+			"response": "As for you, you whitewash with lies; worthless physicians are you all.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 13,
+					"verseStart": 4,
+					"display": "Job 13:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα (Book 8, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Job. 13, 4)'; the prompt syntax ('των νοσουντων ιωμενους') and the verse extent still need checking against the Syriac column (p. 542), which is not legibly resolvable at available scan resolution. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-041",
+			"categoryId": "pride",
+			"sequence": 41,
+			"sourceNumber": "8.41",
+			"prompt": "Against demons who snatch the mind away into blasphemy against God.",
+			"response": "Will you speak falsely for God and speak deceitfully for him?",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 13,
+					"verseStart": 7,
+					"display": "Job 13:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα (Book 8, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Job. 13, 7)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-042",
+			"categoryId": "pride",
+			"sequence": 42,
+			"sourceNumber": "8.42",
+			"prompt": "Against a proud thought that depicts to me the sins of the brothers.",
+			"response": "Who can bring a clean thing out of an unclean? There is not one.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 14,
+					"verseStart": 4,
+					"display": "Job 14:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα (Book 8, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Job. 14, 4)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-043",
+			"categoryId": "pride",
+			"sequence": 43,
+			"sourceNumber": "8.43",
+			"prompt": "For a soul that, because of the pride possessing it, supposes that its way of life is acceptable before God as a gift.",
+			"response": "Is it any pleasure to the Almighty if you are righteous, or is it gain to him if you make your ways blameless?",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 22,
+					"verseStart": 3,
+					"display": "Job 22:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bα–75bβ (Book 8, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '(Job. 22, 3)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-044",
+			"categoryId": "pride",
+			"sequence": 44,
+			"sourceNumber": "8.44",
+			"prompt": "Against the thought of a demon that forces the mind to sin against heaven.",
+			"response": "The Lord rebuke you, O Satan! The Lord who has chosen Jerusalem rebuke you! Is not this a brand plucked from the fire?",
+			"scriptureReferences": [
+				{
+					"book": "Zechariah",
+					"chapter": 3,
+					"verseStart": 2,
+					"display": "Zechariah 3:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bβ (Book 8, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Zach. 3, 2)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-045",
+			"categoryId": "pride",
+			"sequence": 45,
+			"sourceNumber": "8.45",
+			"prompt": "Against a proud thought that exalts me as a wise man.",
+			"response": "Woe to those who are wise in their own eyes, and shrewd in their own sight!",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 5,
+					"verseStart": 21,
+					"display": "Isaiah 5:21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bβ (Book 8, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Jes. 5, 21)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-046",
+			"categoryId": "pride",
+			"sequence": 46,
+			"sourceNumber": "8.46",
+			"prompt": "For a soul that is not convinced that nothing else puts the demons to flight and terrifies them except the knowledge of Christ, which exposes all their schemes and uncovers the wickedness of their hidden thoughts.",
+			"response": "And the land of Judah will become a terror to the Egyptians; everyone to whom it is mentioned will fear because of the purpose that the Lord of hosts has purposed against them.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 19,
+					"verseStart": 17,
+					"display": "Isaiah 19:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bβ (Book 8, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Jes. 19, 17)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-047",
+			"categoryId": "pride",
+			"sequence": 47,
+			"sourceNumber": "8.47",
+			"prompt": "Against proud and blasphemous thoughts that make the demons into gods.",
+			"response": "Thus shall you say to them: \"The gods who did not make the heavens and the earth shall perish from the earth and from under the heavens.\"",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 10,
+					"verseStart": 11,
+					"display": "Jeremiah 10:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 75bβ–76aα (Book 8, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Jerem. 10, 11)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-048",
+			"categoryId": "pride",
+			"sequence": 48,
+			"sourceNumber": "8.48",
+			"prompt": "To the Lord concerning a thought of pride that glorifies me and says, \"Behold, you have conquered your enemies.\"",
+			"response": "I know, O Lord, that the way of man is not in himself, that it is not in man who walks to direct his steps.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 10,
+					"verseStart": 23,
+					"display": "Jeremiah 10:23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 76aα (Book 8, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (Jerem. 10, 23)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-049",
+			"categoryId": "pride",
+			"sequence": 49,
+			"sourceNumber": "8.49",
+			"prompt": "For a soul that is grieved because of a blasphemous thought.",
+			"response": "For the Lord will not forget forever, but he humbles and exalts according to the abundance of his mercy; for he does not forget from his heart and humble the sons of men.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 31,
+					"verseEnd": 33,
+					"display": "Lamentations 3:31–33"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 76aα (Book 8, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, which prints the full quotation). The response reproduces that retroversion literally (p. 543: οὐκ εἰς αἰῶνα ἐπιλήσεται κύριος … οὐκ ἐπελήσετα[ι] ἀπὸ καρδίας αὐτοῦ), which is anomalous and departs from the familiar Peshitta sense of Lamentations 3:31–33; the facing Syriac on p. 542 is not legible at available scan resolution, so the wording is flagged for collation rather than corrected. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-050",
+			"categoryId": "pride",
+			"sequence": 50,
+			"sourceNumber": "8.50",
+			"prompt": "To the Lord concerning blasphemous thoughts that sink the mind at the time of prayer.",
+			"response": "You have wrapped yourself with anger and pursued us, killing without pity; you have wrapped yourself with a cloud so that no prayer can pass through.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 43,
+					"display": "Lamentations 3:43 ff."
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 76aα (Book 8, unnumbered after no. 49; seq. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Unnumbered in BL Add. 14578 and Frankenberg between nos. 49 and 50 (!). Frankenberg prints the entry unnumbered with a citation-only reference '+ (cf. thren. 3, 43 ff.)'; the 'ff.' shows the Syriac quotation continues beyond v. 44, so the span rendered here (3:43–44) may be truncated. The facing Syriac on p. 542 is not legible at available scan resolution; confirm the true extent before approval. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-051",
+			"categoryId": "pride",
+			"sequence": 51,
+			"sourceNumber": "8.51",
+			"prompt": "Against a proud demon who calls himself God.",
+			"response": "Will you still say, \"I am a god,\" in the presence of those who kill you, though you are but a man, and no god, in the hands of those who slay you? You shall die the death of the uncircumcised by the hand of foreigners; for I have spoken, declares the Lord God.",
+			"scriptureReferences": [
+				{
+					"book": "Ezekiel",
+					"chapter": 28,
+					"verseStart": 9,
+					"verseEnd": 10,
+					"display": "Ezekiel 28:9–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 76aα–76aβ (Book 8, unnumbered after no. 49; seq. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Unnumbered in BL Add. 14578 and Frankenberg between nos. 49 and 50 (!). Frankenberg gives citation-only '(+ Ez. 28, 9 f.)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-052",
+			"categoryId": "pride",
+			"sequence": 52,
+			"sourceNumber": "8.52",
+			"prompt": "For a soul that despises a brother as lazy and not zealous, yet because it is bound in chains of pride does not perceive the magnitude of this sin.",
+			"response": "Why do you see the speck that is in your brother's eye, but do not notice the log that is in your own eye?",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 7,
+					"verseStart": 3,
+					"display": "Matthew 7:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 542–543; BL Add. 14578 fol. 76aβ (Book 8, unnumbered after no. 49; seq. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Unnumbered in BL Add. 14578 and Frankenberg between nos. 49 and 50 (!). Frankenberg gives citation-only '+ (Mt. 7, 3)'; confirmed against the scan: the Greek column (p. 543) is legible and prints the reference citation only, while the Syriac column (p. 542) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-053",
+			"categoryId": "pride",
+			"sequence": 53,
+			"sourceNumber": "8.53",
+			"prompt": "Against a blasphemous demon who speaks falsely, saying that impure thoughts are foods.",
+			"response": "It is not what goes into the mouth that defiles a person, but what comes out of the mouth; this defiles a person.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 15,
+					"verseStart": 11,
+					"display": "Matthew 15:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76aβ (Book 8, unnumbered after no. 49; seq. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Unnumbered in BL Add. 14578 and Frankenberg between nos. 49 and 50 (!). Frankenberg gives citation-only '+ (Mt. 15, 11)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-054",
+			"categoryId": "pride",
+			"sequence": 54,
+			"sourceNumber": "8.54",
+			"prompt": "For a soul that is afflicted by thoughts of pride and does not know how to cast them out.",
+			"response": "This kind cannot be driven out by anything but prayer and fasting.",
+			"scriptureReferences": [
+				{
+					"book": "Mark",
+					"chapter": 9,
+					"verseStart": 29,
+					"display": "Mark 9:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76aβ (Book 8, unnumbered after no. 49; seq. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Unnumbered in BL Add. 14578 and Frankenberg between nos. 49 and 50 (!). Frankenberg gives citation-only '+ (Mc. 9, 29)' and does not print the quotation; the presence of 'and fasting' cannot be confirmed from the edition and is a Byzantine/Textus Receptus feature. If the Syriac on p. 544 reads only 'by prayer', delete 'and fasting'. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-055",
+			"categoryId": "pride",
+			"sequence": 55,
+			"sourceNumber": "8.55",
+			"prompt": "Against a proud mind that desires to become first among the brothers.",
+			"response": "If anyone would be first, he must be last of all and servant of all.",
+			"scriptureReferences": [
+				{
+					"book": "Mark",
+					"chapter": 9,
+					"verseStart": 35,
+					"display": "Mark 9:35"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76aβ–76bα (Book 8, MS/Frankenberg no. 50 [!]; seq. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered '50 (!)' in BL Add. 14578 and Frankenberg because five preceding entries after no. 49 were left unnumbered. Frankenberg gives citation-only '+ (Mc. 9, 35)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-056",
+			"categoryId": "pride",
+			"sequence": 56,
+			"sourceNumber": "8.56",
+			"prompt": "Against a proud thought that supposes it is doing something beyond the commandments of God.",
+			"response": "So you also, when you have done all that you were commanded, say, \"We are unworthy servants; we have only done what was our duty.\"",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 17,
+					"verseStart": 10,
+					"display": "Luke 17:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bα (Book 8, MS/Frankenberg no. 51; seq. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 51 in BL Add. 14578 and Frankenberg (sequence 56 due to five unnumbered entries after no. 49). Frankenberg gives citation-only '+ (Lc. 17, 10)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-057",
+			"categoryId": "pride",
+			"sequence": 57,
+			"sourceNumber": "8.57",
+			"prompt": "Against a proud thought that justifies itself and is displeased with what the brothers have done out of weakness.",
+			"response": "For everyone who exalts himself will be humbled, and he who humbles himself will be exalted.",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 14,
+					"verseStart": 11,
+					"display": "Luke 14:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bα (Book 8, MS/Frankenberg no. 52; seq. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 52 in BL Add. 14578 and Frankenberg (sequence 57). Frankenberg gives citation-only '+ (Lc. 14, 11)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-058",
+			"categoryId": "pride",
+			"sequence": 58,
+			"sourceNumber": "8.58",
+			"prompt": "Against a proud thought that despises a brother who does not eat and considers him weak, as though he were unable to stand firm in the battle while eating and had therefore given himself over to fasting.",
+			"response": "Let not the one who eats despise the one who abstains.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 14,
+					"verseStart": 3,
+					"verseEnd": 3,
+					"display": "Romans 14:3a"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bα (Book 8, MS/Frankenberg no. 53; seq. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 53 in BL Add. 14578 and Frankenberg (sequence 58). Frankenberg gives citation-only '+ (Röm. 14, 3)' and cites the same verse at no. 54; this entry renders the first half of the verse (14:3a), matching the lemma of no. 53 ('the brother who does not eat'). Confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-059",
+			"categoryId": "pride",
+			"sequence": 59,
+			"sourceNumber": "8.59",
+			"prompt": "Against a proud thought that judges the one who eats, as though he were unable to master his own soul.",
+			"response": "Let not the one who abstains pass judgment on the one who eats, for God has welcomed him.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 14,
+					"verseStart": 3,
+					"verseEnd": 3,
+					"display": "Romans 14:3b"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bα (Book 8, MS/Frankenberg no. 54; seq. 59)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 54 in BL Add. 14578 and Frankenberg (sequence 59). Frankenberg gives citation-only '+ (Röm. 14, 3)' and cites the same verse at no. 53; this entry renders the second half of the verse (14:3b), matching the lemma of no. 54 ('the one who eats'). Confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-060",
+			"categoryId": "pride",
+			"sequence": 60,
+			"sourceNumber": "8.60",
+			"prompt": "Against a proud thought that glorifies me as one who is not only not enslaved to the belly but also prevails over anger.",
+			"response": "By the grace of God I am what I am, and his grace toward me was not in vain. On the contrary, I worked harder than any of them, though it was not I, but the grace of God that is with me.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 15,
+					"verseStart": 10,
+					"display": "1 Corinthians 15:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bβ (Book 8, MS/Frankenberg no. 55; seq. 60)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 55 in BL Add. 14578 and Frankenberg (sequence 60). Frankenberg gives citation-only '+ (I Cor. 15, 10)'. The Greek retroversion of no. 55 (p. 545) reads '…ὡς διὰ τὸ προσκολληθῆναι[?] μόνον τῇ γαστρὶ οὐ δουλευόμενον ἀλλὰ καὶ τὸν θυμὸν περιγιγνόμενον' with no term answering to 'through prayer', so that phrase has been removed from the prompt. Confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-061",
+			"categoryId": "pride",
+			"sequence": 61,
+			"sourceNumber": "8.61",
+			"prompt": "For a soul that is not convinced that the devil also disguises himself as an angel of truth and becomes a teacher of falsely called knowledge.",
+			"response": "Even Satan disguises himself as an angel of light. So it is no surprise if his servants also disguise themselves as servants of righteousness. Their end will correspond to their deeds.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 11,
+					"verseStart": 14,
+					"verseEnd": 15,
+					"display": "2 Corinthians 11:14–15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bβ (Book 8, MS/Frankenberg no. 56; seq. 61)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 56 in BL Add. 14578 and Frankenberg (sequence 61). Frankenberg gives citation-only '+ (II Cor. 11, 14 f.)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-062",
+			"categoryId": "pride",
+			"sequence": 62,
+			"sourceNumber": "8.62",
+			"prompt": "Against proud thoughts that despise brothers who have done wrong, on account of their own offences.",
+			"response": "Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in a spirit of gentleness. Keep watch on yourself, lest you too be tempted.",
+			"scriptureReferences": [
+				{
+					"book": "Galatians",
+					"chapter": 6,
+					"verseStart": 1,
+					"display": "Galatians 6:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bβ (Book 8, MS/Frankenberg no. 57; seq. 62)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 57 in BL Add. 14578 and Frankenberg (sequence 62). Frankenberg gives citation-only '+ (Gal. 6, 1)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-063",
+			"categoryId": "pride",
+			"sequence": 63,
+			"sourceNumber": "8.63",
+			"prompt": "Against a proud thought that exalts me as having attained the perfection of observing the commandments.",
+			"response": "Not that I have already obtained this or am already perfect, but I press on to make it my own, because Christ Jesus has made me his own.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 3,
+					"verseStart": 12,
+					"display": "Philippians 3:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 76bβ–77aα (Book 8, MS/Frankenberg no. 58; seq. 63)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 58 in BL Add. 14578 and Frankenberg (sequence 63). Frankenberg gives citation-only '+ (Phil. 3, 12)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-064",
+			"categoryId": "pride",
+			"sequence": 64,
+			"sourceNumber": "8.64",
+			"prompt": "Against a thought of pride that exalts me as having no form of sin in my mind.",
+			"response": "If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 1,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "1 John 1:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 77aα (Book 8, MS/Frankenberg no. 59; seq. 64)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 59 in BL Add. 14578 and Frankenberg (sequence 64). Frankenberg gives citation-only '+ (I Joh. 1, 8 f.)'; confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "pride-065",
+			"categoryId": "pride",
+			"sequence": 65,
+			"sourceNumber": "8.65",
+			"prompt": "For the thoughts of a soul that seeks from the Lord health of soul until the end.",
+			"response": "Now to him who is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy, to the only God, our Savior, through Jesus Christ our Lord, be glory, majesty, dominion, and authority, before all time and now and forever. Amen.",
+			"scriptureReferences": [
+				{
+					"book": "Jude",
+					"chapter": 1,
+					"verseStart": 24,
+					"verseEnd": 25,
+					"display": "Jude 1:24–25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 544–545; BL Add. 14578 fol. 77aα (Book 8, MS/Frankenberg no. 60; seq. 65)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Numbered 60 in BL Add. 14578 and Frankenberg (sequence 65). Frankenberg gives citation-only '+ (Iud. 24 f.)'. Frankenberg prints a closing doxology after MS no. 60 (p. 545): εὐλογητὸς ὁ κύριος ἡμῶν Ἰ. Χ., ὁ θεὸς ἡμῶν, ὃς δέδωκεν ἡμῖν τὴν νίκην κατὰ τοῦ τῆς ὑπερηφανίας δαίμονος ('Blessed is our Lord Jesus Christ, our God, who has given us the victory over the demon of pride'); it is not yet represented in the corpus, and a book-level colophon field should be specified before publication. Confirmed against the scan: the Greek column (p. 545) is legible and prints the reference citation only, while the Syriac column (p. 544) is not legibly resolvable at available scan resolution, so exact Syriac wording and verse extent remain to be collated against the manuscript. Cross-checked against Frankenberg 1912 scans pp. 536–545 (Book 8 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}

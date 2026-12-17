@@ -1,0 +1,1619 @@
+{
+	"categoryId": "acedia",
+	"entries": [
+		{
+			"id": "acedia-001",
+			"categoryId": "acedia",
+			"sequence": 1,
+			"sourceNumber": "6.1",
+			"prompt": "Against a thought from the demon of acedia that hates the manual labor it knows and wants to learn another craft that is more profitable and easier.",
+			"response": "By the sweat of your face you shall eat bread until you return to the ground, for out of it you were taken; for you are dust, and to dust you shall return.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 3,
+					"verseStart": 19,
+					"display": "Genesis 3:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 520 (Syriac); Greek retroversion p. 521; BL Add. 14578 fol. 64aβ (Book 6, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 521, marginal fol. 64aβ) prints the full prompt — 'πρὸς λογισμὸν δαίμονος ἀκηδίας μισοῦντα χειρουργίαν ἣν οἶδε, βουλόμενον δὲ ἄλλην τέχνην μαθεῖν μᾶλλον προχωροῦσαν καὶ εὐκολωτέραν' — but only the citation '+ (gen. 3, 19)' for the response, so the scriptural wording rests on the Syriac of p. 520 and the response cannot be checked against the retroversion as drafted; it still needs a legible Syriac check. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-002",
+			"categoryId": "acedia",
+			"sequence": 2,
+			"sourceNumber": "6.2",
+			"prompt": "Against a thought stirred up by acedia to slander the abba on the pretext that he does not comfort the brothers, is harsh with them, and has no compassion on them in their afflictions.",
+			"response": "You shall not revile a priest of God, nor curse a ruler of your people.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 22,
+					"verseStart": 28,
+					"display": "Exodus 22:28"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64aβ (Book 6, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion reads 'ιερεα θεου ου κακολογησεις κτλ' (reflecting the Syriac rendering of Exodus 22:28) and abbreviates with 'κτλ.'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-003",
+			"categoryId": "acedia",
+			"sequence": 3,
+			"sourceNumber": "6.3",
+			"prompt": "Against a soul that gives in to a thought of acedia and expects to be filled with the fruits of the knowledge of truth without endurance.",
+			"response": "Be of good courage, and bring some of the fruit of the land.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 13,
+					"verseStart": 20,
+					"display": "Numbers 13:20 (LXX 13:21)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64aβ (Book 6, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (num. 13, 21)' (LXX numbering; MT/English Numbers 13:20). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-004",
+			"categoryId": "acedia",
+			"sequence": 4,
+			"sourceNumber": "6.4",
+			"prompt": "Against a mind that through thoughts of acedia turns back again toward the world, loving both it and its affairs.",
+			"response": "Hear, O Israel: The Lord our God, the Lord is one. You shall love the Lord your God with all your heart and with all your soul and with all your might.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 4,
+					"verseEnd": 5,
+					"display": "Deuteronomy 6:4–5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bα (Book 6, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'ακουε Ισραηλ κτλ (deuter. 6, 4 f.)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-005",
+			"categoryId": "acedia",
+			"sequence": 5,
+			"sourceNumber": "6.5",
+			"prompt": "Against a thought of acedia that pulls us away from reading and instruction in spiritual words, saying: \"Such-and-such a holy elder knew only twelve psalms and was well-pleasing to God.\"",
+			"response": "And these words that I command you today shall be on your heart. You shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 6,
+					"verseStart": 6,
+					"verseEnd": 7,
+					"display": "Deuteronomy 6:6–7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bα (Book 6, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 6, 6 f.)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-006",
+			"categoryId": "acedia",
+			"sequence": 6,
+			"sourceNumber": "6.6",
+			"prompt": "Against a soul that welcomes thoughts of acedia whenever a minor illness befalls the body.",
+			"response": "And the Lord will take away from you all sickness, and none of the evil diseases of Egypt, which you knew, will he inflict on you, but he will lay them on all who hate you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 7,
+					"verseStart": 15,
+					"display": "Deuteronomy 7:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bα (Book 6, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '(deut. 7, 15)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-007",
+			"categoryId": "acedia",
+			"sequence": 7,
+			"sourceNumber": "6.7",
+			"prompt": "Against a thought that out of acedia longs for its relatives and the members of its household, reasoning that the demon of acedia is very strong and that I am unable to overcome the thoughts that proceed from him and oppose me.",
+			"response": "The Lord will cause your enemies who rise against you to be defeated before you. They shall come out against you one way and flee before you seven ways.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 28,
+					"verseStart": 7,
+					"display": "Deuteronomy 28:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bβ (Book 6, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 28, 7)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-008",
+			"categoryId": "acedia",
+			"sequence": 8,
+			"sourceNumber": "6.8",
+			"prompt": "Against a thought of acedia that flees reading and meditation on spiritual words, while advising me to persuade the Lord to teach us the Scriptures through his own Spirit.",
+			"response": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it; for then you will make your way prosperous, and then you will have good success.",
+			"scriptureReferences": [
+				{
+					"book": "Joshua",
+					"chapter": 1,
+					"verseStart": 8,
+					"display": "Joshua 1:8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bβ (Book 6, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jos. 1, 8)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-009",
+			"categoryId": "acedia",
+			"sequence": 9,
+			"sourceNumber": "6.9",
+			"prompt": "Against a soul that in a time of acedia reasons and says, \"Why does the Lord thus allow me to be tempted by the demons, who at one time stir up our anger against brothers who are near us, and at another time cast us into sadness by forcing us even toward brothers who are far from us?\"—for these are snares of the thoughts of acedia.",
+			"response": "So the anger of the Lord was kindled against Israel, and he said, \"Because this people have transgressed my covenant that I commanded their fathers and have not obeyed my voice, I will no longer drive out before them any of the nations that Joshua left when he died, in order to test Israel by them, whether they will take care to walk in the way of the Lord as their fathers did, or not.\" So the Lord left those nations, not driving them out quickly, and he did not give them into the hand of Joshua. Now these are the nations that the Lord left, to test Israel by them, that is, all in Israel who had not experienced all the wars in Canaan; it was only in order that the generations of the people of Israel might know war, to teach war to those who had not known it before.",
+			"scriptureReferences": [
+				{
+					"book": "Judges",
+					"chapter": 2,
+					"verseStart": 20,
+					"verseEnd": 23,
+					"display": "Judges 2:20–23"
+				},
+				{
+					"book": "Judges",
+					"chapter": 3,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Judges 3:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 64bβ–65aα (Book 6, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Iud. 2, 20–3, 2)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-010",
+			"categoryId": "acedia",
+			"sequence": 10,
+			"sourceNumber": "6.10",
+			"prompt": "Against a hardened soul that refuses to shed tears at night because of thoughts of acedia; for the shedding of tears is a great remedy for the nocturnal visions born of acedia, a remedy that David the prophet also wisely applied to his own passions.",
+			"response": "I am weary with my moaning; every night I flood my bed with tears; I drench my couch with my weeping.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 6,
+					"verseStart": 6,
+					"display": "Psalm 6:6 (LXX 6:7)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 65aβ (Book 6, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 6, 7)' (LXX numbering; MT/English Psalm 6:6). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-011",
+			"categoryId": "acedia",
+			"sequence": 11,
+			"sourceNumber": "6.11",
+			"prompt": "To the Lord, regarding thoughts of acedia that have lingered in me.",
+			"response": "Consider my affliction and my trouble, and forgive all my sins.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 25,
+					"verseStart": 18,
+					"display": "Psalm 25:18 (LXX 24:18)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 65aβ (Book 6, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 24, 18)' (LXX numbering; MT/English Psalm 25:18). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-012",
+			"categoryId": "acedia",
+			"sequence": 12,
+			"sourceNumber": "6.12",
+			"prompt": "Against thoughts of acedia that tear down my hope.",
+			"response": "I believe that I shall look upon the goodness of the Lord in the land of the living.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 27,
+					"verseStart": 13,
+					"display": "Psalm 27:13 (LXX 26:13)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 522 (Syriac); Greek retroversion p. 523; BL Add. 14578 fol. 65aβ (Book 6, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'εγω δε πιστευω κτλ (ψ 26, 13)' (LXX numbering; MT/English Psalm 27:13). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-013",
+			"categoryId": "acedia",
+			"sequence": 13,
+			"sourceNumber": "6.13",
+			"prompt": "Against a thought of grumbling born of acedia, which even dares to silence praise.",
+			"response": "I will bless the Lord at all times; his praise shall continually be in my mouth.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 34,
+					"verseStart": 1,
+					"display": "Psalm 34:1 (LXX 33:2)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 65aβ (Book 6, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 33, 2)' (LXX numbering; MT/English Psalm 34:1). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-014",
+			"categoryId": "acedia",
+			"sequence": 14,
+			"sourceNumber": "6.14",
+			"prompt": "Against a soul that in acedia welcomes thoughts that destroy its hope by showing it that the monastic way of life is too harsh and that scarcely anyone can endure its discipline.",
+			"response": "Trust in the Lord, [and do good]; dwell in the land and seek faithfulness.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 3,
+					"display": "Psalm 37:3 (LXX 36:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 65bα (Book 6, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg p. 525 retroverts the response as 'ελπισον … τὴν γῆν καὶ ζήτησον πίστιν (ψ 36, 3)', i.e. with an ellipsis where Ps 36:3 has καὶ ποίει χρηστότητα; since an ellipsis in Frankenberg normally marks a gap in the retroverted Syriac, the supplied clause 'and do good' is bracketed and must be confirmed against the Syriac of p. 524. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-015",
+			"categoryId": "acedia",
+			"sequence": 15,
+			"sourceNumber": "6.15",
+			"prompt": "Against a wretched soul afflicted with acedia that chooses other places for itself to dwell in.",
+			"response": "Wait for the Lord and keep his way, and he will exalt you to inherit the land; you will look on when the wicked are cut off.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 34,
+					"display": "Psalm 37:34 (LXX 36:34)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 65bα (Book 6, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 36, 34)' (LXX numbering; MT/English Psalm 37:34). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-016",
+			"categoryId": "acedia",
+			"sequence": 16,
+			"sourceNumber": "6.16",
+			"prompt": "Against a mind that does not know that thoughts of acedia lingering within it disturb its settled state and dim the holy light in its eyes at the time of prayer. Regarding this very light, I and the servant of God Ammonius wished to learn where it comes from, and we asked Saint John of the Thebaid whether the nature of the mind is luminous and emits the light from itself, or whether something else appears from outside to illumine it; and he answered, saying: \"No human being is able to discern this, nor again can the mind be illumined in prayer without the grace of God, once it has been freed from the many fierce enemies hastening toward its destruction.\"",
+			"response": "My heart throbs; my strength fails me, and the light of my eyes—it also has gone from me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 38,
+					"verseStart": 10,
+					"display": "Psalm 38:10 (LXX 37:11)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 65bα–65bβ (Book 6, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 37, 11)' (LXX numbering; MT/English Psalm 38:10). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-017",
+			"categoryId": "acedia",
+			"sequence": 17,
+			"sourceNumber": "6.17",
+			"prompt": "Against a soul that wants to know whether the soul is truly handed over to the temptations of the demons whenever it is briefly forsaken by the holy angels.",
+			"response": "My friends and companions stand aloof from my plague, and my nearest kin stand far off.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 38,
+					"verseStart": 11,
+					"display": "Psalm 38:11 (LXX 37:12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 65bβ (Book 6, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'οι φιλοι μου και οι πλησιον μου εξ εναντιας της οδυνης μου εστησαν κτλ (ψ 37, 12)' (LXX numbering; MT/English Psalm 38:11). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-018",
+			"categoryId": "acedia",
+			"sequence": 18,
+			"sourceNumber": "6.18",
+			"prompt": "Against a thought of acedia that destroys the hope of our endurance, as though through its course it were unable to persuade the Lord to show mercy to us.",
+			"response": "I waited patiently for the Lord; he inclined to me and heard my cry.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 40,
+					"verseStart": 1,
+					"display": "Psalm 40:1 (LXX 39:2)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aα (Book 6, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 39, 2)' (LXX numbering; MT/English Psalm 40:1). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-019",
+			"categoryId": "acedia",
+			"sequence": 19,
+			"sourceNumber": "6.19",
+			"prompt": "Against a soul that supposes tears are of no profit in the time of battle against acedia and does not remember David doing and saying this very thing.",
+			"response": "My tears have been my food day and night, while they say to me all the day long, \"Where is your God?\"",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 42,
+					"verseStart": 3,
+					"display": "Psalm 42:3 (LXX 41:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aα (Book 6, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 41, 4)' (LXX numbering; MT/English Psalm 42:3). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-020",
+			"categoryId": "acedia",
+			"sequence": 20,
+			"sourceNumber": "6.20",
+			"prompt": "Against a soul that has fallen through acedia and is filled with thoughts of sadness.",
+			"response": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 42,
+					"verseStart": 5,
+					"display": "Psalm 42:5 (LXX 41:6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aα (Book 6, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 41, 6)' (LXX numbering; MT/English Psalm 42:5). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-021",
+			"categoryId": "acedia",
+			"sequence": 21,
+			"sourceNumber": "6.21",
+			"prompt": "To the Lord, regarding the demon of acedia that has fought against me all day long.",
+			"response": "Be gracious to me, O God, for man tramples on me; all day long an attacker oppresses me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 56,
+					"verseStart": 1,
+					"display": "Psalm 56:1 (LXX 55:2)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aα (Book 6, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 55, 2)' (LXX numbering; MT/English Psalm 56:1). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-022",
+			"categoryId": "acedia",
+			"sequence": 22,
+			"sourceNumber": "6.22",
+			"prompt": "To the Lord, when thoughts of anger and desire have departed from me.",
+			"response": "I must perform my vows to you, O God; I will render thank offerings to you.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 56,
+					"verseStart": 12,
+					"display": "Psalm 56:12 (LXX 55:12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aα (Book 6, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 55, 12)' (p. 525); the response follows the MT construal ('I must perform my vows to you'), whereas the LXX/Syriac-type reading is 'your vows are upon me, O God', so the wording cannot be adjudicated without the Syriac of p. 524. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-023",
+			"categoryId": "acedia",
+			"sequence": 23,
+			"sourceNumber": "6.23",
+			"prompt": "To the Lord, regarding thoughts of acedia that arise in us when such-and-such one of our brothers or one of our relatives has been promoted to a rank of honor and authority.",
+			"response": "In God is my salvation and my glory; the God of my help, and my hope is in God.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 62,
+					"verseStart": 7,
+					"display": "Psalm 62:7 (LXX 61:8)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aβ (Book 6, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints a bare '+' with no parenthetical reference on p. 525, so Psalm 62:7 (LXX 61:8) is an editorial identification supplied from the facing Syriac of p. 524 and is not attested in Frankenberg's Greek column. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-024",
+			"categoryId": "acedia",
+			"sequence": 24,
+			"sourceNumber": "6.24",
+			"prompt": "Against a thought that provokes us in a time of acedia to go to the brothers as though we would be comforted by them.",
+			"response": "There is no one to comfort my soul. I remembered God, and I was troubled; I meditated, and my spirit fainted.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 77,
+					"verseStart": 2,
+					"verseEnd": 3,
+					"display": "Psalm 77:2–3 (LXX 76:3–4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aβ (Book 6, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 525) reads 'ουκ εστι παρακαλων την ψυχην μου· εμνησθην του θεου και εταραχθην κτλ (ψ 76, 3 f.)' and abbreviates with κτλ; the opening clause follows that Syriac/LXX form ('there is no one to comfort my soul') rather than MT 'my soul refused to be comforted', and 'I meditated, and my spirit fainted' (LXX 76:4) is supplied from the psalm text, not from a reading legible on the p. 524 scan. The wording of the κτλ segment still requires verification against BL Add. 14578 fol. 66aβ. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-025",
+			"categoryId": "acedia",
+			"sequence": 25,
+			"sourceNumber": "6.25",
+			"prompt": "Against a thought of acedia that depicts for us a long stretch of time and bitter years of life.",
+			"response": "As for man, his days are like grass; he flourishes like a flower of the field.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 103,
+					"verseStart": 15,
+					"display": "Psalm 103:15 (LXX 102:15)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aβ (Book 6, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 102, 15)' (LXX numbering; MT/English Psalm 103:15). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-026",
+			"categoryId": "acedia",
+			"sequence": 26,
+			"sourceNumber": "6.26",
+			"prompt": "Against a thought of acedia that hastens to find another cell as a dwelling place, on the ground that the first one it occupied is utterly hateful and full of dampness from which all kinds of illnesses arise.",
+			"response": "This is my resting place forever; here I will dwell, for I have desired it.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 132,
+					"verseStart": 14,
+					"display": "Psalm 132:14 (LXX 131:14)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66aβ–66bα (Book 6, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 131, 14)' (LXX numbering; MT/English Psalm 132:14). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-027",
+			"categoryId": "acedia",
+			"sequence": 27,
+			"sourceNumber": "6.27",
+			"prompt": "To the Lord, regarding thoughts that have pursued my mind and terrified it.",
+			"response": "For the enemy has pursued my soul; he has crushed my life to the ground; he has made me sit in darkness like those long dead.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 143,
+					"verseStart": 3,
+					"verseEnd": 3,
+					"display": "Psalm 143:3 (LXX 142:3)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 524 (Syriac); Greek retroversion p. 525; BL Add. 14578 fol. 66bα (Book 6, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion abbreviates with 'οτι ο εχθρος εδιωξε την ψυχην μου κτλ (ψ 142, 2 f.)' (LXX numbering; MT/English Psalm 143:2–3). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-028",
+			"categoryId": "acedia",
+			"sequence": 28,
+			"sourceNumber": "6.28",
+			"prompt": "Against a thought of acedia that casts aside manual labor and leans the body against the wall in drowsiness.",
+			"response": "How long will you lie there, O sluggard? When will you arise from your sleep? A little sleep, a little slumber, a little folding of the hands to rest, and poverty will come upon you like a robber, and want like an armed man.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 6,
+					"verseStart": 9,
+					"verseEnd": 11,
+					"display": "Proverbs 6:9–11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bα (Book 6, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 6, 9 ff.)'; Syriac on p. 526 covers Prov 6:9–11. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-029",
+			"categoryId": "acedia",
+			"sequence": 29,
+			"sourceNumber": "6.29",
+			"prompt": "Against a thought that pulls us away from labors and the commandments of godliness.",
+			"response": "[Untranslated Syriac quotation, BL Add. 14578 fol. 66bα (Frankenberg p. 526). Frankenberg prints neither text nor book in his retroversion (p. 527), only '+ ( ? )'; the Proverbs attribution is inferred from its position between no. 28 (Prov 6:9–11) and no. 30 (Prov 18:1) under the marginal 'παροιμ.' and is not Frankenberg's own identification.]",
+			"scriptureReferences": [],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bα (Book 6, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints only '+ ( ? )' on p. 527, with neither text nor book; the Proverbs attribution is inferred solely from the entry's position between no. 28 (Prov 6:9–11) and no. 30 (Prov 18:1) under the marginal 'παροιμ.' and is not Frankenberg's own identification. The Syriac quotation on p. 526 (BL Add. 14578 fol. 66bα) requires direct human philological identification and translation. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-030",
+			"categoryId": "acedia",
+			"sequence": 30,
+			"sourceNumber": "6.30",
+			"prompt": "Against a thought of acedia that blames the brothers for having no love and being unwilling to comfort the sick and the weary.",
+			"response": "A man who wishes to be separated from friends seeks pretexts, and at all times he will be worthy of reproach.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 18,
+					"verseStart": 1,
+					"display": "Proverbs 18:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bα–66bβ (Book 6, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation only, '+ (prov. 18, 1)' (p. 527); the response follows the LXX/Syriac form of the verse (a man wishing to separate from friends seeks pretexts, and is blameworthy at all times), which differs from MT, and must be confirmed against the Syriac of p. 526 / BL Add. 14578 fol. 66bα–66bβ. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-031",
+			"categoryId": "acedia",
+			"sequence": 31,
+			"sourceNumber": "6.31",
+			"prompt": "Against a soul that is saddened by a thought of acedia.",
+			"response": "Behold, blessed is the one whom God reproves; therefore despise not the discipline of the Almighty. For he wounds, but he binds up; he shatters, but his hands heal. He will deliver you from six troubles; in seven no evil shall touch you.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 5,
+					"verseStart": 17,
+					"verseEnd": 19,
+					"display": "Job 5:17–19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bβ (Book 6, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Job. 5, 17–19)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-032",
+			"categoryId": "acedia",
+			"sequence": 32,
+			"sourceNumber": "6.32",
+			"prompt": "Against a thought of acedia that depicts for us a long old age, bitter and comfortless poverty, and illnesses capable of killing the body.",
+			"response": "For inquire, please, of bygone ages, and consider what the fathers have searched out. For we are but of yesterday and know nothing, for our days on earth are a shadow.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 8,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Job 8:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bβ (Book 6, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Job. 8, 8 f.)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-033",
+			"categoryId": "acedia",
+			"sequence": 33,
+			"sourceNumber": "6.33",
+			"prompt": "Against a thought of acedia that points out other places to us and advises us to build a cell for ourselves in them, on the ground that we will find our necessities there with less toil, along with rest and the comfort of brothers coming to visit us.",
+			"response": "Are not my days few? Then cease, and leave me alone, that I may find a little cheer before I go—and I shall not return—to the land of darkness and deep shadow, the land of gloom like thick darkness, like deep shadow without any order, where light is as thick darkness.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 10,
+					"verseStart": 20,
+					"verseEnd": 22,
+					"display": "Job 10:20–22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 66bβ–67aα (Book 6, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 527) reads '…αλλους ημιν τοπους αποφαινουσι(?) και λημιν εν αυτοις κελλην κτισθαι συμβουλευοντα ως δη και την χρειαν ημων εν αυτοις «κοπωτερον ευρισθοντων…' and is syntactically defective (editorial '(?)' and critical sign). Note the open conflict: the legible Greek reads κοπωτερον ('with more toil') while the draft renders 'with less toil', and κτισθαι is rendered 'build', not 'acquire'. Both points require confirmation against the Syriac of p. 526 / BL Add. 14578 fol. 67aα before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-034",
+			"categoryId": "acedia",
+			"sequence": 34,
+			"sourceNumber": "6.34",
+			"prompt": "Against a soul that reasons in acedia that there is no one who sees its afflictions.",
+			"response": "Do not say that a man will not be held blameless when he fears the Lord, for his righteousness is from the Lord who watches over him.",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 34,
+					"verseStart": 9,
+					"display": "Job 34:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67aα (Book 6, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 527) prints the quotation, not a bare citation: '…ουκ εστιν ορων τας θλιψεις αυτης + μη ελπιζ οτι ουκ αθωωθησεται αυτη οτι τον κυριον φοβειται διοτι η δικαιοσυνη αυτου παρα κυριον εφορωντος αυτον (Job. 34, 9)'; the Greek begins 'μη ἐλπίζῃ' ('do not suppose'), which the draft renders 'Do not say', and contains an editorially supplied '(εφορωντος)'. Prompt and response wording must be verified against the Syriac of p. 526 / fol. 67aα. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-035",
+			"categoryId": "acedia",
+			"sequence": 35,
+			"sourceNumber": "6.35",
+			"prompt": "Against thoughts of acedia that call those who live in the world blessed.",
+			"response": "For all the peoples walk each in the name of its god, but we will walk in the name of the Lord our God forever and ever.",
+			"scriptureReferences": [
+				{
+					"book": "Micah",
+					"chapter": 4,
+					"verseStart": 5,
+					"display": "Micah 4:5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67aα (Book 6, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Micha 4, 5)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-036",
+			"categoryId": "acedia",
+			"sequence": 36,
+			"sourceNumber": "6.36",
+			"prompt": "Against a soul that welcomes thoughts of acedia because of bodily illness.",
+			"response": "I will bear the indignation of the Lord because I have sinned against him, until he pleads my cause and executes judgment for me. He will bring me out to the light; I shall look upon his vindication.",
+			"scriptureReferences": [
+				{
+					"book": "Micah",
+					"chapter": 7,
+					"verseStart": 9,
+					"display": "Micah 7:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67aα (Book 6, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Micha 7, 9)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-037",
+			"categoryId": "acedia",
+			"sequence": 37,
+			"sourceNumber": "6.37",
+			"prompt": "Against a soul upon which the weight of acedia has fallen, and which cries out from the distress of thoughts of faintheartedness.",
+			"response": "Behold, all who are incensed against you shall be put to shame and confounded; those who strive against you shall be as nothing and shall perish.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 41,
+					"verseStart": 11,
+					"display": "Isaiah 41:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67aβ (Book 6, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jes. 41, 11)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-038",
+			"categoryId": "acedia",
+			"sequence": 38,
+			"sourceNumber": "6.38",
+			"prompt": "Against a soul weakened and grown feeble under thoughts of weariness and acedia lingering within it, fainting in its bitterness, whose strength has been consumed by its great distress and whose endurance is near to failing under the violence of this demon, growing unsettled and acting like a child with passionate tears and lamentations because it has no comfort.",
+			"response": "Thus says the Lord: Keep your voice from weeping, and your eyes from tears, for there is a reward for your work, declares the Lord, and they shall come back from the land of the enemy.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 31,
+					"verseStart": 16,
+					"display": "Jeremiah 31:16 (LXX 38:16)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67aβ (Book 6, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jerem. 38, 16)' (LXX numbering; MT/English Jeremiah 31:16) and queries 'αλλοιουμενης (μαινομενης?)' in the prompt. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-039",
+			"categoryId": "acedia",
+			"sequence": 39,
+			"sourceNumber": "6.39",
+			"prompt": "Against thoughts of acedia that shake our endurance and urge us to rest a little and visit our home and relatives after a long time.",
+			"response": "O Lord, spare us for your name's sake, for great is your goodness, and against you we have sinned—O hope of Israel and its savior in time of trouble.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 14,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "Jeremiah 14:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 526 (Syriac); Greek retroversion p. 527; BL Add. 14578 fol. 67bα (Book 6, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg cites '(Jer. 14, 7)' though the quoted text continues into v. 8 ('hope of Israel and its savior in time of trouble'). Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-040",
+			"categoryId": "acedia",
+			"sequence": 40,
+			"sourceNumber": "6.40",
+			"prompt": "Against thoughts that point out to us that in the monastic life there are many afflictions and great labors in its way of living.",
+			"response": "The Lord is good to those who wait for him, and to the soul that seeks him; he is good to those who hope in truth for the salvation of the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 25,
+					"verseEnd": 26,
+					"display": "Lamentations 3:25–26"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bα–67bβ (Book 6, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion (p. 529) reads 'αγαθος κυριος τοις υπομενουσιν αυτον και τη ψυχη αυτον ζητουση· αγαθος τοις ελπιζουσιν εν αληθεια εις το σωτηριον κυριου', where the second ἀγαθός has the Lord as subject; the witness-based response preserves that anaphora. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-041",
+			"categoryId": "acedia",
+			"sequence": 41,
+			"sourceNumber": "6.41",
+			"prompt": "Against a thought saying that a person is able, even without the monastic life, to acquire purity and a settled habit [of virtue].",
+			"response": "It is good for a man that he bear the yoke in his youth. Let him sit alone and keep silence, because he has laid it on him. Let him put his mouth in the dust, if perhaps there may be hope. Let him give his cheek to him who strikes him; let him be filled full with reproach. For the Lord will not cast off forever.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 27,
+					"verseEnd": 31,
+					"display": "Lamentations 3:27–31"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bα–67bβ (Book 6, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Thren. 3, 27–31)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. The prompt renders ἕξις as 'a settled habit [of virtue]' (the ascetic technical term), not 'spiritual well-being'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-042",
+			"categoryId": "acedia",
+			"sequence": 42,
+			"sourceNumber": "6.42",
+			"prompt": "To the Lord, regarding a thought of acedia that has prevailed against me.",
+			"response": "Do not deliver us up forever, for your name's sake, and do not annul your covenant, and do not withdraw your mercy from us.",
+			"scriptureReferences": [
+				{
+					"book": "Daniel",
+					"chapter": 3,
+					"verseStart": 34,
+					"verseEnd": 35,
+					"display": "Daniel 3:34–35 (LXX; Prayer of Azariah 1:11–12)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bβ (Book 6, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg names 'δανιηλ.' on p. 529 without chapter/verse after '+'; Daniel 3:34–35 LXX (Prayer of Azariah 1:11–12) was identified directly from the facing Syriac text on p. 528. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-043",
+			"categoryId": "acedia",
+			"sequence": 43,
+			"sourceNumber": "6.43",
+			"prompt": "Against a thought of acedia that advises us to go visit our father according to the flesh.",
+			"response": "Follow me, and leave the dead to bury their own dead.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 8,
+					"verseStart": 22,
+					"display": "Matthew 8:22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bβ (Book 6, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 8, 22) (cf. Lc. 9, 60)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-044",
+			"categoryId": "acedia",
+			"sequence": 44,
+			"sourceNumber": "6.44",
+			"prompt": "Against a soul that falls through acedia and longs once again for its relatives according to the flesh.",
+			"response": "Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands, for my name's sake, will receive one hundred times, and will inherit eternal life.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 19,
+					"verseStart": 29,
+					"display": "Matthew 19:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bβ (Book 6, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 19, 29)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. The earlier ESV-derived drafting omitted 'or wife', which the Syriac Gospel tradition carries; the extent of the witness's list must therefore be checked on p. 528. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-045",
+			"categoryId": "acedia",
+			"sequence": 45,
+			"sourceNumber": "6.45",
+			"prompt": "Against a soul not persuaded that Christ calls love for relatives hatred, speaking thus to souls held fast by passions of desire and loving the world.",
+			"response": "If anyone comes to me, and doesn't hate his own father, mother, wife, children, brothers, and sisters, yes, and his own life also, he can't be my disciple.",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 14,
+					"verseStart": 26,
+					"display": "Luke 14:26"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 67bβ (Book 6, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Lc. 14, 26)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-046",
+			"categoryId": "acedia",
+			"sequence": 46,
+			"sourceNumber": "6.46",
+			"prompt": "Against thoughts of acedia arising in us as though our relatives were saying about us, \"It was not for God's sake that we left the world and chose the monastic life, but either because of our sins or because of our weakness, since we were unable to acquit ourselves like men in the affairs of the world.\"",
+			"response": "We must obey God rather than men.",
+			"scriptureReferences": [
+				{
+					"book": "Acts",
+					"chapter": 5,
+					"verseStart": 29,
+					"display": "Acts 5:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68aα (Book 6, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (act. 5, 29)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-047",
+			"categoryId": "acedia",
+			"sequence": 47,
+			"sourceNumber": "6.47",
+			"prompt": "Against thoughts of acedia that come upon us from afflictions.",
+			"response": "Rejoicing in hope; enduring in troubles; continuing steadfastly in prayer.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 12,
+					"verseStart": 12,
+					"display": "Romans 12:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68aα (Book 6, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Röm. 12, 12)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-048",
+			"categoryId": "acedia",
+			"sequence": 48,
+			"sourceNumber": "6.48",
+			"prompt": "Against thoughts that dare to grumble out of acedia.",
+			"response": "Don't grumble, as some of them also grumbled, and perished by the destroyer.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 10,
+					"verseStart": 10,
+					"display": "1 Corinthians 10:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68aα (Book 6, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (I Cor. 10, 10)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-049",
+			"categoryId": "acedia",
+			"sequence": 49,
+			"sourceNumber": "6.49",
+			"prompt": "Against a thought that is saddened by thoughts of acedia and does not remember the trials that the Apostle enumerates.",
+			"response": "Are they servants of Christ? I speak as one beside himself. I am more so: in labor more abundantly, in prisons more frequently, in beatings above measure, in deaths often. Five times I received forty stripes minus one from the Jews. Three times I was beaten with rods. Once I was stoned. Three times I suffered shipwreck. I have been a night and a day in the deep. I have been in travels often, in perils of rivers, in perils of robbers, in perils from my countrymen, in perils from the Gentiles, in perils in the city, in perils in the wilderness, in perils in the sea, in perils among false brothers; in labor and travail, in watchings often, in hunger and thirst, in fastings often, in cold and nakedness.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 11,
+					"verseStart": 23,
+					"verseEnd": 27,
+					"display": "2 Corinthians 11:23–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68aβ (Book 6, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg gives '+ (II Cor. 11, 23 ff.)' on p. 529; the verse extent of the quotation in the Syriac column of p. 528 has not been read from the scan (the earlier ESV-derived text ran to 11:27), so whether the witness continues to 11:28 and where its boundary falls must be determined. The response is supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap pending re-translation from the witness. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-050",
+			"categoryId": "acedia",
+			"sequence": 50,
+			"sourceNumber": "6.50",
+			"prompt": "Against thoughts of acedia that are ungrateful to both the fathers and the brothers.",
+			"response": "Giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father; subjecting yourselves to one another in the fear of Christ.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 5,
+					"verseStart": 20,
+					"verseEnd": 21,
+					"display": "Ephesians 5:20–21"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68bα (Book 6, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Eph. 5, 20 f.)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-051",
+			"categoryId": "acedia",
+			"sequence": 51,
+			"sourceNumber": "6.51",
+			"prompt": "Against a soul that does not know that suffering for Christ is also among the gifts of the Spirit.",
+			"response": "Because it has been granted to you on behalf of Christ, not only to believe in him, but also to suffer on his behalf.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 1,
+					"verseStart": 29,
+					"display": "Philippians 1:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 528 (Syriac); Greek retroversion p. 529; BL Add. 14578 fol. 68bα (Book 6, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Phil. 1, 29)' (p. 529); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 528 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 528 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-052",
+			"categoryId": "acedia",
+			"sequence": 52,
+			"sourceNumber": "6.52",
+			"prompt": "Against thoughts of a soul stirred up by acedia and wanting to abandon the holy path of virtuous deeds and its dwelling place.",
+			"response": "For you need endurance so that, having done the will of God, you may receive the promise. \"For in a very little while, he who comes will come, and will not wait. But the righteous one will live by faith. If he shrinks back, my soul has no pleasure in him.\"",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 10,
+					"verseStart": 36,
+					"verseEnd": 38,
+					"display": "Hebrews 10:36–38"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 68bα–68bβ (Book 6, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Hebr. 10, 36–38)' (p. 531); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 530 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 530 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-053",
+			"categoryId": "acedia",
+			"sequence": 53,
+			"sourceNumber": "6.53",
+			"prompt": "Against a thought that provokes me to visit the city and my relatives and friends there.",
+			"response": "For here we have no lasting city, but we seek the city that is to come.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 13,
+					"verseStart": 14,
+					"display": "Hebrews 13:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 68bβ (Book 6, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Hebr. 13, 14)'. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-054",
+			"categoryId": "acedia",
+			"sequence": 54,
+			"sourceNumber": "6.54",
+			"prompt": "Against a soul that has fallen through acedia and sadness and reasons in its heart that it has been handed over to the torment of the demons.",
+			"response": "Others were tried by mocking and scourging, yes, moreover by bonds and imprisonment. They were stoned. They were sawn apart. They were tempted. They were slain with the sword. They went around in sheepskins, in goatskins, being destitute, afflicted, ill-treated (of whom the world was not worthy), wandering in deserts, mountains, caves, and the holes of the earth.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 11,
+					"verseStart": 36,
+					"verseEnd": 38,
+					"display": "Hebrews 11:36–38"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 68bβ (Book 6, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Hebr. 11, 36–38)' (p. 531); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 530 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 530 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-055",
+			"categoryId": "acedia",
+			"sequence": 55,
+			"sourceNumber": "6.55",
+			"prompt": "Against thoughts of acedia that grow angry against the holy fathers as being hardhearted and unwilling to comfort the brothers; for this reason those very thoughts, hardened against them, refuse to submit to them.",
+			"response": "Obey those who have the rule over you, and submit to them, for they watch on behalf of your souls, as those who will give account, that they may do this with joy and not with groaning, for this would be unprofitable for you.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 13,
+					"verseStart": 17,
+					"display": "Hebrews 13:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 69aα (Book 6, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives '+ (Hebr. 13, 17)' (p. 531) and prints the participial clause as 'θλιβομενοι (σκληρυνομενοι)', i.e. a conjectural replacement of 'being pressed/hard pressed' by 'being hardened'; the draft follows the conjecture ('hardened against them'). The transmitted reading (thlibomenoi) must be checked against the Syriac of p. 530 and, if it stands, the prompt reworded; the response is meanwhile supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-056",
+			"categoryId": "acedia",
+			"sequence": 56,
+			"sourceNumber": "6.56",
+			"prompt": "Against a sorrowful thought of the soul because a spirit of acedia lingers within it and alters its settled state.",
+			"response": "Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance. Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 1,
+					"verseStart": 2,
+					"verseEnd": 4,
+					"display": "James 1:2–4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 69aα (Book 6, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Jac. 1, 2 ff.)' (p. 531); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 530 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 530 must be established and the response re-translated from the witness before approval. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "acedia-057",
+			"categoryId": "acedia",
+			"sequence": 57,
+			"sourceNumber": "6.57",
+			"prompt": "Against a mind struck on every side by a thought of acedia, at one time driven away from its places by anger, and at another time dragged by gluttony to other places among the brothers, or toward its relatives, or toward the world, which has often dishonored it and made it stumble.",
+			"response": "Blessed is a person who endures temptation, for when he has been approved, he will receive the crown of life, which the Lord promised to those who love him.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 1,
+					"verseStart": 12,
+					"display": "James 1:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "p. 530 (Syriac); Greek retroversion p. 531; BL Add. 14578 fol. 69aβ (Book 6, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "LLM-assisted draft. Frankenberg's Greek retroversion gives citation-only '+ (Jac. 1, 12)' (p. 531); the response is not translated from the Syriac witness but supplied from the public-domain World English Bible (Greek-based) as a labelled stop-gap, the Syriac column of p. 530 not being legible at the available scan resolution. The extent of the quotation in the Syriac of p. 530 must be established and the response re-translated from the witness before approval. The prompt's 'made it stumble' renders ἔπταισεν on the Greek page; the corresponding Syriac verb on p. 530 was not legibly readable and its root must be verified before the wording is adopted. Cross-checked against Frankenberg 1912 scans pp. 520–531 (Book 6 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}

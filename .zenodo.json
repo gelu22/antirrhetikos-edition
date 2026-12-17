@@ -1,0 +1,37 @@
+{
+	"title": "Antirrhetikos — English reading edition data (provisional)",
+	"description": "<p>Machine-readable data of the provisional English reading edition of Evagrius Ponticus' <em>Antirrhetikos</em> (CPG 2434), keyed to Wilhelm Frankenberg's 1912 edition: the eight books with 498 entries (English prompt and response, Frankenberg numbering and locators, Scripture references, editorial and rights status), the edition manifest and the edition changelog.</p><p><strong>Status:</strong> the English text is machine-drafted by a language model and sense-checked by the publisher. It has not been verified against the printed 1912 edition, against any transcription, or by a Syriac specialist. It is a provisional reading aid, not a critical scholarly edition; for research cite Frankenberg (1912) and the critical editions. Frankenberg's facing Greek column is his 1912 retroversion from the Syriac, not the lost Greek original.</p><p><strong>Not included:</strong> application code, logos and brand assets; the TAN-Evagrius Syriac and Greek witness transcriptions by Joel Kalvesmaki (CC BY 4.0, https://github.com/Arithmeticus/TAN-Evagrius, commit 324c7418fcd32f9ae10b5799ba250bdd10da0f4d), which are linked and credited but not redistributed; and modern critical-edition material such as Sources chrétiennes 640.</p><p><strong>Licence:</strong> the English translation text and editorial notes are © 2026 Tomasz Paruszewski, licensed CC BY-SA 4.0. Frankenberg (1912) and the World English Bible are public domain.</p>",
+	"creators": [
+		{
+			"name": "Paruszewski, Tomasz",
+			"affiliation": "Antirrhetikos"
+		}
+	],
+	"keywords": [
+		"Antirrhetikos",
+		"Evagrius Ponticus",
+		"CPG 2434",
+		"patristics",
+		"early Christian monasticism",
+		"Syriac",
+		"English translation",
+		"provisional edition"
+	],
+	"license": "cc-by-sa-4.0",
+	"access_right": "open",
+	"upload_type": "dataset",
+	"language": "eng",
+	"related_identifiers": [
+		{
+			"identifier": "https://antirrhetikos.app",
+			"relation": "isDocumentedBy",
+			"scheme": "url"
+		},
+		{
+			"identifier": "https://github.com/Arithmeticus/TAN-Evagrius/tree/324c7418fcd32f9ae10b5799ba250bdd10da0f4d",
+			"relation": "references",
+			"scheme": "url"
+		}
+	],
+	"notes": "Provisional English reading aid. The TAN-Evagrius witness transcriptions (Joel Kalvesmaki, CC BY 4.0) are not included; see the upstream repository pinned at commit 324c7418fcd32f9ae10b5799ba250bdd10da0f4d."
+}

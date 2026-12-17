@@ -1,0 +1,1219 @@
+{
+	"categoryId": "vainglory",
+	"entries": [
+		{
+			"id": "vainglory-001",
+			"categoryId": "vainglory",
+			"sequence": 1,
+			"sourceNumber": "7.1",
+			"prompt": "Against a thought of vainglory that advises us at an unfitting time to go out into the world in order to make disciples of brothers and sisters and urge them toward the monastic way of life.",
+			"response": "Escape for your life; do not look behind you, nor stay anywhere in the surrounding plain; escape to the hills, lest you be swept away.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 19,
+					"verseStart": 17,
+					"display": "Genesis 19:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69aβ (Book 7, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg's Greek retroversion gives citation-only '+ (gen. 19, 17)'; verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-002",
+			"categoryId": "vainglory",
+			"sequence": 2,
+			"sourceNumber": "7.2",
+			"prompt": "Against a thought of vainglory that stirs up envy in me against brothers who have received the gift of knowledge from God.",
+			"response": "Are you jealous for my sake? Would that all the Lord's people were prophets, and that the Lord would put his Spirit upon them!",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 11,
+					"verseStart": 29,
+					"display": "Numbers 11:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69aβ–69bα (Book 7, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (num. 11, 29)'; verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-003",
+			"categoryId": "vainglory",
+			"sequence": 3,
+			"sourceNumber": "7.3",
+			"prompt": "Against a soul that has received impure thoughts and desires the priesthood because of the vainglory that holds it captive, and does not consider the danger that comes with it.",
+			"response": "So Eleazar the priest took the bronze censers which those who were burned had offered, and they were hammered out as a covering for the altar, to be a reminder to the people of Israel, so that no outsider who is not of the descendants of Aaron should draw near to burn incense before the Lord, lest he become like Korah and his company—as the Lord said to him through Moses.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 16,
+					"verseStart": 39,
+					"verseEnd": 40,
+					"display": "Numbers 16:39–40"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69bα (Book 7, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (num. 16, 39 f.)' (MT/WEB Numbers 16:39–40; the same censers-and-covering passage is numbered 17:1–5, vv. 4–5, in the LXX, so the LXX offset runs 16:39–40 → 17:4–5, not the reverse); verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-004",
+			"categoryId": "vainglory",
+			"sequence": 4,
+			"sourceNumber": "7.4",
+			"prompt": "Against a thought of vainglory that practices righteousness for the sake of human beings.",
+			"response": "Righteously you shall pursue what is righteous, that you may live and inherit the land that the Lord your God is giving you.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 16,
+					"verseStart": 20,
+					"display": "Deuteronomy 16:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69bα (Book 7, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 16, 20)'; verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-005",
+			"categoryId": "vainglory",
+			"sequence": 5,
+			"sourceNumber": "7.5",
+			"prompt": "Against a thought of vainglory yoked to speech about virtuous achievements and plowing a furrow of vainglory.",
+			"response": "You shall not plow with an ox and a donkey together.",
+			"scriptureReferences": [
+				{
+					"book": "Deuteronomy",
+					"chapter": 22,
+					"verseStart": 10,
+					"display": "Deuteronomy 22:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69bα–69bβ (Book 7, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (deut. 22, 10)'; the legible retroversion reads 'ἐξαγγέλλοντα τὸν περὶ τῶν κατορθωμάτων λόγον καὶ αὖλακα κενοδοξίας ἕλκοντα' and yields no verb meaning 'to yoke', so 'yoked' in the prompt has no support in the Greek column and awaits Syriac collation; verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-006",
+			"categoryId": "vainglory",
+			"sequence": 6,
+			"sourceNumber": "7.6",
+			"prompt": "Against a thought of vainglory saying that you are renowned among all the brothers.",
+			"response": "Does it seem to you a light thing to become the king's son-in-law, seeing that I am a poor man and of no repute?",
+			"scriptureReferences": [
+				{
+					"book": "1 Samuel",
+					"chapter": 18,
+					"verseStart": 23,
+					"display": "1 Samuel 18:23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 530–531; BL Add. 14578 fol. 69bβ (Book 7, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Sam. 18, 23)' (LXX 1 Kingdoms 18:23); verify full Syriac quotation on p. 530 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-007",
+			"categoryId": "vainglory",
+			"sequence": 7,
+			"sourceNumber": "7.7",
+			"prompt": "Against a soul that out of vainglory does not wish to leave a place that is not good for dwelling.",
+			"response": "Now the sons of the prophets said to Elisha, \"See, the place where we dwell before you is too narrow for us. Let us go to the Jordan and each of us take a beam from there, and let us make a place for us to dwell there.\"",
+			"scriptureReferences": [
+				{
+					"book": "2 Kings",
+					"chapter": 6,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "2 Kings 6:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 69bβ (Book 7, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Reg. 6, 1 f.)' (2 Kings 6:1–2; LXX 4 Kingdoms 6:1–2); verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-008",
+			"categoryId": "vainglory",
+			"sequence": 8,
+			"sourceNumber": "7.8",
+			"prompt": "Against a soul that, because of the vainglory holding it captive, supposes that the demons are telling the truth in the promise of the priesthood which they hold out to it.",
+			"response": "For there is no truth in their mouth; their heart is vain; their throat is an open tomb; they flatter with their tongue.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 5,
+					"verseStart": 9,
+					"display": "Psalm 5:9 (LXX 5:10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 69bβ (Book 7, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 5, 10)' (modern Psalm 5:9; LXX Psalm 5:10); verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-009",
+			"categoryId": "vainglory",
+			"sequence": 9,
+			"sourceNumber": "7.9",
+			"prompt": "Against a thought of vainglory that urges us to teach brothers or people of the world when we do not yet possess health of soul.",
+			"response": "For the sparrow has found a home, and the turtledove a nest for herself, where she may lay her young: your altars, O Lord of hosts, my King and my God.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 84,
+					"verseStart": 3,
+					"display": "Psalm 84:3 (LXX 83:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aα (Book 7, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion has 'ουκετι' (literally 'no longer', likely rendering Syriac 'not yet'; cf. 7.41) and citation-only '+ (ψ 83, 4)' (modern Psalm 84:3; LXX Psalm 83:4); verify Syriac wording on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-010",
+			"categoryId": "vainglory",
+			"sequence": 10,
+			"sourceNumber": "7.10",
+			"prompt": "Against thoughts of vainglory that distract the mind with all kinds of notions, at one time making it a steward of God's possessions and at another time appointing it overseer of the brothers.",
+			"response": "Depart from me, you evildoers, and I will search out the commandments of my God.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 119,
+					"verseStart": 115,
+					"display": "Psalm 119:115 (LXX 118:115)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aα (Book 7, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 118, 115)' (modern Psalm 119:115; LXX Psalm 118:115); verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-011",
+			"categoryId": "vainglory",
+			"sequence": 11,
+			"sourceNumber": "7.11",
+			"prompt": "Against a thought of vainglory that suggests a harsh counsel to me—that I should withdraw from the brotherhood and shut myself in as a recluse on account of the brothers—and supposes that it deceives me.",
+			"response": "The proud have hidden a snare for me, and stretched out cords as snares for my feet; beside the path they have set stumbling blocks for me.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 140,
+					"verseStart": 5,
+					"display": "Psalm 140:5 (LXX 139:6)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aα (Book 7, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (ψ 139, 6)' (modern Psalm 140:5; LXX Psalm 139:6); the legible retroversion reads 'τῆς ἀδελφότητος (τοῦ κοινοῦ) ἀποχωρήσας'; the parenthetical '(τοῦ κοινοῦ)' ('that is, the community') is Frankenberg's clarifying gloss and is not rendered in the English prompt; verify how the Syriac itself reads on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-012",
+			"categoryId": "vainglory",
+			"sequence": 12,
+			"sourceNumber": "7.12",
+			"prompt": "Against a thought of vainglory that forces us to speak much and superfluously; this is found for the most part among recluse monks who out of vainglory throw themselves into worldly affairs and gladly receive those who bring lawsuits against one another before them.",
+			"response": "From much speaking you shall not escape sin, but by sparing your lips you will be prudent.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 10,
+					"verseStart": 19,
+					"display": "Proverbs 10:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aα–70aβ (Book 7, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 10, 19)'; verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-013",
+			"categoryId": "vainglory",
+			"sequence": 13,
+			"sourceNumber": "7.13",
+			"prompt": "Against a thought that advises us, before our own rectification, to take charge of the brothers and guide souls in the knowledge of Christ.",
+			"response": "There is a way that seems right to a man, but its end looks to the depths of Hades.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 14,
+					"verseStart": 12,
+					"display": "Proverbs 14:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aβ (Book 7, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 14, 12)'; verify Syriac (Peshitta/LXX wording) on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-014",
+			"categoryId": "vainglory",
+			"sequence": 14,
+			"sourceNumber": "7.14",
+			"prompt": "Against a thought of vainglory that urges us from now on to abandon the Scriptures because we have not grasped their meaning.",
+			"response": "He who gives an answer before he hears, it is folly and reproach to him.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 18,
+					"verseStart": 13,
+					"display": "Proverbs 18:13"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aβ (Book 7, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 18, 13)'; verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-015",
+			"categoryId": "vainglory",
+			"sequence": 15,
+			"sourceNumber": "7.15",
+			"prompt": "Against a thought of vainglory that urges the very young to dwell alone.",
+			"response": "Even by his practices a youth is known, whether he is pure and his deeds are upright.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 20,
+					"verseStart": 11,
+					"display": "Proverbs 20:11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70aβ–70bα (Book 7, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg prints the verse text in full but cites '(prov. 20, 14)' in parentheses; the quoted verse is Proverbs 20:11. Verify Syriac on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-016",
+			"categoryId": "vainglory",
+			"sequence": 16,
+			"sourceNumber": "7.16",
+			"prompt": "Against a thought of vainglory that advises us to stand surety for people of the world who love us when a creditor is pressing them.",
+			"response": "Do not be one of those who give pledges, who put up security for debts; if you have nothing with which to pay, why should your bed be taken from under you?",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 26,
+					"verseEnd": 27,
+					"display": "Proverbs 22:26–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bα (Book 7, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 22, 26 f.)'; verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-017",
+			"categoryId": "vainglory",
+			"sequence": 17,
+			"sourceNumber": "7.17",
+			"prompt": "Against a soul that out of vainglory reveals some of the mysteries of the monastic life to people of the world.",
+			"response": "Do not speak in the hearing of a fool, for he will despise the good sense of your words.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 23,
+					"verseStart": 9,
+					"display": "Proverbs 23:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bα (Book 7, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 23, 9)'; verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-018",
+			"categoryId": "vainglory",
+			"sequence": 18,
+			"sourceNumber": "7.18",
+			"prompt": "Against thoughts that urge us to go out into the world for the benefit of those who see us.",
+			"response": "The words of a whisperer are soft, and they go down into the inner chambers of the belly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 26,
+					"verseStart": 22,
+					"display": "Proverbs 26:22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bα (Book 7, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 26, 22)'; the legible retroversion reads 'διὰ κέρδος τῶν ἡμᾶς ὁρώντων' ('for the gain of those who see us'), a mercantile point that 'for the benefit' softens; verify the Syriac noun on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-019",
+			"categoryId": "vainglory",
+			"sequence": 19,
+			"sourceNumber": "7.19",
+			"prompt": "Against a demon who, after openly bringing great temptations upon us, turns back and tries to persuade us to forgive him; as the holy prophet John revealed to us, he does this out of vainglory, and it is fitting for us to answer him with the words that blessed man spoke to him.",
+			"response": "By his lips the one who hates is known, and in his heart he lays an ambush; and though he lowers his voice, do not believe him, for there are seven abominations in his heart.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 26,
+					"verseStart": 24,
+					"verseEnd": 25,
+					"display": "Proverbs 26:24–25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bα–70bβ (Book 7, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. p. 533 reads: 'ἀπὸ τῶν χειλέων αὐτοῦ γινώσκεται ὁ μισῶν καὶ ἐν τῇ καρδίᾳ αὐτοῦ ἐνεδρεύει καὶ ἐὰν ταπεινοῖ τὴν φωνὴν κτλ (prov. 26, 24 f.)'. The closing clause of the response ('do not believe him, for there are seven abominations in his heart') is not printed in Frankenberg's retroversion and is supplied from the fuller Peshitta/MT wording; confirm on Syriac p. 532 before publication. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-020",
+			"categoryId": "vainglory",
+			"sequence": 20,
+			"sourceNumber": "7.20",
+			"prompt": "Against thoughts that force us, for the sake of temporary glory, to make known our illustrious way of life.",
+			"response": "Let another praise you, and not your own mouth; a stranger, and not your own lips.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 27,
+					"verseStart": 2,
+					"display": "Proverbs 27:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bβ (Book 7, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (prov. 27, 2)'; verify full Syriac quotation on p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-021",
+			"categoryId": "vainglory",
+			"sequence": 21,
+			"sourceNumber": "7.21",
+			"prompt": "Against a thought of vainglory that forces us to speak at a time when speaking does not trip us up, and advises us to keep silent when it does trip us up.",
+			"response": "A time to tear, and a time to sew; a time to keep silence, and a time to speak.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 3,
+					"verseStart": 7,
+					"display": "Ecclesiastes 3:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 532–533; BL Add. 14578 fol. 70bβ (Book 7, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (eccl. 3, 7)'; the legible retroversion reads '…καιρῷ ὅτε οὐ προσκόπτει ἡμᾶς λαλεῖν βιάζοντα, ὅτε δὲ προσκόπτει ἡμῖν σιωπᾶν συμβουλεύει + (eccl. 3, 7)': the governing verb is προσκόπτειν ('trip up, cause to stumble'), not 'be fitting', so the prompt no longer harmonizes the clause to the speech/silence polarity of the citation. The second clause as printed is syntactically awkward, so confirm the Syriac of p. 532 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-022",
+			"categoryId": "vainglory",
+			"sequence": 22,
+			"sourceNumber": "7.22",
+			"prompt": "Against a soul that is not convinced that the devil also knows those who serve God.",
+			"response": "Then Satan answered the Lord and said, \"Does Job fear God for no reason? Have you not put a hedge around him and his house and all that he has, on every side? You have blessed the work of his hands, and his possessions have increased in the land.\"",
+			"scriptureReferences": [
+				{
+					"book": "Job",
+					"chapter": 1,
+					"verseStart": 9,
+					"verseEnd": 10,
+					"display": "Job 1:9–10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 70bβ (Book 7, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Job. 1, 9 f.)'; the prompt renders διάβολος as 'the devil' while the quoted scripture (Job 1:9–10, WEB) has 'Satan'; the underlying Syriac term (if ܣܛܢܐ stands behind both renderings) has not been collated, so the register shift is recorded here rather than harmonized; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-023",
+			"categoryId": "vainglory",
+			"sequence": 23,
+			"sourceNumber": "7.23",
+			"prompt": "Against a demon that makes promises to us, saying, \"I will make you renowned everywhere before all people,\" and pretends that it will help us.",
+			"response": "Therefore the Master, the Lord of hosts, will send dishonor upon your honor, and upon your glory a burning fire shall be kindled.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 10,
+					"verseStart": 16,
+					"display": "Isaiah 10:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 70bβ–71aα (Book 7, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jes. 10, 16)'; the response follows the LXX of Isaiah 10:16 ('ὁ δεσπότης κύριος σαβαώθ', hence 'the Master, the Lord of hosts'; 'dishonor upon your honor'), whereas 'Lord God of hosts' would be the Hebrew 'Adonai YHWH ṣəbāʾôt' and is not adopted. In the prompt, the legible retroversion reads 'καὶ ὑπισχνούμενον ὡς ὅ ἡμῖν βοηθήσει' ('promising that it will help us'); 'pretends' has no support in the Greek column and is retained pending the Syriac verb. Verify Syriac Peshitta/LXX wording on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-024",
+			"categoryId": "vainglory",
+			"sequence": 24,
+			"sourceNumber": "7.24",
+			"prompt": "Against a soul that loves glory from human beings more than the knowledge of Christ.",
+			"response": "All flesh is grass, and all the glory of man is like the flower of grass. The grass withers, and the flower falls, but the word of our God abides forever.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 40,
+					"verseStart": 6,
+					"verseEnd": 8,
+					"display": "Isaiah 40:6–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aα (Book 7, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jes. 40, 6–8)'; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-025",
+			"categoryId": "vainglory",
+			"sequence": 25,
+			"sourceNumber": "7.25",
+			"prompt": "To the Lord, concerning thoughts of vainglory remaining in us, which plunge the wretched mind into the face of the demons of anger, sadness, and pride.",
+			"response": "Heal me, O Lord, and I shall be healed; save me, and I shall be saved, for you are my praise.",
+			"scriptureReferences": [
+				{
+					"book": "Jeremiah",
+					"chapter": 17,
+					"verseStart": 14,
+					"display": "Jeremiah 17:14"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aα (Book 7, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion marks 'καταποντιζουσιν (?)' as uncertain and gives citation-only '+ (Jerem. 17, 14)'; verify Syriac verb and quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-026",
+			"categoryId": "vainglory",
+			"sequence": 26,
+			"sourceNumber": "7.26",
+			"prompt": "Against a demon that made me a shepherd of a flock in a dream by night, and during the day interpreted the dream to me, saying, \"You will become a priest, and behold, those who are looking for you will soon come for you.\"",
+			"response": "I called on your name, O Lord, from the depths of the pit.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 55,
+					"display": "Lamentations 3:55"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aα (Book 7, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Thren. 3, 55)'; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-027",
+			"categoryId": "vainglory",
+			"sequence": 27,
+			"sourceNumber": "7.27",
+			"prompt": "Against a demon that troubles our mind and says, \"Behold, soon you will be snatched up into heaven\"; some brothers who entertained this thought fell into a severe storm and suffered shipwreck.",
+			"response": "Rightly have you lied against your own head, for the angel of God has received the sentence from God and will immediately cut you in two.",
+			"scriptureReferences": [
+				{
+					"book": "Susanna",
+					"chapter": 1,
+					"verseStart": 55,
+					"display": "Susanna 1:55 (Daniel 13:55)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aα–71aβ (Book 7, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Sus. 55)' (Daniel 13:55 in Vulgate); verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-028",
+			"categoryId": "vainglory",
+			"sequence": 28,
+			"sourceNumber": "7.28",
+			"prompt": "Against a demon that has promised us in our heart that it will make us famous for wisdom before kings and rulers.",
+			"response": "Rightly have you also lied against your own head, for the angel of God is waiting with his sword to split you in two, that he may destroy you.",
+			"scriptureReferences": [
+				{
+					"book": "Susanna",
+					"chapter": 1,
+					"verseStart": 59,
+					"display": "Susanna 1:59 (Daniel 13:59)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aβ (Book 7, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Sus. 59)' (Daniel 13:59 in Vulgate); verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-029",
+			"categoryId": "vainglory",
+			"sequence": 29,
+			"sourceNumber": "7.29",
+			"prompt": "Against a thought of vainglory that chooses to teach the commandments of God to the brothers before practicing them.",
+			"response": "Therefore whoever relaxes one of the least of these commandments and teaches others to do so will be called least in the kingdom of heaven, but whoever does them and teaches them will be called great in the kingdom of heaven.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 19,
+					"display": "Matthew 5:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aβ (Book 7, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 5, 19)'; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-030",
+			"categoryId": "vainglory",
+			"sequence": 30,
+			"sourceNumber": "7.30",
+			"prompt": "Against a thought of vainglory that clings to works of righteousness while making the mind perverse.",
+			"response": "Beware of practicing your righteousness before other people in order to be seen by them, for then you will have no reward from your Father who is in heaven. Thus, when you give alms, sound no trumpet before you, as the hypocrites do in the synagogues and in the streets, that they may be praised by others. Truly, I say to you, they have received their reward.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Matthew 6:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aβ (Book 7, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 6, 1 f.)'; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-031",
+			"categoryId": "vainglory",
+			"sequence": 31,
+			"sourceNumber": "7.31",
+			"prompt": "Against a thought of vainglory that appears to us in the state of pure prayer and likens the mind to whatever form it wishes—though the mind is invisible and formless—and depicts it as praying to the Godhead; this happens to the mind that is crushed by the passion of vainglory, and at the time of prayer it is led by that demon to a place where it shows itself being seen by children and many people. Let the one who is able to understand, understand.",
+			"response": "And when you pray, you must not be like the hypocrites, for they love to stand and pray in the synagogues and at the street corners, that they may be seen by others. Truly, I say to you, they have received their reward. But when you pray, go into your inner room and shut the door and pray to your Father who is in secret, and your Father who sees in secret will reward you.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 5,
+					"verseEnd": 6,
+					"display": "Matthew 6:5–6"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71aβ–71bα (Book 7, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion marks 'ωι θελει ειδει (?)' as uncertain and gives citation-only '+ (Mt. 6, 5 f.)'; verify Syriac wording and quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-032",
+			"categoryId": "vainglory",
+			"sequence": 32,
+			"sourceNumber": "7.32",
+			"prompt": "Against thoughts of vainglory that strive to make our fasting known through a gloomy face, so that the mind, having been loosed and freed from thoughts of gluttony, may be bound and held captive by a thought of vainglory; the impure demons contrive this so that the mind may not be able to stand firm and lift its gaze to God, raised above all thoughts.",
+			"response": "And when you fast, do not look gloomy like the hypocrites, for they disfigure their faces that their fasting may be seen by others. Truly, I say to you, they have received their reward.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 6,
+					"verseStart": 16,
+					"display": "Matthew 6:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71bα–71bβ (Book 7, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 6, 16)'; verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-033",
+			"categoryId": "vainglory",
+			"sequence": 33,
+			"sourceNumber": "7.33",
+			"prompt": "Against thoughts of vainglory that force the soul to dwell on empty words and temporary matters, striving to bind the mind; they stir up in us either desire or anger, or depict loathsome visions in the mind that destroy the pure state which adorns and crowns our prayer.",
+			"response": "I tell you, on the day of judgment people will give account for every careless word they speak, for by your words you will be justified, and by your words you will be condemned.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 12,
+					"verseStart": 36,
+					"verseEnd": 37,
+					"display": "Matthew 12:36–37"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 534–535; BL Add. 14578 fol. 71bβ (Book 7, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Mt. 12, 36 f.)'; the prompt's 'loathsome' has no warrant in the legible retroversion ('ἢ ἐν τῷ νοῒ βλέπειν ὁράματα ὑπογράφοντος … καταφθειρ[τικά]', where the destructive force is καταφθειρτικά); it is retained pending the Syriac adjective. Verify full Syriac quotation on p. 534 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-034",
+			"categoryId": "vainglory",
+			"sequence": 34,
+			"sourceNumber": "7.34",
+			"prompt": "Against thoughts that rejoice because the impure spirits flee from our souls.",
+			"response": "Nevertheless, do not rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven.",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 10,
+					"verseStart": 20,
+					"display": "Luke 10:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aα (Book 7, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Luc. 10, 20)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-035",
+			"categoryId": "vainglory",
+			"sequence": 35,
+			"sourceNumber": "7.35",
+			"prompt": "Against a demon that says in my heart, \"Behold, you are approved in the gift of healing that you have received.\"",
+			"response": "You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and does not stand in the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies.",
+			"scriptureReferences": [
+				{
+					"book": "John",
+					"chapter": 8,
+					"verseStart": 44,
+					"display": "John 8:44"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aα (Book 7, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Joh. 8, 44)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-036",
+			"categoryId": "vainglory",
+			"sequence": 36,
+			"sourceNumber": "7.36",
+			"prompt": "Against a demon that advises us to acquire the priesthood with money.",
+			"response": "May your silver perish with you, because you thought you could obtain the gift of God with money!",
+			"scriptureReferences": [
+				{
+					"book": "Acts",
+					"chapter": 8,
+					"verseStart": 20,
+					"display": "Acts 8:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aα (Book 7, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (act. 8, 20)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-037",
+			"categoryId": "vainglory",
+			"sequence": 37,
+			"sourceNumber": "7.37",
+			"prompt": "Against a soul that is oppressed by vainglory and desires to learn the wisdom of the Greeks.",
+			"response": "For the wisdom of this world is folly with God. For it is written, \"He catches the wise in their craftiness.\"",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 3,
+					"verseStart": 19,
+					"display": "1 Corinthians 3:19"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aα (Book 7, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Cor. 3, 19)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-038",
+			"categoryId": "vainglory",
+			"sequence": 38,
+			"sourceNumber": "7.38",
+			"prompt": "Against a thought of vainglory that wishes to boast in the labor of virtuous achievements.",
+			"response": "Let the one who boasts, boast in the Lord.",
+			"scriptureReferences": [
+				{
+					"book": "2 Corinthians",
+					"chapter": 10,
+					"verseStart": 17,
+					"display": "2 Corinthians 10:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aα–72aβ (Book 7, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (II Cor. 10, 17)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-039",
+			"categoryId": "vainglory",
+			"sequence": 39,
+			"sourceNumber": "7.39",
+			"prompt": "Against a thought of vainglory that urges us to persuade our relatives that if we live righteously in the monastic way of life we shall be counted worthy of health of soul and full knowledge of the truth.",
+			"response": "For am I now seeking the approval of man, or of God? Or am I trying to please man? If I were still trying to please man, I would not be a servant of Christ.",
+			"scriptureReferences": [
+				{
+					"book": "Galatians",
+					"chapter": 1,
+					"verseStart": 10,
+					"display": "Galatians 1:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aβ (Book 7, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Gal. 1, 10)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-040",
+			"categoryId": "vainglory",
+			"sequence": 40,
+			"sourceNumber": "7.40",
+			"prompt": "Against a thought of vainglory that advises me to scheme something so as to be honored with the priesthood.",
+			"response": "And no one takes this honor for himself, but only when called by God, just as Aaron was.",
+			"scriptureReferences": [
+				{
+					"book": "Hebrews",
+					"chapter": 5,
+					"verseStart": 4,
+					"display": "Hebrews 5:4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aβ (Book 7, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Hebr. 5, 4)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-041",
+			"categoryId": "vainglory",
+			"sequence": 41,
+			"sourceNumber": "7.41",
+			"prompt": "Against a thought of vainglory that urges us to teach when we do not possess health of soul or full knowledge of the truth.",
+			"response": "Not many of you should become teachers, my brothers, for you know that we who teach will be judged with greater strictness. For we all stumble in many ways.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 3,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "James 3:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72aβ (Book 7, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jac. 3, 1 ff.)'; Frankenberg's 'ff.' normally signals more than one following verse while the English quotes only 3:2a, so under-quotation is probable but not provable from the Greek; verify exact verse range and Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-042",
+			"categoryId": "vainglory",
+			"sequence": 42,
+			"sourceNumber": "7.42",
+			"prompt": "Against thoughts of vainglory that seek gifts of healing or of the knowledge of God.",
+			"response": "You ask and do not receive, because you ask wrongly, to spend it on your passions.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 4,
+					"verseStart": 3,
+					"display": "James 4:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bα (Book 7, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (Jac. 4, 3)'; verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "vainglory-043",
+			"categoryId": "vainglory",
+			"sequence": 43,
+			"sourceNumber": "7.43",
+			"prompt": "Against thoughts of vainglory that seek the world and paint its glory before our eyes.",
+			"response": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 2,
+					"verseStart": 15,
+					"display": "1 John 2:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 536–537; BL Add. 14578 fol. 72bα (Book 7, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion gives citation-only '+ (I Joh. 2, 15)'; p. 537 carries the Book 7 colophon ('εὐλογητὸς ὁ κύριος ἡμῶν Ἰ. Χ. ὃς ἔδωκεν ἡμῖν τὴν νίκην κατὰ τῶν τοῦ δαίμονος τῆς κενοδοξίας λογισμῶν') immediately after 7.43, with the Book 8 heading following on the same page; the colophon is not yet represented in this file (open editorial decision, not an entry defect); verify full Syriac quotation on p. 536 during human review. Cross-checked against Frankenberg 1912 scans pp. 530–537 (Book 7 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}

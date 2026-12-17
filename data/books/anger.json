@@ -1,0 +1,1816 @@
+{
+	"categoryId": "anger",
+	"entries": [
+		{
+			"id": "anger-001",
+			"categoryId": "anger",
+			"sequence": 1,
+			"sourceNumber": "5.1",
+			"prompt": "Against a soul that does not know that a gift easily extinguishes a brother's lingering grudge.",
+			"response": "No, please, if I have found favor in your sight, then accept my present from my hand; for I have seen your face as one sees the face of God, and you have accepted me. Please accept my gift that has been brought to you, because God has dealt graciously with me, and because I have enough.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 33,
+					"verseStart": 10,
+					"verseEnd": 11,
+					"display": "Genesis 33:10–11"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aα (Book 5, no. 1)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion). Frankenberg gives citation-only '+ (gen. 33, 10 f.)' in the Greek retroversion; verify the exact Syriac quotation on p. 512 during human review. The Syriac page 512 carries one Frankenberg doubt mark '(?)' somewhere within the block for nos. 1–6; its exact locus could not be determined at the available scan resolution, so no reading is asserted here. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-002",
+			"categoryId": "anger",
+			"sequence": 2,
+			"sourceNumber": "5.2",
+			"prompt": "Against thoughts of anger that occur along the path of virtuous deeds.",
+			"response": "Do not be angry on the way.",
+			"scriptureReferences": [
+				{
+					"book": "Genesis",
+					"chapter": 45,
+					"verseStart": 24,
+					"display": "Genesis 45:24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aα–59aβ (Book 5, no. 2)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, which prints 'μη οργιζεσθε εν τηι οδωι'). Verify the facing Syriac text on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-003",
+			"categoryId": "anger",
+			"sequence": 3,
+			"sourceNumber": "5.3",
+			"prompt": "Against a thought of false witness born from anger.",
+			"response": "You shall not bear false witness against your neighbor.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 20,
+					"verseStart": 16,
+					"display": "Exodus 20:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aβ (Book 5, no. 3)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (exod. 20, 16)' in the Greek retroversion; verify the facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-004",
+			"categoryId": "anger",
+			"sequence": 4,
+			"sourceNumber": "5.4",
+			"prompt": "Against a thought arising from slander, which stirs up and provokes wrath against one's brother.",
+			"response": "You shall not receive a false report; you shall not join hands with the wicked to be a malicious witness.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 1,
+					"display": "Exodus 23:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aβ (Book 5, no. 4)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (exod. 23, 1)' in the Greek retroversion; verify the facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-005",
+			"categoryId": "anger",
+			"sequence": 5,
+			"sourceNumber": "5.5",
+			"prompt": "Against a thought roused by anger and wanting to revile the brothers.",
+			"response": "Keep far from a false charge, and do not kill the innocent and righteous, for I will not acquit the wicked.",
+			"scriptureReferences": [
+				{
+					"book": "Exodus",
+					"chapter": 23,
+					"verseStart": 7,
+					"display": "Exodus 23:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aβ (Book 5, no. 5)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (exod. 23, 7)' in the Greek retroversion; verify the facing Syriac quotation on p. 512 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-006",
+			"categoryId": "anger",
+			"sequence": 6,
+			"sourceNumber": "5.6",
+			"prompt": "Against a thought that pictures a brother in the mind through hatred as saying something evil and hearing something hateful; this, as John the prophet of the Thebaid related, is possible if this hatred is about money and food, whereas hatred on account of glory from human beings is scarcely uprooted.",
+			"response": "You shall not hate your brother in your heart, but you shall surely rebuke your neighbor, and not bear sin because of him.",
+			"scriptureReferences": [
+				{
+					"book": "Leviticus",
+					"chapter": 19,
+					"verseStart": 17,
+					"display": "Leviticus 19:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 512–513; BL Add. 14578 fol. 59aβ (Book 5, no. 6)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (lev. 19, 17)' in the Greek retroversion (p. 513, Book 5 no. 6); the Greek 'δυνατον γενεσθαι' supports only 'it is possible' and supplies no verb for 'overcome', so the Syriac on p. 512 must confirm whether an explicit verb for 'overcome' stands there. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-007",
+			"categoryId": "anger",
+			"sequence": 7,
+			"sourceNumber": "5.7",
+			"prompt": "Against a soul that supposes perfect meekness is contrary to nature.",
+			"response": "Now the man Moses was very meek, more than all people who were on the face of the earth.",
+			"scriptureReferences": [
+				{
+					"book": "Numbers",
+					"chapter": 12,
+					"verseStart": 3,
+					"display": "Numbers 12:3"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bα (Book 5, no. 7)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Num. 12, 3)' in the Greek retroversion; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-008",
+			"categoryId": "anger",
+			"sequence": 8,
+			"sourceNumber": "5.8",
+			"prompt": "Against a soul that does not know that revilings from human beings come when God permits it to be tested.",
+			"response": "Leave him alone, and let him curse, for the Lord has told him to. It may be that the Lord will look on my affliction, and that the Lord will repay me with good for his cursing today.",
+			"scriptureReferences": [
+				{
+					"book": "2 Samuel",
+					"chapter": 16,
+					"verseStart": 11,
+					"verseEnd": 12,
+					"display": "2 Samuel 16:11–12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bα (Book 5, no. 8)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (II Sam. 16, 11 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-009",
+			"categoryId": "anger",
+			"sequence": 9,
+			"sourceNumber": "5.9",
+			"prompt": "Against a soul that turns away from humility yet wants to learn the ways of the Lord.",
+			"response": "He leads the humble in judgment, and teaches the humble his way.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 25,
+					"verseStart": 9,
+					"display": "Psalm 25:9 (LXX 24:9)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bα (Book 5, no. 9)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 24:9 (= modern Psalm 25:9) as citation-only '+ (ψ 24, 9)'; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-010",
+			"categoryId": "anger",
+			"sequence": 10,
+			"sourceNumber": "5.10",
+			"prompt": "Against a soul that receives thoughts of anger and gathers wicked charges and false suspicions against the brothers.",
+			"response": "Cease from anger, and forsake wrath; do not fret yourself, it leads only to doing evil. For evildoers shall be cut off, but those who wait for the Lord shall inherit the land.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 37,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Psalm 37:8–9 (LXX 36:8–9)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bα–59bβ (Book 5, no. 10)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 36:8–9 (= modern Psalm 37:8–9) as citation-only '+ (ψ 36, 8 f.)'; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-011",
+			"categoryId": "anger",
+			"sequence": 11,
+			"sourceNumber": "5.11",
+			"prompt": "Against a thought moved by slander of brothers and covering the soul with a cloud through wrath.",
+			"response": "You sit and speak against your brother; you slander your own mother's son.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 50,
+					"verseStart": 20,
+					"display": "Psalm 50:20 (LXX 49:20)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bβ (Book 5, no. 11)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 49:20 (= modern Psalm 50:20) as citation-only '+ (ψ 49, 20)'; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-012",
+			"categoryId": "anger",
+			"sequence": 12,
+			"sourceNumber": "5.12",
+			"prompt": "To the Lord, because the mind knows that fearful visions occur at night from the disturbance of wrath, and because it has also perceived that they are extinguished through mercy and longsuffering.",
+			"response": "Make me wiser than my enemies, for I have kept your commandments; I have more understanding than all my teachers, for your testimonies are my meditation.",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 119,
+					"verseStart": 98,
+					"verseEnd": 99,
+					"display": "Psalm 119:98–99 (LXX 118:98–99)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bβ (Book 5, no. 12)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints '+ υπερ τους εχθρους μου σοφισον με οτι τας εντολας σου τετηρηκα υπερ κτλ (ψ 118, 98 f.)' (p. 515, Book 5 no. 12): he quotes Ps 118:98 and only the opening words of v. 99, then abbreviates. The clauses 'and I have more understanding than all my teachers, for your testimonies are my meditation' are therefore not in the printed Greek and must be confirmed against the full Syriac quotation on p. 514 before release. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-013",
+			"categoryId": "anger",
+			"sequence": 13,
+			"sourceNumber": "5.13",
+			"prompt": "Against a demon that rouses wrath against the brothers and then persuades us to recite that doxology in which is written the commandment of longsuffering that we do not keep; it does this to mock us as we sing that commandment which we did not keep in deed.",
+			"response": "How shall we sing the Lord's song in a foreign land?",
+			"scriptureReferences": [
+				{
+					"book": "Psalms",
+					"chapter": 137,
+					"verseStart": 4,
+					"display": "Psalm 137:4 (LXX 136:4)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 59bβ–60aα (Book 5, no. 13)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Psalm 136:4 (= modern Psalm 137:4) as citation-only '+ (ψ 136, 4)'; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-014",
+			"categoryId": "anger",
+			"sequence": 14,
+			"sourceNumber": "5.14",
+			"prompt": "Against a thought that can raise wicked thoughts against one's brother, as of one who is negligent and blasphemous and does not do what is fitting.",
+			"response": "Do not devise evil against your neighbor, who dwells trustingly beside you.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 3,
+					"verseStart": 29,
+					"display": "Proverbs 3:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aα (Book 5, no. 14)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 3, 29)' in the Greek retroversion (p. 515, Book 5 no. 14); the prompt's Greek δυναμενον ('able/capable') differs from the verb of 5.10 (συλλεγουσαν, 'gathering'), so the Syriac verb on p. 514 must be checked before the two prompts are aligned. Verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-015",
+			"categoryId": "anger",
+			"sequence": 15,
+			"sourceNumber": "5.15",
+			"prompt": "Against a thought born from hatred and wanting to quarrel with a brother over temporal matters.",
+			"response": "Hatred stirs up strife, but love covers all offenses.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 10,
+					"verseStart": 12,
+					"display": "Proverbs 10:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aα (Book 5, no. 15)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion prints 'μισος εγειρει νεικος και παντα αδικηματα καλυπτει μισος' (repeating 'μισος' instead of 'αγαπη' / love, likely a typographical slip); verify the facing Syriac text on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-016",
+			"categoryId": "anger",
+			"sequence": 16,
+			"sourceNumber": "5.16",
+			"prompt": "Against a thought that forces us to utter a curse against our brother.",
+			"response": "Unrighteous lips conceal hatred, and whoever utters slander is a fool.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 10,
+					"verseStart": 18,
+					"display": "Proverbs 10:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aα (Book 5, no. 16)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg abbreviates with 'κτλ.' after 'καλυπτουσιν εχθραν χειλη αδικα κτλ' (p. 515, Book 5 no. 16), so the closing clause 'and whoever utters slander is a fool' is not printed in the Greek column: it rests on the Syriac witness. Verify the full Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-017",
+			"categoryId": "anger",
+			"sequence": 17,
+			"sourceNumber": "5.17",
+			"prompt": "Against wrath roused against a brother and making the mind unseemly at the time of prayer.",
+			"response": "A soul that blesses shall be enriched, and a wrathful man is not seemly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 11,
+					"verseStart": 25,
+					"display": "Proverbs 11:25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aα–60aβ (Book 5, no. 17)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg abbreviates with 'κτλ.' after 'ψυχη ευλογουμενη πιανθησεται κτλ'; LXX Proverbs 11:25 reads 'and a wrathful man is not seemly' (matching 'ασχημονα' in the prompt), differing from MT ('and one who waters will himself be watered'). the second clause 'and a wrathful man is not seemly' is therefore not printed in the Greek column and rests on the Syriac witness. Verify the full Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-018",
+			"categoryId": "anger",
+			"sequence": 18,
+			"sourceNumber": "5.18",
+			"prompt": "Against a thought that rouses our wrath against a beast of burden that does not go straight on the road.",
+			"response": "A righteous man has regard for the life of his beast, but the mercy of the wicked is cruel.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 12,
+					"verseStart": 10,
+					"display": "Proverbs 12:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aβ (Book 5, no. 18)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 12, 10)' in the Greek retroversion (p. 515, Book 5 no. 18); verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-019",
+			"categoryId": "anger",
+			"sequence": 19,
+			"sourceNumber": "5.19",
+			"prompt": "Against a thought swiftly roused by anger and disturbing the mind over a trivial cause.",
+			"response": "A fool declares his wrath on the same day, but a prudent man conceals his own dishonor.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 12,
+					"verseStart": 16,
+					"display": "Proverbs 12:16"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aβ (Book 5, no. 19)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 12, 16)' in the Greek retroversion; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-020",
+			"categoryId": "anger",
+			"sequence": 20,
+			"sourceNumber": "5.20",
+			"prompt": "Against a thought that contrives deceit against one's brother.",
+			"response": "A deceitful man shall not catch his prey, but a pure man is a precious possession.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 12,
+					"verseStart": 27,
+					"display": "Proverbs 12:27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aβ (Book 5, no. 20)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 12, 27)' in the Greek retroversion; LXX reads 'deceitful man' (matching 'δολον' in the prompt), differing from MT ('slothful man'). Verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-021",
+			"categoryId": "anger",
+			"sequence": 21,
+			"sourceNumber": "5.21",
+			"prompt": "Against a soul walking in the way of resentment and rousing the mind to wrath through thoughts; and after the thought [...].",
+			"response": "In the ways of righteousness is life, but the ways of the resentful lead to death.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 12,
+					"verseStart": 28,
+					"display": "Proverbs 12:28"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60aβ–60bα (Book 5, no. 21)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg's Greek retroversion leaves ellipses after 'μετα δε το λογισμον' although the scan of p. 514 (fol. 60aβ–60bα) shows continuous Syriac with no visible gap there; whether the Syriac fills or also omits the clause is not resolvable at the available scan resolution; a Syriac specialist must translate that untranslated clause during human review. Frankenberg also gives citation-only '+ (prov. 12, 28)'; LXX reads 'ways of the resentful lead to death', differing from MT. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-022",
+			"categoryId": "anger",
+			"sequence": 22,
+			"sourceNumber": "5.22",
+			"prompt": "Against a thought of anger that shakes and uproots longsuffering and makes us contemplate a work of folly, whose force comes from the desire for material things, in place of which meekness ought to be roused.",
+			"response": "Whoever is slow to anger has great understanding, but he who is hasty of spirit exalts folly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 14,
+					"verseStart": 29,
+					"display": "Proverbs 14:29"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60bα (Book 5, no. 22)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 14, 29)' in the Greek retroversion; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-023",
+			"categoryId": "anger",
+			"sequence": 23,
+			"sourceNumber": "5.23",
+			"prompt": "Against a thought of anger that prevents us from answering meekly to those who fittingly rebuke us.",
+			"response": "A soft answer turns away wrath, but a harsh word stirs up anger. The tongue of the wise commends knowledge, but the mouth of fools pours out folly.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 15,
+					"verseStart": 1,
+					"verseEnd": 2,
+					"display": "Proverbs 15:1–2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 514–515; BL Add. 14578 fol. 60bα (Book 5, no. 23)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 15, 1 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 514 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-024",
+			"categoryId": "anger",
+			"sequence": 24,
+			"sourceNumber": "5.24",
+			"prompt": "Against a thought that rouses us in contention against the brothers and prevents us from removing the causes of it.",
+			"response": "A hot-tempered man stirs up strife, but he who is slow to anger quiets contention.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 15,
+					"verseStart": 18,
+					"display": "Proverbs 15:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 60bα–60bβ (Book 5, no. 24)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 15, 18)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-025",
+			"categoryId": "anger",
+			"sequence": 25,
+			"sourceNumber": "5.25",
+			"prompt": "Against a soul that supposes that a thought of anger is not abominable before the Lord, but only the sin that comes from it.",
+			"response": "The thoughts of the wicked are an abomination to the Lord, but pure words are pleasing.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 15,
+					"verseStart": 26,
+					"display": "Proverbs 15:26"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 60bβ (Book 5, no. 25)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 15, 26)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-026",
+			"categoryId": "anger",
+			"sequence": 26,
+			"sourceNumber": "5.26",
+			"prompt": "Against a thought that advises us to befriend wrathful and angry people.",
+			"response": "Make no friendship with a man given to anger, nor go with a wrathful man, lest you learn his ways and entangle yourself in a snare.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 22,
+					"verseStart": 24,
+					"verseEnd": 25,
+					"display": "Proverbs 22:24–25"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 60bβ (Book 5, no. 26)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 22, 24 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-027",
+			"categoryId": "anger",
+			"sequence": 27,
+			"sourceNumber": "5.27",
+			"prompt": "Against a soul that is wronged and wants to do wrong in return; this is a sign of a wicked passion in a soul that loves vain things.",
+			"response": "Do not say, 'I will do to him as he has done to me; I will pay the man back for what he has done.'",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 24,
+					"verseStart": 29,
+					"display": "Proverbs 24:29 (LXX 24:44)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 60bβ (Book 5, no. 27)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Proverbs 24:44 (= modern/MT Proverbs 24:29) as citation-only '+ (prov. 24, 44)'; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-028",
+			"categoryId": "anger",
+			"sequence": 28,
+			"sourceNumber": "5.28",
+			"prompt": "Against a merciless mind that does not pity its enemy when it sees him in bitter poverty, nor wishes to dissolve the enmity by sharing a table.",
+			"response": "If your enemy is hungry, give him bread to eat, and if he is thirsty, give him water to drink; for you will heap coals of fire on his head, and the Lord will reward you.",
+			"scriptureReferences": [
+				{
+					"book": "Proverbs",
+					"chapter": 25,
+					"verseStart": 21,
+					"verseEnd": 22,
+					"display": "Proverbs 25:21–22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 60bβ–61aα (Book 5, no. 28)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (prov. 25, 21 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-029",
+			"categoryId": "anger",
+			"sequence": 29,
+			"sourceNumber": "5.29",
+			"prompt": "Against a thought of a soul that quickly flares up in wrath and is swiftly embittered against the brothers.",
+			"response": "Do not be quick in your spirit to become angry, for anger lodges in the bosom of fools.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 7,
+					"verseStart": 9,
+					"display": "Ecclesiastes 7:9 (LXX 7:10)"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aα (Book 5, no. 29)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg cites LXX Ecclesiastes 7:10 (= modern/MT Ecclesiastes 7:9) as citation-only '+ (eccl. 7, 10)'; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-030",
+			"categoryId": "anger",
+			"sequence": 30,
+			"sourceNumber": "5.30",
+			"prompt": "Against a soul that does not wish to dissolve the causes of wrath, but desires food, clothing, money, and fleeting glory, through which wrath is roused and does not cease from the heart, but plunges the mind into the abyss of destruction.",
+			"response": "Remove wrath from your heart, and put away evil from your flesh; for youth and folly are vanity.",
+			"scriptureReferences": [
+				{
+					"book": "Ecclesiastes",
+					"chapter": 11,
+					"verseStart": 10,
+					"display": "Ecclesiastes 11:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aα (Book 5, no. 30)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (eccl. 11, 10)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-031",
+			"categoryId": "anger",
+			"sequence": 31,
+			"sourceNumber": "5.31",
+			"prompt": "Against a demon that seeks through many temptations to extinguish our love for our brothers.",
+			"response": "Many waters cannot quench love, neither can floods drown it.",
+			"scriptureReferences": [
+				{
+					"book": "Song of Solomon",
+					"chapter": 8,
+					"verseStart": 7,
+					"display": "Song of Solomon 8:7"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aα–61aβ (Book 5, no. 31)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (cant. 8, 7)' in the Greek retroversion; verify how much of the verse is quoted in the facing Syriac on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-032",
+			"categoryId": "anger",
+			"sequence": 32,
+			"sourceNumber": "5.32",
+			"prompt": "Against a thought that provokes me to write to the one who afflicted us words of crushing that bite his heart.",
+			"response": "Woe to those who search out vain things and write wickedness.",
+			"scriptureReferences": [
+				{
+					"book": "Isaiah",
+					"chapter": 10,
+					"verseStart": 1,
+					"display": "Isaiah 10:1"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aβ (Book 5, no. 32)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness (cross-checked with Frankenberg's 1912 Greek retroversion, which prints 'ουαι τοις ερευνωσι ματαια και γραφουσιν πονηριαν', reflecting the Syriac/Peshitta wording rather than MT). Verify on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-033",
+			"categoryId": "anger",
+			"sequence": 33,
+			"sourceNumber": "5.33",
+			"prompt": "To the Lord, concerning thoughts of anger that from now on no longer remain in us.",
+			"response": "You have judged the cause of my soul, O Lord; you have redeemed my life.",
+			"scriptureReferences": [
+				{
+					"book": "Lamentations",
+					"chapter": 3,
+					"verseStart": 58,
+					"display": "Lamentations 3:58"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aβ (Book 5, no. 33)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Thren. 3, 58)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-034",
+			"categoryId": "anger",
+			"sequence": 34,
+			"sourceNumber": "5.34",
+			"prompt": "Against thoughts of anger that our fathers and brothers provoke in us when they persecute us for the name of the Lord.",
+			"response": "Blessed are those who are persecuted for righteousness' sake, for theirs is the kingdom of heaven.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 10,
+					"display": "Matthew 5:10"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aβ (Book 5, no. 34)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. On p. 517 Frankenberg gives citation-only '+ (Mt. 5, 10)' in the Greek retroversion, and prints the word following 'ημιν παρεχουσιν' in parentheses (editorially marked as an uncertain or alternative reading); verify that reading and the extent of the quotation against the facing Syriac on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-035",
+			"categoryId": "anger",
+			"sequence": 35,
+			"sourceNumber": "5.35",
+			"prompt": "Against a thought roused against one's brother under a pretext.",
+			"response": "But I say to you that everyone who is angry with his brother without cause will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says, 'You fool!' will be liable to the hell of fire.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 22,
+					"display": "Matthew 5:22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61aβ–61bα (Book 5, no. 35)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg prints 'εξ υποστολης' in the prompt and gives citation-only '+ (Mat. 5, 22)'; verify the exact Syriac term and quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-036",
+			"categoryId": "anger",
+			"sequence": 36,
+			"sourceNumber": "5.36",
+			"prompt": "Against a thought that is enraged against the one who struck him and does not wish through a second blow to dissolve the thought that arose in him from the first.",
+			"response": "But I say to you, do not resist the one who is evil; but if anyone strikes you on the right cheek, turn to him the other also.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 39,
+					"display": "Matthew 5:39"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61bα (Book 5, no. 36)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Mt. 5, 39)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-037",
+			"categoryId": "anger",
+			"sequence": 37,
+			"sourceNumber": "5.37",
+			"prompt": "Against thoughts that provoke us to hate and curse our enemies.",
+			"response": "But I say to you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who persecute you, so that you may be sons of your Father who is in heaven.",
+			"scriptureReferences": [
+				{
+					"book": "Matthew",
+					"chapter": 5,
+					"verseStart": 44,
+					"verseEnd": 45,
+					"display": "Matthew 5:44–45"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61bα (Book 5, no. 37)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Mt. 5, 44 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-038",
+			"categoryId": "anger",
+			"sequence": 38,
+			"sourceNumber": "5.38",
+			"prompt": "Against thoughts of anger for which a brother's repentance is not enough, but which turn back again and are provoked against him.",
+			"response": "Take heed to yourselves: if your brother sins, rebuke him, and if he repents, forgive him; and if he sins against you seven times in the day, and turns to you seven times, saying, 'I repent,' you shall forgive him.",
+			"scriptureReferences": [
+				{
+					"book": "Luke",
+					"chapter": 17,
+					"verseStart": 3,
+					"verseEnd": 4,
+					"display": "Luke 17:3–4"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61bα–61bβ (Book 5, no. 38)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Luc. 17, 3 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-039",
+			"categoryId": "anger",
+			"sequence": 39,
+			"sourceNumber": "5.39",
+			"prompt": "Against a mind that receives thoughts of anger against the brothers and abolishes the new commandment of love that is set before it.",
+			"response": "A new commandment I give to you, that you love one another; just as I have loved you, that you also love one another.",
+			"scriptureReferences": [
+				{
+					"book": "John",
+					"chapter": 13,
+					"verseStart": 34,
+					"display": "John 13:34"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 516–517; BL Add. 14578 fol. 61bβ (Book 5, no. 39)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Joh. 13, 34)' in the Greek retroversion; verify the facing Syriac quotation on p. 516 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-040",
+			"categoryId": "anger",
+			"sequence": 40,
+			"sourceNumber": "5.40",
+			"prompt": "Against all thoughts that are provoked against love.",
+			"response": "Who shall separate us from the love of Christ? Shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 8,
+					"verseStart": 35,
+					"display": "Romans 8:35"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 61bβ–62aα (Book 5, no. 40)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Röm. 8, 35)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-041",
+			"categoryId": "anger",
+			"sequence": 41,
+			"sourceNumber": "5.41",
+			"prompt": "Against thoughts of jealousy that rejoice over the downfall of our enemies.",
+			"response": "Rejoice with those who rejoice, and weep with those who weep.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 12,
+					"verseStart": 15,
+					"display": "Romans 12:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 61bβ–62aα (Book 5, no. 41)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Röm. 12, 15)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-042",
+			"categoryId": "anger",
+			"sequence": 42,
+			"sourceNumber": "5.42",
+			"prompt": "Against a thought of resentment that hastens to repay evil to the one who afflicted him.",
+			"response": "Repay no one evil for evil, but give thought to do what is honorable in the sight of all people.",
+			"scriptureReferences": [
+				{
+					"book": "Romans",
+					"chapter": 12,
+					"verseStart": 17,
+					"display": "Romans 12:17"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62aα (Book 5, no. 42)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Röm. 12, 17)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-043",
+			"categoryId": "anger",
+			"sequence": 43,
+			"sourceNumber": "5.43",
+			"prompt": "Against thoughts of anger that advise us to do wrong and to defraud.",
+			"response": "To have lawsuits at all with one another is already a defeat for you. Why not rather suffer wrong? Why not rather be defrauded? But you yourselves wrong and defraud, and that even your own brothers.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 6,
+					"verseStart": 7,
+					"verseEnd": 8,
+					"display": "1 Corinthians 6:7–8"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62aα (Book 5, no. 43)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Cor. 6, 7 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-044",
+			"categoryId": "anger",
+			"sequence": 44,
+			"sourceNumber": "5.44",
+			"prompt": "Against a thought of anger that is enraged against the one who reviled us for being a slave.",
+			"response": "Were you a slave when called? Do not be concerned about it; but if you can gain your freedom, avail yourself of the opportunity. For he who was called in the Lord as a slave is a freedman of the Lord; likewise he who was free when called is a slave of Christ.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 7,
+					"verseStart": 21,
+					"verseEnd": 22,
+					"display": "1 Corinthians 7:21–22"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62aα (Book 5, no. 44)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Cor. 7, 21 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-045",
+			"categoryId": "anger",
+			"sequence": 45,
+			"sourceNumber": "5.45",
+			"prompt": "Against a soul that is not convinced of the boldness of love, and through thoughts of anger has been deprived of it.",
+			"response": "If I speak in the tongues of men and of angels, but have not love, I am a noisy gong or a clanging cymbal. And if I have prophetic powers, and understand all mysteries and all knowledge, and if I have all faith, so as to remove mountains, but have not love, I am nothing. If I give away all I have, and if I deliver up my body to be burned, but have not love, I gain nothing. Love is patient and kind; love does not envy or boast; it is not arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it does not rejoice at wrongdoing, but rejoices with the truth. Love bears all things, believes all things, hopes all things, endures all things. Love never ends.",
+			"scriptureReferences": [
+				{
+					"book": "1 Corinthians",
+					"chapter": 13,
+					"verseStart": 1,
+					"verseEnd": 8,
+					"display": "1 Corinthians 13:1–8a"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62aβ (Book 5, no. 45)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Cor. 13, 1–8a)' in the Greek retroversion; verify the exact span and Syriac wording on p. 518 during human review. The clause 'It does not insist on its own way' (οὐ ζητεῖ τὰ ἑαυτῆς) is the Greek-variant reading; confirm whether the Syriac of p. 518 carries it. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-046",
+			"categoryId": "anger",
+			"sequence": 46,
+			"sourceNumber": "5.46",
+			"prompt": "Against a soul that becomes swiftly angry and yet seeks to find within itself the limit of the knowledge of the truth.",
+			"response": "But the fruit of the Spirit is love, joy, peace, longsuffering, kindness, goodness, faithfulness, meekness, self-control; against such things there is no law.",
+			"scriptureReferences": [
+				{
+					"book": "Galatians",
+					"chapter": 5,
+					"verseStart": 22,
+					"verseEnd": 23,
+					"display": "Galatians 5:22–23"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62bα (Book 5, no. 46)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Gal. 5, 22 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-047",
+			"categoryId": "anger",
+			"sequence": 47,
+			"sourceNumber": "5.47",
+			"prompt": "Against thoughts that cast us into distress because of the shortcomings of the brothers.",
+			"response": "Bear one another's burdens, and so fulfill the law of Christ.",
+			"scriptureReferences": [
+				{
+					"book": "Galatians",
+					"chapter": 6,
+					"verseStart": 2,
+					"display": "Galatians 6:2"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62bα (Book 5, no. 47)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Gal. 6, 2)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-048",
+			"categoryId": "anger",
+			"sequence": 48,
+			"sourceNumber": "5.48",
+			"prompt": "Against thoughts of a soul that reckons in anger concerning those who received many good things from it and yet turned to grumbling against it.",
+			"response": "And let us not grow weary of doing good, for in due season we shall reap, if we do not give up.",
+			"scriptureReferences": [
+				{
+					"book": "Galatians",
+					"chapter": 6,
+					"verseStart": 9,
+					"display": "Galatians 6:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62bα–62bβ (Book 5, no. 48)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg marks 'αυτων (?)' in the prompt and gives citation-only '+ (Gal. 6, 9)' in the Greek retroversion; verify both the pronoun and the quotation in the facing Syriac on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-049",
+			"categoryId": "anger",
+			"sequence": 49,
+			"sourceNumber": "5.49",
+			"prompt": "Against thoughts of anger that do not let us be reconciled to our brothers, picturing before our eyes plausible pretexts—such as shame, fear, and praise, as if to keep the one who stumbled in this from falling again into the same first transgressions; yet this is a sign of the wicked craft of the demon that does not want to leave the mind free of resentment.",
+			"response": "Be angry and do not sin; do not let the sun go down on your anger, and give no opportunity to the devil.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 4,
+					"verseStart": 26,
+					"verseEnd": 27,
+					"display": "Ephesians 4:26–27"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62bβ (Book 5, no. 49)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Eph. 4, 26 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-050",
+			"categoryId": "anger",
+			"sequence": 50,
+			"sourceNumber": "5.50",
+			"prompt": "Against all kinds of thoughts that arise from anger concerning all sorts of matters.",
+			"response": "Let all bitterness and wrath and anger and clamor and slander be put away from you, along with all malice.",
+			"scriptureReferences": [
+				{
+					"book": "Ephesians",
+					"chapter": 4,
+					"verseStart": 31,
+					"display": "Ephesians 4:31"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 62bβ (Book 5, no. 50)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Eph. 4, 31)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-051",
+			"categoryId": "anger",
+			"sequence": 51,
+			"sourceNumber": "5.51",
+			"prompt": "Against thoughts of anger that dare to grumble about the service of the brothers.",
+			"response": "Do all things without grumbling or disputing, that you may be blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation, among whom you shine as lights in the world.",
+			"scriptureReferences": [
+				{
+					"book": "Philippians",
+					"chapter": 2,
+					"verseStart": 14,
+					"verseEnd": 15,
+					"display": "Philippians 2:14–15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 63aα (Book 5, no. 51)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Phil. 2, 14 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-052",
+			"categoryId": "anger",
+			"sequence": 52,
+			"sourceNumber": "5.52",
+			"prompt": "Against thoughts born from the flame of wrath and from their heat begetting blasphemy and falsehood.",
+			"response": "But now put away all these: anger, wrath, malice, slander, and foul talk from your mouth. Do not lie to one another, seeing that you have put off the old self with its practices.",
+			"scriptureReferences": [
+				{
+					"book": "Colossians",
+					"chapter": 3,
+					"verseStart": 8,
+					"verseEnd": 9,
+					"display": "Colossians 3:8–9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 518–519; BL Add. 14578 fol. 63aα (Book 5, no. 52)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Col. 3, 8 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 518 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-053",
+			"categoryId": "anger",
+			"sequence": 53,
+			"sourceNumber": "5.53",
+			"prompt": "Against thoughts that want to repay evil for evil.",
+			"response": "See that no one repays anyone evil for evil, but always pursue what is good for one another and for all.",
+			"scriptureReferences": [
+				{
+					"book": "1 Thessalonians",
+					"chapter": 5,
+					"verseStart": 15,
+					"display": "1 Thessalonians 5:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63aα (Book 5, no. 53)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Thess. 5, 15)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-054",
+			"categoryId": "anger",
+			"sequence": 54,
+			"sourceNumber": "5.54",
+			"prompt": "Against a soul that does not know the aim of God's charge, and destroys it through thoughts of anger.",
+			"response": "The aim of our charge is love that issues from a pure heart and a good conscience and a sincere faith.",
+			"scriptureReferences": [
+				{
+					"book": "1 Timothy",
+					"chapter": 1,
+					"verseStart": 5,
+					"display": "1 Timothy 1:5"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63aβ (Book 5, no. 54)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Tim. 1, 5)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-055",
+			"categoryId": "anger",
+			"sequence": 55,
+			"sourceNumber": "5.55",
+			"prompt": "Against a mind that through thoughts brings about a battle in the mind.",
+			"response": "And the Lord's servant must not be quarrelsome, but kind to everyone, able to teach, patiently enduring evil.",
+			"scriptureReferences": [
+				{
+					"book": "2 Timothy",
+					"chapter": 2,
+					"verseStart": 24,
+					"display": "2 Timothy 2:24"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63aβ (Book 5, no. 55)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (II Tim. 2, 24)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. The Greek pairs διάνοια with νοῦς (both rendered \"mind\"); the Syriac terms (hawntā / madʿā / reʿyānā) are to be identified at collation. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-056",
+			"categoryId": "anger",
+			"sequence": 56,
+			"sourceNumber": "5.56",
+			"prompt": "Against a thought of anger that comes upon me because of the persecution I suffered from my parents and relatives for the name of the Lord.",
+			"response": "Indeed, all who desire to live a godly life in Christ Jesus will be persecuted.",
+			"scriptureReferences": [
+				{
+					"book": "2 Timothy",
+					"chapter": 3,
+					"verseStart": 12,
+					"display": "2 Timothy 3:12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63aβ (Book 5, no. 56)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (II Tim. 3, 12)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-057",
+			"categoryId": "anger",
+			"sequence": 57,
+			"sourceNumber": "5.57",
+			"prompt": "Against a thought that rouses anger in us concerning a brother who received money or something else for his need and is not eager to pay it back.",
+			"response": "If he has wronged you at all, or owes you anything, charge that to my account.",
+			"scriptureReferences": [
+				{
+					"book": "Philemon",
+					"chapter": 1,
+					"verseStart": 18,
+					"display": "Philemon 1:18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63aβ–63bα (Book 5, no. 57)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Phil. 18)' (= Philemon 1:18) in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-058",
+			"categoryId": "anger",
+			"sequence": 58,
+			"sourceNumber": "5.58",
+			"prompt": "Against a soul that is quick to anger and yet seeks the righteousness of God.",
+			"response": "Know this, my beloved brothers: let every person be quick to hear, slow to speak, slow to anger; for the anger of man does not work the righteousness of God.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 1,
+					"verseStart": 19,
+					"verseEnd": 20,
+					"display": "James 1:19–20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63bα (Book 5, no. 58)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Jac. 1, 19 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-059",
+			"categoryId": "anger",
+			"sequence": 59,
+			"sourceNumber": "5.59",
+			"prompt": "Against a thought that fills the mind with anger while seeking to see its own soul in the wisdom of God.",
+			"response": "But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere. And a harvest of righteousness is sown in peace by those who make peace.",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 3,
+					"verseStart": 17,
+					"verseEnd": 18,
+					"display": "James 3:17–18"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63bα (Book 5, no. 59)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Jac. 3, 17 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-060",
+			"categoryId": "anger",
+			"sequence": 60,
+			"sourceNumber": "5.60",
+			"prompt": "Against a thought moved by slander against the brothers and despising the Lawgiver, as though he did not justly establish this law when he said, 'You shall not slander your brother.'",
+			"response": "Do not speak evil against one another, brothers. The one who speaks against a brother or judges his brother speaks evil against the law and judges the law; but if you judge the law, you are not a doer of the law but a judge. There is only one lawgiver and judge, he who is able to save and to destroy; but who are you to judge your neighbor?",
+			"scriptureReferences": [
+				{
+					"book": "James",
+					"chapter": 4,
+					"verseStart": 11,
+					"verseEnd": 12,
+					"display": "James 4:11–12"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63bα–63bβ (Book 5, no. 60)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (Jac. 4, 11 f.)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-061",
+			"categoryId": "anger",
+			"sequence": 61,
+			"sourceNumber": "5.61",
+			"prompt": "Against a thought that wants to repay evil for evil and reviling for reviling, and does not seek through blessings to abolish reviling and slanderous thoughts.",
+			"response": "Do not repay evil for evil or reviling for reviling, but on the contrary, bless, for to this you were called, that you may obtain a blessing.",
+			"scriptureReferences": [
+				{
+					"book": "1 Peter",
+					"chapter": 3,
+					"verseStart": 9,
+					"display": "1 Peter 3:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63bβ (Book 5, no. 61)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Petri 3, 9)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-062",
+			"categoryId": "anger",
+			"sequence": 62,
+			"sourceNumber": "5.62",
+			"prompt": "Against a mind that says the fear of God is in it while it hates its brother.",
+			"response": "Whoever says he is in the light and hates his brother is still in darkness.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 2,
+					"verseStart": 9,
+					"display": "1 John 2:9"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 63bβ (Book 5, no. 62)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Joh. 2, 9)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-063",
+			"categoryId": "anger",
+			"sequence": 63,
+			"sourceNumber": "5.63",
+			"prompt": "Against thoughts born from hatred that make the mind a murderer of its brother.",
+			"response": "Everyone who hates his brother is a murderer, and you know that no murderer has eternal life abiding in him.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 3,
+					"verseStart": 15,
+					"display": "1 John 3:15"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 64aα (Book 5, no. 63)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Joh. 3, 15)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		},
+		{
+			"id": "anger-064",
+			"categoryId": "anger",
+			"sequence": 64,
+			"sourceNumber": "5.64",
+			"prompt": "Against a mind that confesses that it loves God, yet through hatred toward its brother denies the first love.",
+			"response": "If anyone says, 'I love God,' and hates his brother, he is a liar; for he who does not love his brother whom he has seen cannot love God whom he has not seen.",
+			"scriptureReferences": [
+				{
+					"book": "1 John",
+					"chapter": 4,
+					"verseStart": 20,
+					"display": "1 John 4:20"
+				}
+			],
+			"sourceWitnesses": [
+				{
+					"edition": "Frankenberg (1912), Euagrius Ponticus, Syriac text (BL Add. 14578)",
+					"locator": "pp. 520–521; BL Add. 14578 fol. 64aα (Book 5, no. 64)",
+					"witnessLanguage": "Syriac"
+				}
+			],
+			"translationId": "antirrhetikos-en-frankenberg-v1",
+			"translationVersion": "1.0.0-beta.1",
+			"editorialStatus": "machine-drafted",
+			"rightsStatus": "cleared",
+			"uncertaintyNotes": "Provisional English translation from Frankenberg (1912) Syriac witness. Frankenberg gives citation-only '+ (I Joh. 4, 20)' in the Greek retroversion; verify the facing Syriac quotation on p. 520 during human review. Cross-checked against Frankenberg 1912 scans pp. 512–521 (Book 5 pi/deepseek-v4.1-flash audit — Greek column, numbering, and folio sigla verified; Syriac letter-level collation pending specialist peer review)."
+		}
+	]
+}
